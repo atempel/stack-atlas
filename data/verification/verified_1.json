@@ -1,36 +1,172 @@
 {
-"ms-project": {"mcp": "comunidade", "fonte": "glama.ai/mcp/servers/@CDataSoftware/microsoft-project-mcp-server-by-cdata", "nota": "servidor do fornecedor CData, nao da Microsoft; nenhum oficial encontrado"},
-"statsig": {"mcp": "oficial", "fonte": "docs.statsig.com/mcp", "nota": "doc oficial da Statsig (tambem statsig.com/mcp)"},
-"loom": {"mcp": "oficial", "fonte": "support.atlassian.com/loom/docs/loom-mcp-tools", "nota": "doc oficial da Atlassian para Loom"},
-"whimsical": {"mcp": "oficial", "fonte": "whimsical.com/learn/integrations/remote-mcp", "nota": "paginas oficiais de MCP remoto e desktop; ha tambem servidor comunitario BrockReece"},
-"plane": {"mcp": "oficial", "fonte": "github.com/makeplane/plane-mcp-server", "nota": ""},
-"azure-boards": {"mcp": "oficial", "fonte": "learn.microsoft.com/azure/devops/mcp-server/mcp-server-overview", "nota": "servidor oficial do Azure DevOps; cobertura de Boards inferida do produto, nao confirmada explicitamente nos snippets"},
-"figjam": {"mcp": "oficial", "fonte": "developers.figma.com/docs/figma-mcp-server/tools-and-prompts/", "nota": "servidor MCP oficial da Figma com ferramentas para FigJam"},
-"tldraw": {"mcp": "oficial", "fonte": "tldraw.dev/blog/tldraw-mcp-app", "nota": "anuncio oficial do tldraw; ha tambem servidores comunitarios"},
-"uizard": {"mcp": "nenhum", "fonte": "", "nota": "so homonimos de terceiros (Uizze, uiforge); nenhum servidor Uizard encontrado"},
-"procreate": {"mcp": "nenhum", "fonte": "", "nota": "nenhum servidor Procreate encontrado; resultados eram de outras ferramentas"},
-"midjourney": {"mcp": "comunidade", "fonte": "github.com/acedatacloud/midjourneymcp", "nota": "so servidores de terceiros (mj-mcp, mcp-midjourney); nenhum oficial"},
-"axure": {"mcp": "oficial", "fonte": "docs.axure.com/axure-rp/reference/mcp/", "nota": "doc oficial da Axure sobre MCP"},
-"google-forms": {"mcp": "comunidade", "fonte": "github.com/matteoantoci/google-forms-mcp", "nota": "so servidores de terceiros; nenhum oficial do Google encontrado"},
-"style-dictionary": {"mcp": "nenhum", "fonte": "", "nota": "so MCPs genericos de design tokens de terceiros; nenhum ligado ao Style Dictionary"},
-"bruno": {"mcp": "comunidade", "fonte": "github.com/macarthy/bruno-mcp", "nota": "servidores de terceiros; nenhum oficial encontrado"},
-"swagger-openapi": {"mcp": "comunidade", "fonte": "github.com/gulbaki/swagger-mcp-server", "nota": "servidores de terceiros; nenhum oficial encontrado"},
-"neovim": {"mcp": "comunidade", "fonte": "github.com/bigcodegen/mcp-neovim-server", "nota": "servidores de terceiros; nenhum oficial encontrado"},
-"windows-terminal": {"mcp": "comunidade", "fonte": "github.com/capecoma/winterm-mcp", "nota": "servidores de terceiros (WinTerm MCP); nenhum oficial da Microsoft encontrado"},
-"circleci": {"mcp": "oficial", "fonte": "circleci.com/mcp/", "nota": "repo CircleCI-Public/mcp-server-circleci e conector oficial"},
-"ansible": {"mcp": "oficial", "fonte": "docs.ansible.com/projects/vscode-ansible/mcp/", "nota": ""},
-"dynatrace": {"mcp": "oficial", "fonte": "dynatrace.com/platform/mcp-server/", "nota": "pagina oficial da Dynatrace; repo dynatrace-oss/dynatrace-mcp"},
-"prometheus": {"mcp": "comunidade", "fonte": "github.com/pab1it0/prometheus-mcp-server", "nota": "servidores de terceiros; nenhum oficial do projeto Prometheus encontrado"},
-"looker": {"mcp": "oficial", "fonte": "docs.cloud.google.com/looker/docs/mcp", "nota": "Looker-managed MCP server do Google Cloud"},
-"azure-pipelines": {"mcp": "oficial", "fonte": "learn.microsoft.com/azure/devops/mcp-server/mcp-server-overview", "nota": "servidor oficial do Azure DevOps; cobertura de Pipelines inferida do produto"},
-"notebooklm": {"mcp": "comunidade", "fonte": "github.com/pleaseprompto/notebooklm-mcp", "nota": "servidores de terceiros; nenhum oficial do Google encontrado"},
-"power-automate": {"mcp": "comunidade", "fonte": "github.com/rcb0727/powerautomate-mcp-docs", "nota": "servidores de terceiros (Flow Studio, Pipedream); nenhum oficial encontrado"},
-"azure-openai": {"mcp": "oficial", "fonte": "learn.microsoft.com/en-us/azure/developer/azure-mcp-server/get-started/languages/python", "nota": "Azure MCP Server oficial com ferramentas Foundry; cobertura especifica de Azure OpenAI nao confirmada nos snippets"},
-"visual-studio": {"mcp": "oficial", "fonte": "learn.microsoft.com/visualstudio/ide/mcp-servers", "nota": "Visual Studio suporta MCP como cliente oficialmente"},
-"rpg-maker": {"mcp": "comunidade", "fonte": "github.com/redseb/rpgmaker-mz-mcp", "nota": "so servidores de terceiros; nenhum oficial encontrado"},
-"vitest": {"mcp": "comunidade", "fonte": "github.com/vitemcp/server", "nota": "servidores de terceiros (@djankies, @madrus); nenhum oficial encontrado"},
-"prettier": {"mcp": "comunidade", "fonte": "socket.dev/npm/package/@prettier/mcp", "nota": "pacote de escopo @prettier apareceu so como link sem descricao; evidencia ambigua, nivel mais baixo"},
-"gatling": {"mcp": "oficial", "fonte": "docs.gatling.io/ai-plugins/mcp-server/", "nota": "doc oficial da Gatling"},
-"icepanel": {"mcp": "oficial", "fonte": "docs.icepanel.io/integrations/mcp-server", "nota": "doc oficial da IcePanel"},
-"lambdatest": {"mcp": "oficial", "fonte": "github.com/LambdaTest/mcp-server-guide", "nota": "servidor oficial da LambdaTest (Automation MCP Server, comunicado oficial)"}
+ "ms-project": {
+  "mcp": "comunidade",
+  "source": "glama.ai/mcp/servers/@CDataSoftware/microsoft-project-mcp-server-by-cdata",
+  "note": "Vendor server from CData, not Microsoft; no official one found."
+ },
+ "statsig": {
+  "mcp": "oficial",
+  "source": "docs.statsig.com/mcp",
+  "note": "Official Statsig docs (also statsig.com/mcp)."
+ },
+ "loom": {
+  "mcp": "oficial",
+  "source": "support.atlassian.com/loom/docs/loom-mcp-tools",
+  "note": "Official Atlassian docs for Loom."
+ },
+ "whimsical": {
+  "mcp": "oficial",
+  "source": "whimsical.com/learn/integrations/remote-mcp",
+  "note": "Official pages on remote and desktop MCP; there is also a community server, BrockReece."
+ },
+ "plane": {
+  "mcp": "oficial",
+  "source": "github.com/makeplane/plane-mcp-server",
+  "note": ""
+ },
+ "azure-boards": {
+  "mcp": "oficial",
+  "source": "learn.microsoft.com/azure/devops/mcp-server/mcp-server-overview",
+  "note": "Official Azure DevOps server; Boards coverage inferred from the product, not explicitly confirmed in the snippets."
+ },
+ "figjam": {
+  "mcp": "oficial",
+  "source": "developers.figma.com/docs/figma-mcp-server/tools-and-prompts/",
+  "note": "Official Figma MCP server with tools for FigJam."
+ },
+ "tldraw": {
+  "mcp": "oficial",
+  "source": "tldraw.dev/blog/tldraw-mcp-app",
+  "note": "Official tldraw announcement; there are also community servers."
+ },
+ "uizard": {
+  "mcp": "nenhum",
+  "source": "",
+  "note": "Only third-party namesakes (Uizze, uiforge); no Uizard server found."
+ },
+ "procreate": {
+  "mcp": "nenhum",
+  "source": "",
+  "note": "No Procreate server found; results were for other tools."
+ },
+ "midjourney": {
+  "mcp": "comunidade",
+  "source": "github.com/acedatacloud/midjourneymcp",
+  "note": "Only third-party servers (mj-mcp, mcp-midjourney); none official."
+ },
+ "axure": {
+  "mcp": "oficial",
+  "source": "docs.axure.com/axure-rp/reference/mcp/",
+  "note": "Official Axure docs on MCP."
+ },
+ "google-forms": {
+  "mcp": "comunidade",
+  "source": "github.com/matteoantoci/google-forms-mcp",
+  "note": "Only third-party servers; no official Google one found."
+ },
+ "style-dictionary": {
+  "mcp": "nenhum",
+  "source": "",
+  "note": "Only generic third-party design-token MCPs; none tied to Style Dictionary."
+ },
+ "bruno": {
+  "mcp": "comunidade",
+  "source": "github.com/macarthy/bruno-mcp",
+  "note": "Third-party servers; none official found."
+ },
+ "swagger-openapi": {
+  "mcp": "comunidade",
+  "source": "github.com/gulbaki/swagger-mcp-server",
+  "note": "Third-party servers; none official found."
+ },
+ "neovim": {
+  "mcp": "comunidade",
+  "source": "github.com/bigcodegen/mcp-neovim-server",
+  "note": "Third-party servers; none official found."
+ },
+ "windows-terminal": {
+  "mcp": "comunidade",
+  "source": "github.com/capecoma/winterm-mcp",
+  "note": "Third-party servers (WinTerm MCP); no official Microsoft one found."
+ },
+ "circleci": {
+  "mcp": "oficial",
+  "source": "circleci.com/mcp/",
+  "note": "CircleCI-Public/mcp-server-circleci repo and official connector."
+ },
+ "ansible": {
+  "mcp": "oficial",
+  "source": "docs.ansible.com/projects/vscode-ansible/mcp/",
+  "note": ""
+ },
+ "dynatrace": {
+  "mcp": "oficial",
+  "source": "dynatrace.com/platform/mcp-server/",
+  "note": "Official Dynatrace page; repo dynatrace-oss/dynatrace-mcp."
+ },
+ "prometheus": {
+  "mcp": "comunidade",
+  "source": "github.com/pab1it0/prometheus-mcp-server",
+  "note": "Third-party servers; no official Prometheus project one found."
+ },
+ "looker": {
+  "mcp": "oficial",
+  "source": "docs.cloud.google.com/looker/docs/mcp",
+  "note": "Looker-managed MCP server from Google Cloud."
+ },
+ "azure-pipelines": {
+  "mcp": "oficial",
+  "source": "learn.microsoft.com/azure/devops/mcp-server/mcp-server-overview",
+  "note": "Official Azure DevOps server; Pipelines coverage inferred from the product."
+ },
+ "notebooklm": {
+  "mcp": "comunidade",
+  "source": "github.com/pleaseprompto/notebooklm-mcp",
+  "note": "Third-party servers; no official Google one found."
+ },
+ "power-automate": {
+  "mcp": "comunidade",
+  "source": "github.com/rcb0727/powerautomate-mcp-docs",
+  "note": "Third-party servers (Flow Studio, Pipedream); none official found."
+ },
+ "azure-openai": {
+  "mcp": "oficial",
+  "source": "learn.microsoft.com/en-us/azure/developer/azure-mcp-server/get-started/languages/python",
+  "note": "Official Azure MCP Server with Foundry tools; Azure OpenAI-specific coverage not confirmed in the snippets."
+ },
+ "visual-studio": {
+  "mcp": "oficial",
+  "source": "learn.microsoft.com/visualstudio/ide/mcp-servers",
+  "note": "Visual Studio officially supports MCP as a client."
+ },
+ "rpg-maker": {
+  "mcp": "comunidade",
+  "source": "github.com/redseb/rpgmaker-mz-mcp",
+  "note": "Only third-party servers; none official found."
+ },
+ "vitest": {
+  "mcp": "comunidade",
+  "source": "github.com/vitemcp/server",
+  "note": "Third-party servers (@djankies, @madrus); none official found."
+ },
+ "prettier": {
+  "mcp": "comunidade",
+  "source": "socket.dev/npm/package/@prettier/mcp",
+  "note": "Package under the @prettier scope appeared only as a bare link with no description; ambiguous evidence, lowest level."
+ },
+ "gatling": {
+  "mcp": "oficial",
+  "source": "docs.gatling.io/ai-plugins/mcp-server/",
+  "note": "Official Gatling docs."
+ },
+ "icepanel": {
+  "mcp": "oficial",
+  "source": "docs.icepanel.io/integrations/mcp-server",
+  "note": "Official IcePanel docs."
+ },
+ "lambdatest": {
+  "mcp": "oficial",
+  "source": "github.com/LambdaTest/mcp-server-guide",
+  "note": "Official LambdaTest server (Automation MCP Server, official announcement)."
+ }
 }

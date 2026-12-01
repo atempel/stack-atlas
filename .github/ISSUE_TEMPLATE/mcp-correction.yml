@@ -1,0 +1,28 @@
+name: Correct MCP status
+description: A tool's MCP (Model Context Protocol) status is wrong or outdated.
+title: "[MCP] "
+labels: ["catalog", "mcp"]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Tool
+    validations:
+      required: true
+  - type: dropdown
+    id: status
+    attributes:
+      label: Correct status
+      options:
+        - Official MCP server
+        - Community MCP servers only
+        - No MCP server
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: Official repository, documentation or announcement.
+    validations:
+      required: true

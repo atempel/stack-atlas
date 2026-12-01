@@ -1,0 +1,27 @@
+# Changelog
+
+All notable changes to Stack Atlas. Dates are in YYYY-MM-DD.
+
+## Unreleased
+
+### Added
+- Content area (content design, UX writing, content ops) with a new role and four categories: UX writing and microcopy, writing and editing, localization and translation, CMS and content ops. 32 new tools plus 6 existing tools cross-listed (`data/sources/cross-listings.json`).
+- Repository checks (`scripts/check.py`) and a GitHub Actions workflow that runs them on every push and pull request.
+- Issue templates (tool suggestion, MCP correction, bug report), pull request template, code of conduct and security policy.
+
+### Changed
+- MCP verification notes translated to English.
+
+## 2026-12-01
+
+### Added
+- First public release: guided questionnaire, 293-tool catalog in English and Brazilian Portuguese, ecosystem map, workflow view, diagnosis and list.
+- Bilingual interface with a flag language switcher.
+- Fully local storage, strict Content Security Policy, self-hosted fonts and d3.
+
+### Changed
+- Ecosystem view: areas as tinted circles, connections summarized as one band per pair of areas, individual links on selection or with "All connections".
+- Category icons centered on their real shape, with a thinner, constant stroke.
+
+### Fixed
+- Vertical scrollbar on the map tabs.

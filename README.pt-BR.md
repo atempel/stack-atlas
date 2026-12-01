@@ -8,13 +8,19 @@ Disponível em português e inglês (troque pelas bandeiras no topo). Tudo roda 
 
 *[English](README.md)*
 
+![Mapa de ecossistema do Stack Atlas](docs/images/map.png)
+
 ## Como funciona
 
-1. **Papéis.** Você marca o que faz: gestão de projeto, produto, design, design ops, desenvolvimento, QA, DevOps, arquitetura, dados, game dev, IA e automação. Cada papel abre as categorias de ferramentas daquela área. Comunicação, documentação e assistentes de IA são perguntados para todo mundo.
+1. **Papéis.** Você marca o que faz: gestão de projeto, produto, design, design ops, conteúdo e UX writing, desenvolvimento, QA, DevOps, arquitetura, dados, game dev, IA e automação. Cada papel abre as categorias de ferramentas daquela área. Comunicação, documentação e assistentes de IA são perguntados para todo mundo.
 2. **Ferramentas.** Em cada categoria, você marca as que usa. Dá para filtrar, ver só as que têm MCP e adicionar uma que não está no catálogo.
 3. **Detalhes.** Para cada ferramenta marcada: frequência, para que você usa, em que etapas do ciclo e se ela é essencial ou se você quer trocar.
 4. **Conexões.** O questionário mostra as duplas que têm integração conhecida e pergunta se você usa essa ligação, passa as coisas à mão ou se elas não conversam.
 5. **Camada de IA.** Você escolhe quais IAs são o centro do seu trabalho e diz quais ferramentas elas acessam (por MCP, por integração, ou se você quer conectar).
+
+| Questionário | Diagnóstico |
+| --- | --- |
+| ![Escolhendo ferramentas numa categoria](docs/images/questionnaire.png) | ![Visão de diagnóstico](docs/images/diagnosis.png) |
 
 No fim, o mapa tem quatro visões:
 
@@ -25,9 +31,9 @@ No fim, o mapa tem quatro visões:
 
 ## O catálogo
 
-- 293 ferramentas, 38 categorias, 9 áreas e 11 papéis.
+- 325 ferramentas, 42 categorias, 10 áreas e 12 papéis.
 - Cada ferramenta tem descrição, usos, etapas do ciclo, integrações conhecidas e status de MCP (Model Context Protocol).
-- Status de MCP: 194 com servidor oficial, 81 só com servidores da comunidade. Nos assistentes e editores, MCP quer dizer que eles se conectam a outras ferramentas (cliente MCP).
+- Status de MCP: 213 com servidor oficial, 90 só com servidores da comunidade. Nos assistentes e editores, MCP quer dizer que eles se conectam a outras ferramentas (cliente MCP).
 
 **De onde vêm os dados:** pesquisa web por área feita em novembro de 2026. O status de MCP de 101 ferramentas foi conferido de novo em dezembro de 2026, com uma busca por ferramenta. As integrações e a marcação de "mais usada" são estimativas e não foram verificadas uma a uma. Isso muda rápido: correções são bem-vindas (veja [CONTRIBUTING.md](CONTRIBUTING.md), em inglês).
 
@@ -61,6 +67,7 @@ data/verification/*.json   correções de status de MCP
 data/catalog.json          catálogo consolidado (gerado)
 scripts/build_catalog.py   junta as áreas, aplica correções e resolve integrações
 scripts/build_page.py      injeta o catálogo no template e gera o index.html
+scripts/check.py           valida o catálogo e os arquivos gerados (roda também no CI)
 vendor/                    d3 e fontes, servidos localmente
 ```
 
@@ -82,7 +89,7 @@ O arquivo `.nojekyll` faz o GitHub servir os arquivos como estão, sem processam
 
 ## Créditos e licenças
 
-- Código e catálogo: [MIT](LICENSE), © 2026 Alexandre Tempel.
+- Código e catálogo: [MIT](LICENSE), © 2026 Stack Atlas contributors.
 - [d3](https://d3js.org) 7.9.0, licença ISC (`vendor/LICENSE-d3.txt`).
 - Fontes [Playfair Display](https://github.com/clauseggers/Playfair) e [Rubik](https://github.com/googlefonts/rubik), SIL Open Font License 1.1 (`vendor/fonts/`).
 - Visual do design system do Working Illusion. O símbolo e a marca Working Illusion não estão cobertos pela licença MIT.

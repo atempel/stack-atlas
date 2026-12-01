@@ -6,7 +6,7 @@ This file applies to any AI coding agent working in this repository (Claude Code
 - Everything committed here is in **English**: code, comments, identifiers, file and folder names, docs, commit messages, issues and pull requests.
 - The app is bilingual. Every user-facing string must exist in English (`en`) and Brazilian Portuguese (`pt`). When you add or change UI copy, update both.
 - User docs have Portuguese copies (`README.pt-BR.md`, `PRIVACY.pt-BR.md`). Keep them in sync with the English files.
-- The maintainer may talk to you in Portuguese. Answer in the language you are addressed in, but write repository content in English.
+- People may talk to you in Portuguese. Answer in the language you are addressed in, but write repository content in English.
 
 ## Privacy is a hard requirement
 - No network requests from the page: no analytics, no CDNs, no external fonts, no APIs. Dependencies live in `vendor/`.

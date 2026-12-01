@@ -1,0 +1,50 @@
+name: Suggest a tool
+description: Add a missing tool to the catalog or fix an existing entry.
+title: "[Tool] "
+labels: ["catalog"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Tool name
+      placeholder: e.g. Linear
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      description: Which category does it belong to? (e.g. Project management, UI design, CMS)
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official website
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Short description
+      description: Up to 90 characters. A Portuguese version is welcome but not required.
+    validations:
+      required: true
+  - type: textarea
+    id: uses
+    attributes:
+      label: Common uses
+      description: 4 to 6 short items, one per line.
+  - type: dropdown
+    id: mcp
+    attributes:
+      label: MCP support
+      options:
+        - Official MCP server
+        - Community MCP servers only
+        - None that I know of
+        - Not sure
+  - type: input
+    id: mcp_source
+    attributes:
+      label: Link that confirms the MCP support

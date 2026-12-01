@@ -8,13 +8,19 @@ Available in English and Brazilian Portuguese (switch with the flags at the top)
 
 *[Português](README.pt-BR.md)*
 
+![Stack Atlas ecosystem map](docs/images/map.png)
+
 ## How it works
 
-1. **Roles.** Pick what you do: project management, product, design, design ops, development, QA, DevOps, architecture, data, game dev, AI and automation. Each role opens the tool categories for that area. Communication, documentation and AI assistants are asked to everyone.
+1. **Roles.** Pick what you do: project management, product, design, design ops, content and UX writing, development, QA, DevOps, architecture, data, game dev, AI and automation. Each role opens the tool categories for that area. Communication, documentation and AI assistants are asked to everyone.
 2. **Tools.** In each category, mark the ones you use. You can filter, show only tools with MCP support, and add tools that are not in the catalog.
 3. **Details.** For each tool: how often you use it, what for, which workflow stages it covers, and whether it's essential or something you want to replace.
 4. **Connections.** The questionnaire lists pairs of your tools that have a known integration and asks whether you use it, move things by hand, or keep them apart.
 5. **AI layer.** Pick which AI tools are at the center of your work and say which tools they can reach (through MCP, through an integration, or "I want to connect").
+
+| Questionnaire | Diagnosis |
+| --- | --- |
+| ![Picking tools in a category](docs/images/questionnaire.png) | ![Diagnosis view](docs/images/diagnosis.png) |
 
 At the end, the map has four views:
 
@@ -25,9 +31,9 @@ At the end, the map has four views:
 
 ## The catalog
 
-- 293 tools, 38 categories, 9 areas and 11 roles.
+- 325 tools, 42 categories, 10 areas and 12 roles.
 - Each tool has a description, common uses, workflow stages, known integrations and MCP (Model Context Protocol) status, in English and Portuguese.
-- MCP status: 194 tools with an official server, 81 with community servers only. For AI assistants and editors, MCP means they *connect to* other tools (MCP client).
+- MCP status: 213 tools with an official server, 90 with community servers only. For AI assistants and editors, MCP means they *connect to* other tools (MCP client).
 
 **Where the data comes from:** web research per area in November 2026. The MCP status of 101 tools was checked again in December 2026, one search per tool. Integrations and the "popular" flag are estimates and were not verified one by one. This changes fast, so corrections are welcome (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
@@ -56,11 +62,13 @@ python3 -m http.server 8000
 index.html                  the ready-to-use page (generated)
 src/template.html           page source: questionnaire, map, styles, UI strings (pt-BR and en)
 data/sources/*.json         catalog per area, in English and Portuguese (source of truth)
+data/sources/cross-listings.json  existing tools that also belong to other categories
 data/sources/SCHEMA.md      format of each tool entry
 data/verification/*.json    MCP status corrections
 data/catalog.json           merged catalog (generated)
 scripts/build_catalog.py    merges areas, applies corrections, resolves integrations
 scripts/build_page.py       injects the catalog into the template and writes index.html
+scripts/check.py            validates the catalog and the generated files (also runs in CI)
 vendor/                     d3 and fonts, self-hosted
 ```
 
@@ -82,7 +90,7 @@ The `.nojekyll` file tells GitHub to serve the files as they are.
 
 ## Credits and licenses
 
-- Code and catalog: [MIT](LICENSE), © 2026 Alexandre Tempel.
+- Code and catalog: [MIT](LICENSE), © 2026 Stack Atlas contributors.
 - [d3](https://d3js.org) 7.9.0, ISC license (`vendor/LICENSE-d3.txt`).
 - [Playfair Display](https://github.com/clauseggers/Playfair) and [Rubik](https://github.com/googlefonts/rubik) fonts, SIL Open Font License 1.1 (`vendor/fonts/`).
 - Visual design based on the Working Illusion design system. The Working Illusion name and symbol are not covered by the MIT license.

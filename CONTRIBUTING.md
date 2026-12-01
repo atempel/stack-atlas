@@ -27,10 +27,10 @@ Open an issue with:
    python3 scripts/build_page.py
    ```
 
-3. Open `index.html` in your browser and check it in both languages.
+3. Run `python3 scripts/check.py` (the same check runs on every pull request), then open `index.html` and check it in both languages.
 4. Open a pull request with the files under `data/` and the generated `index.html`.
 
-MCP status corrections go in `data/verification/` (one JSON file per batch, shaped as `{"id": {"mcp": "oficial|comunidade|nenhum", "fonte": "...", "nota": "..."}}`). They override the value in the area file.
+MCP status corrections go in `data/verification/` (one JSON file per batch, shaped as `{"id": {"mcp": "oficial|comunidade|nenhum", "source": "...", "note": "..."}}`). They override the value in the area file.
 
 ## MCP criteria
 
