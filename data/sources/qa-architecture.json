@@ -1,0 +1,1552 @@
+[
+ {
+  "id": "playwright",
+  "name": "Playwright",
+  "sub": "testes-auto",
+  "desc": {
+   "en": "End-to-end web test automation across Chromium, Firefox, and WebKit.",
+   "pt": "Automação de testes end-to-end para web em Chromium, Firefox e WebKit."
+  },
+  "stages": [
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "End-to-end tests across browsers",
+    "Recording and test code generation",
+    "API tests in the same framework",
+    "Trace viewer for debugging failures",
+    "Parallel runs in CI"
+   ],
+   "pt": [
+    "Testes end-to-end em vários navegadores",
+    "Gravação e geração de código de teste",
+    "Testes de API no mesmo framework",
+    "Trace viewer para depurar falhas",
+    "Execução paralela em CI"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github-actions",
+   "vs-code",
+   "docker",
+   "jira"
+  ],
+  "color": "#2EAD33",
+  "popular": true
+ },
+ {
+  "id": "cypress",
+  "name": "Cypress",
+  "sub": "testes-auto",
+  "desc": {
+   "en": "End-to-end testing framework for web, with interactive browser runs.",
+   "pt": "Framework de testes end-to-end para web com execução interativa no navegador."
+  },
+  "stages": [
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "End-to-end and component tests",
+    "Time travel debugging",
+    "Cypress Cloud run dashboard",
+    "Video and screenshot recording",
+    "CI pipeline integration"
+   ],
+   "pt": [
+    "Testes end-to-end e de componente",
+    "Depuração com time travel",
+    "Dashboard de execuções na Cypress Cloud",
+    "Gravação de vídeo e screenshots",
+    "Integração com pipelines de CI"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "github-actions",
+   "jira",
+   "slack",
+   "vs-code"
+  ],
+  "color": "#17202C",
+  "popular": true
+ },
+ {
+  "id": "selenium",
+  "name": "Selenium",
+  "sub": "testes-auto",
+  "desc": {
+   "en": "Browser automation via WebDriver, base of many legacy test suites.",
+   "pt": "Automação de navegadores via WebDriver, base de muitas suítes de teste legadas."
+  },
+  "stages": [
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Browser automation via WebDriver",
+    "Support for multiple languages",
+    "Distributed runs with Selenium Grid",
+    "Works with major browsers",
+    "Base for legacy test frameworks"
+   ],
+   "pt": [
+    "Automação de navegadores via WebDriver",
+    "Suporte a várias linguagens",
+    "Execução distribuída com Selenium Grid",
+    "Compatível com os principais navegadores",
+    "Base de frameworks de teste legados"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "jenkins",
+   "docker",
+   "kubernetes",
+   "browserstack"
+  ],
+  "color": "#43B02A",
+  "popular": true
+ },
+ {
+  "id": "jest",
+  "name": "Jest",
+  "sub": "testes-auto",
+  "desc": {
+   "en": "JavaScript unit and integration testing framework with built-in mocks.",
+   "pt": "Framework de testes unitários e de integração em JavaScript, com mocks nativos."
+  },
+  "stages": [
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "JavaScript and TypeScript unit tests",
+    "Built-in mocks and spies",
+    "Snapshot testing",
+    "Built-in coverage reports",
+    "Parallel test execution"
+   ],
+   "pt": [
+    "Testes unitários em JavaScript e TypeScript",
+    "Mocks e spies embutidos",
+    "Snapshot testing",
+    "Relatórios de cobertura nativos",
+    "Execução paralela de testes"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "react",
+   "github-actions",
+   "vs-code",
+   "codecov"
+  ],
+  "color": "#C21325",
+  "popular": true
+ },
+ {
+  "id": "pytest",
+  "name": "Pytest",
+  "sub": "testes-auto",
+  "desc": {
+   "en": "Python testing framework with fixtures and a large plugin ecosystem.",
+   "pt": "Framework de testes para Python, com fixtures e ecossistema grande de plugins."
+  },
+  "stages": [
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Unit and functional tests in Python",
+    "Fixtures and parametrization",
+    "Broad plugin ecosystem",
+    "Readable asserts with introspection",
+    "CI and coverage integration"
+   ],
+   "pt": [
+    "Testes unitários e funcionais em Python",
+    "Fixtures e parametrização",
+    "Ecossistema amplo de plugins",
+    "Asserts legíveis com introspecção",
+    "Integração com CI e cobertura"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "github-actions",
+   "vs-code",
+   "docker",
+   "codecov"
+  ],
+  "color": "#0A9EDC",
+  "popular": true
+ },
+ {
+  "id": "appium",
+  "name": "Appium",
+  "sub": "testes-auto",
+  "desc": {
+   "en": "Test automation for native and hybrid mobile apps on iOS and Android.",
+   "pt": "Automação de testes para apps móveis nativos e híbridos em iOS e Android."
+  },
+  "stages": [
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Testing iOS and Android apps",
+    "WebDriver-based automation",
+    "Native, hybrid, and web apps",
+    "Runs on emulators and real devices",
+    "Device cloud integration"
+   ],
+   "pt": [
+    "Testes de apps iOS e Android",
+    "Automação baseada em WebDriver",
+    "Apps nativos, híbridos e web",
+    "Execução em emuladores e dispositivos reais",
+    "Integração com nuvens de dispositivos"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "browserstack",
+   "sauce-labs",
+   "github-actions",
+   "docker"
+  ],
+  "color": "#662D91",
+  "popular": true
+ },
+ {
+  "id": "testrail",
+  "name": "TestRail",
+  "sub": "gestao-testes",
+  "desc": {
+   "en": "Test case management, execution plans, and QA reporting.",
+   "pt": "Gestão de casos de teste, planos de execução e relatórios de QA."
+  },
+  "stages": [
+   "plan",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Test case repository",
+    "Execution plans and cycles",
+    "Results and coverage reports",
+    "Jira and CI integration",
+    "Traceability to requirements"
+   ],
+   "pt": [
+    "Repositório de casos de teste",
+    "Planos e ciclos de execução",
+    "Relatórios de resultados e cobertura",
+    "Integração com Jira e CI",
+    "Rastreabilidade com requisitos"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "jira",
+   "github-actions",
+   "jenkins",
+   "selenium"
+  ],
+  "color": "#3A8DDE",
+  "popular": true
+ },
+ {
+  "id": "xray",
+  "name": "Xray",
+  "sub": "gestao-testes",
+  "desc": {
+   "en": "Native test management in Jira, with requirement tracing and automation.",
+   "pt": "Gestão de testes nativa no Jira, com rastreio de requisitos e automação."
+  },
+  "stages": [
+   "plan",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Test cases inside Jira",
+    "Requirement and coverage tracing",
+    "Test plans and executions",
+    "Automated results import",
+    "Quality reports"
+   ],
+   "pt": [
+    "Casos de teste dentro do Jira",
+    "Rastreio de requisitos e cobertura",
+    "Planos e execuções de teste",
+    "Importação de resultados automatizados",
+    "Relatórios de qualidade"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "jira",
+   "github-actions",
+   "jenkins",
+   "cypress"
+  ],
+  "color": "#0C6CE0",
+  "popular": true
+ },
+ {
+  "id": "zephyr",
+  "name": "Zephyr",
+  "sub": "gestao-testes",
+  "desc": {
+   "en": "Test management for Jira (Zephyr Scale) with cycles and execution metrics.",
+   "pt": "Gestão de testes para Jira (Zephyr Scale) com ciclos e métricas de execução."
+  },
+  "stages": [
+   "plan",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Test cases in Jira",
+    "Test cycles and executions",
+    "Execution metrics",
+    "API automation integration",
+    "Traceability to user stories"
+   ],
+   "pt": [
+    "Casos de teste no Jira",
+    "Ciclos e execuções de teste",
+    "Métricas de execução",
+    "Integração com automação via API",
+    "Rastreio com histórias de usuário"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "jira",
+   "github-actions",
+   "jenkins",
+   "selenium"
+  ],
+  "color": "#0E6E8C",
+  "popular": true
+ },
+ {
+  "id": "qase",
+  "name": "Qase",
+  "sub": "gestao-testes",
+  "desc": {
+   "en": "Manual and automated test management platform with CI integration.",
+   "pt": "Plataforma de gestão de testes manuais e automatizados, com integração a CI."
+  },
+  "stages": [
+   "plan",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Test cases and plans",
+    "Manual and automated runs",
+    "QA reports and dashboards",
+    "Jira and GitHub integration",
+    "Import results from frameworks"
+   ],
+   "pt": [
+    "Casos e planos de teste",
+    "Execuções manuais e automatizadas",
+    "Relatórios e dashboards de QA",
+    "Integração com Jira e GitHub",
+    "Importação de resultados de frameworks"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "jira",
+   "github-actions",
+   "playwright",
+   "cypress"
+  ],
+  "color": "#5A3FE0",
+  "popular": false
+ },
+ {
+  "id": "browserstack",
+  "name": "BrowserStack",
+  "sub": "gestao-testes",
+  "desc": {
+   "en": "Cloud of real browsers and devices for web and mobile testing.",
+   "pt": "Nuvem de navegadores e dispositivos reais para testes web e mobile."
+  },
+  "stages": [
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Tests on real browsers and devices",
+    "Automated cloud tests",
+    "Logs and visual debugging",
+    "Accessibility testing",
+    "Selenium and Cypress integration"
+   ],
+   "pt": [
+    "Testes em navegadores e dispositivos reais",
+    "Testes automatizados em nuvem",
+    "Logs e depuração visual",
+    "Testes de acessibilidade",
+    "Integração com Selenium e Cypress"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "selenium",
+   "cypress",
+   "playwright",
+   "github-actions"
+  ],
+  "color": "#F79B2C",
+  "popular": true
+ },
+ {
+  "id": "sauce-labs",
+  "name": "Sauce Labs",
+  "sub": "gestao-testes",
+  "desc": {
+   "en": "Cloud testing platform for web and mobile apps, with a jobs API.",
+   "pt": "Plataforma de testes em nuvem para web e apps móveis, com API de jobs."
+  },
+  "stages": [
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Testing on real browsers and devices",
+    "Cloud-based automated testing",
+    "API to manage jobs",
+    "Mobile app testing",
+    "Integration with Selenium and Appium"
+   ],
+   "pt": [
+    "Testes em navegadores e dispositivos reais",
+    "Testes automatizados em nuvem",
+    "API para gerenciar jobs",
+    "Testes de apps móveis",
+    "Integração com Selenium e Appium"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "selenium",
+   "appium",
+   "github-actions",
+   "jenkins"
+  ],
+  "color": "#1B75BB",
+  "popular": true
+ },
+ {
+  "id": "k6",
+  "name": "k6",
+  "sub": "performance",
+  "desc": {
+   "en": "Open source JavaScript load testing tool from Grafana Labs.",
+   "pt": "Ferramenta open source de teste de carga em JavaScript, da Grafana Labs."
+  },
+  "stages": [
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Load and stress tests in JavaScript",
+    "Thresholds as pass/fail criteria",
+    "Runs in CI/CD pipelines",
+    "Metrics built into Grafana",
+    "Cloud load execution"
+   ],
+   "pt": [
+    "Testes de carga e estresse em JavaScript",
+    "Thresholds como critérios de aprovação",
+    "Execução em pipelines de CI/CD",
+    "Métricas integradas ao Grafana",
+    "Execução de carga na nuvem"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "grafana",
+   "github-actions",
+   "docker",
+   "kubernetes"
+  ],
+  "color": "#7D64FF",
+  "popular": true
+ },
+ {
+  "id": "lighthouse",
+  "name": "Lighthouse",
+  "sub": "performance",
+  "desc": {
+   "en": "Automated audit of performance, accessibility, and SEO on web pages.",
+   "pt": "Auditoria automatizada de desempenho, acessibilidade e SEO em páginas web."
+  },
+  "stages": [
+   "test",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Core Web Vitals metrics",
+    "Accessibility audit",
+    "SEO and best practices score",
+    "HTML and JSON reports",
+    "CI integration"
+   ],
+   "pt": [
+    "Métricas de Core Web Vitals",
+    "Auditoria de acessibilidade",
+    "Score de SEO e boas práticas",
+    "Relatórios em HTML e JSON",
+    "Integração com CI"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "github-actions",
+   "vercel",
+   "playwright",
+   "jest"
+  ],
+  "color": "#F44B21",
+  "popular": true
+ },
+ {
+  "id": "sonarqube",
+  "name": "SonarQube",
+  "sub": "qualidade-seguranca",
+  "desc": {
+   "en": "Static code analysis for bugs, code smells, and vulnerabilities.",
+   "pt": "Análise estática de código para bugs, code smells e vulnerabilidades."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Bug and code smell detection",
+    "Coverage quality gates",
+    "Security hotspots",
+    "Technical debt and metrics",
+    "Pull request analysis"
+   ],
+   "pt": [
+    "Detecção de bugs e code smells",
+    "Quality gates de cobertura",
+    "Hotspots de segurança",
+    "Dívida técnica e métricas",
+    "Análise em pull requests"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "github-actions",
+   "jenkins",
+   "vs-code"
+  ],
+  "color": "#4E9BCD",
+  "popular": true
+ },
+ {
+  "id": "snyk",
+  "name": "Snyk",
+  "sub": "qualidade-seguranca",
+  "desc": {
+   "en": "Vulnerability detection in dependencies, code, containers, and IaC.",
+   "pt": "Detecção de vulnerabilidades em dependências, código, containers e IaC."
+  },
+  "stages": [
+   "build",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "Dependency vulnerabilities",
+    "Static code analysis (SAST)",
+    "Container image scanning",
+    "Fix suggestions",
+    "Continuous project monitoring"
+   ],
+   "pt": [
+    "Vulnerabilidades em dependências",
+    "Análise estática de código (SAST)",
+    "Scan de imagens de container",
+    "Sugestões de correção",
+    "Monitoramento contínuo de projetos"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "docker",
+   "kubernetes",
+   "vs-code"
+  ],
+  "color": "#4C4A73",
+  "popular": true
+ },
+ {
+  "id": "semgrep",
+  "name": "Semgrep",
+  "sub": "qualidade-seguranca",
+  "desc": {
+   "en": "Fast static analysis with customizable security and quality rules.",
+   "pt": "Análise estática rápida com regras customizáveis de segurança e qualidade."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "SAST with custom rules",
+    "Security rules library",
+    "Scanning on pull requests",
+    "Secret detection",
+    "Rules written in YAML"
+   ],
+   "pt": [
+    "SAST com regras customizáveis",
+    "Biblioteca de regras de segurança",
+    "Varredura em pull requests",
+    "Detecção de segredos",
+    "Regras escritas em YAML"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "github-actions",
+   "gitlab",
+   "vs-code"
+  ],
+  "color": "#2BB673",
+  "popular": true
+ },
+ {
+  "id": "checkmarx",
+  "name": "Checkmarx",
+  "sub": "qualidade-seguranca",
+  "desc": {
+   "en": "Enterprise AppSec platform with SAST, composition analysis, and DAST.",
+   "pt": "Plataforma AppSec empresarial com SAST, análise de composição e DAST."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "SAST on source code",
+    "Software composition analysis (SCA)",
+    "Security built into pipelines",
+    "Compliance reports",
+    "Vulnerability prioritization"
+   ],
+   "pt": [
+    "SAST em código-fonte",
+    "Análise de composição (SCA)",
+    "Segurança integrada a pipelines",
+    "Relatórios de conformidade",
+    "Priorização de vulnerabilidades"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "github",
+   "gitlab",
+   "jenkins",
+   "jira"
+  ],
+  "color": "#0A6EBD",
+  "popular": true
+ },
+ {
+  "id": "owasp-zap",
+  "name": "OWASP ZAP",
+  "sub": "qualidade-seguranca",
+  "desc": {
+   "en": "Open source web security scanner for DAST and penetration testing.",
+   "pt": "Scanner open source de segurança web para testes DAST e de penetração."
+  },
+  "stages": [
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "DAST scanner for web apps",
+    "Spider and active scanning",
+    "Passive mode for CI",
+    "Automation scripts",
+    "Vulnerability reports"
+   ],
+   "pt": [
+    "Scanner DAST de aplicações web",
+    "Spider e varredura ativa",
+    "Modo passivo para CI",
+    "Scripts de automação",
+    "Relatórios de vulnerabilidades"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "github-actions",
+   "jenkins",
+   "docker",
+   "burp-suite"
+  ],
+  "color": "#0086C9",
+  "popular": true
+ },
+ {
+  "id": "burp-suite",
+  "name": "Burp Suite",
+  "sub": "qualidade-seguranca",
+  "desc": {
+   "en": "Web security testing suite for pentests and manual scanning.",
+   "pt": "Suíte de testes de segurança web para pentest e varredura manual."
+  },
+  "stages": [
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "HTTP interception proxy",
+    "Web vulnerability scanner",
+    "Repeater and Intruder",
+    "BApp Store extensions",
+    "Manual security testing"
+   ],
+   "pt": [
+    "Proxy de interceptação HTTP",
+    "Scanner de vulnerabilidades web",
+    "Repeater e Intruder",
+    "Extensões pela BApp Store",
+    "Testes manuais de segurança"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "jira",
+   "jenkins",
+   "github-actions",
+   "gitlab"
+  ],
+  "color": "#FF6633",
+  "popular": true
+ },
+ {
+  "id": "codecov",
+  "name": "Codecov",
+  "sub": "qualidade-seguranca",
+  "desc": {
+   "en": "Test coverage reports integrated with pull requests.",
+   "pt": "Relatórios de cobertura de testes integrados a pull requests."
+  },
+  "stages": [
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Coverage per pull request",
+    "Automatic PR comments",
+    "Coverage gates",
+    "Coverage trends over time",
+    "Report uploads from many CIs"
+   ],
+   "pt": [
+    "Cobertura por pull request",
+    "Comentários automáticos em PRs",
+    "Gates de cobertura",
+    "Tendência de cobertura ao longo do tempo",
+    "Upload de relatórios de vários CIs"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "github",
+   "github-actions",
+   "gitlab",
+   "jest"
+  ],
+  "color": "#F01F7A",
+  "popular": true
+ },
+ {
+  "id": "draw-io",
+  "name": "draw.io",
+  "sub": "arquitetura",
+  "desc": {
+   "en": "Free, open source diagram editor with local or cloud storage.",
+   "pt": "Editor de diagramas gratuito e open source, com armazenamento local ou em nuvem."
+  },
+  "stages": [
+   "design",
+   "plan"
+  ],
+  "uses": {
+   "en": [
+    "Architecture and flow diagrams",
+    "UML and network diagrams",
+    "Local or Google Drive storage",
+    "Confluence and Jira integration",
+    "SVG and PNG export"
+   ],
+   "pt": [
+    "Diagramas de arquitetura e fluxo",
+    "Diagramas UML e de rede",
+    "Armazenamento local ou no Google Drive",
+    "Integração com Confluence e Jira",
+    "Exportação em SVG e PNG"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "google-drive",
+   "confluence",
+   "jira",
+   "vs-code"
+  ],
+  "color": "#F08705",
+  "popular": true
+ },
+ {
+  "id": "lucidchart",
+  "name": "Lucidchart",
+  "sub": "arquitetura",
+  "desc": {
+   "en": "Collaborative diagramming platform for flows, architecture, and processes.",
+   "pt": "Plataforma de diagramação colaborativa para fluxos, arquitetura e processos."
+  },
+  "stages": [
+   "design",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Flow and architecture diagrams",
+    "Real-time collaboration",
+    "Ready-made diagram templates",
+    "Jira and Confluence integration",
+    "AI assistants edit diagrams"
+   ],
+   "pt": [
+    "Diagramas de fluxo e arquitetura",
+    "Colaboração em tempo real",
+    "Modelos prontos de diagrama",
+    "Integração com Jira e Confluence",
+    "Edição de diagramas por assistentes de IA"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "microsoft-teams",
+   "slack",
+   "jira",
+   "google-drive"
+  ],
+  "color": "#F4B400",
+  "popular": true
+ },
+ {
+  "id": "excalidraw",
+  "name": "Excalidraw",
+  "sub": "arquitetura",
+  "desc": {
+   "en": "Open source hand-drawn whiteboard for architecture sketches.",
+   "pt": "Quadro de desenho à mão livre open source para esboços de arquitetura."
+  },
+  "stages": [
+   "design",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Hand-drawn architecture sketches",
+    "Real-time collaboration",
+    "Reusable shape libraries",
+    "SVG and PNG export",
+    "Open source tool"
+   ],
+   "pt": [
+    "Esboços de arquitetura à mão livre",
+    "Colaboração em tempo real",
+    "Bibliotecas de formas reutilizáveis",
+    "Exportação em SVG e PNG",
+    "Ferramenta open source"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "github",
+   "vs-code",
+   "slack",
+   "notion"
+  ],
+  "color": "#6965DB",
+  "popular": true
+ },
+ {
+  "id": "mermaid",
+  "name": "Mermaid",
+  "sub": "arquitetura",
+  "desc": {
+   "en": "Text-based diagrams as code (flows, sequences, ER) rendered in Markdown.",
+   "pt": "Diagramas como código em texto (fluxos, sequência, ER) renderizados em Markdown."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Diagrams as text code",
+    "Flows and sequence diagrams",
+    "ER and state diagrams",
+    "Native rendering on GitHub and GitLab",
+    "Versioned alongside code"
+   ],
+   "pt": [
+    "Diagramas como código em texto",
+    "Fluxos e diagramas de sequência",
+    "Diagramas ER e de estados",
+    "Renderização nativa no GitHub e GitLab",
+    "Versionamento junto ao código"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "github",
+   "gitlab",
+   "notion",
+   "vs-code"
+  ],
+  "color": "#FF3670",
+  "popular": true
+ },
+ {
+  "id": "structurizr",
+  "name": "Structurizr",
+  "sub": "arquitetura",
+  "desc": {
+   "en": "C4 architecture models as code, from context to components.",
+   "pt": "Modelos C4 de arquitetura como código, do contexto aos componentes."
+  },
+  "stages": [
+   "design",
+   "plan"
+  ],
+  "uses": {
+   "en": [
+    "C4 models (context to components)",
+    "Architecture as code (DSL)",
+    "Diagrams generated from model",
+    "Versioned architecture docs",
+    "Views for design review"
+   ],
+   "pt": [
+    "Modelos C4 (contexto a componentes)",
+    "Arquitetura como código (DSL)",
+    "Diagramas gerados a partir do modelo",
+    "Documentação de arquitetura versionada",
+    "Visualizações para revisão de design"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "github",
+   "gitlab",
+   "vs-code"
+  ],
+  "color": "#1168BD",
+  "popular": true
+ },
+ {
+  "id": "backstage",
+  "name": "Backstage",
+  "sub": "arquitetura",
+  "desc": {
+   "en": "Open source portal for service catalog, templates, and technical docs.",
+   "pt": "Portal open source para catálogo de serviços, templates e documentação técnica."
+  },
+  "stages": [
+   "operate",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Service and component catalog",
+    "Project templates (scaffolder)",
+    "Technical docs in the portal",
+    "Service owner view",
+    "Plugins for internal tools"
+   ],
+   "pt": [
+    "Catálogo de serviços e componentes",
+    "Templates de projeto (scaffolder)",
+    "Documentação técnica no portal",
+    "Visão de donos dos serviços",
+    "Plugins para ferramentas internas"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "github",
+   "kubernetes",
+   "jira",
+   "aws"
+  ],
+  "color": "#9BF0E1",
+  "popular": true
+ },
+ {
+  "id": "vitest",
+  "name": "Vitest",
+  "sub": "testes-auto",
+  "desc": {
+   "en": "Fast unit testing framework native to the Vite ecosystem.",
+   "pt": "Framework de testes unitários rápido, nativo do ecossistema Vite."
+  },
+  "stages": [
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "JavaScript and TypeScript unit tests",
+    "Jest API compatible",
+    "Watch mode with fast reload",
+    "Component tests in the browser",
+    "Built-in coverage reports"
+   ],
+   "pt": [
+    "Testes unitários em JavaScript e TypeScript",
+    "Compatível com API do Jest",
+    "Modo watch com recarga rápida",
+    "Testes de componentes no navegador",
+    "Relatórios de cobertura integrados"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "vite",
+   "github-actions",
+   "vs-code",
+   "codecov"
+  ],
+  "color": "#6E9F18",
+  "popular": true,
+  "mcp_check": true
+ },
+ {
+  "id": "robot-framework",
+  "name": "Robot Framework",
+  "sub": "testes-auto",
+  "desc": {
+   "en": "Test automation framework with keyword syntax, extensible in Python.",
+   "pt": "Framework de automação de testes com sintaxe por palavras-chave, extensível em Python."
+  },
+  "stages": [
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Acceptance tests by keywords",
+    "Web, API, and mobile by libraries",
+    "HTML execution reports",
+    "Extensible in Python",
+    "CI and Jira integration"
+   ],
+   "pt": [
+    "Testes de aceitação por palavras-chave",
+    "Testes web, API e mobile por bibliotecas",
+    "Relatórios HTML de execução",
+    "Extensível em Python",
+    "Integração com CI e Jira"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "selenium",
+   "appium",
+   "jenkins",
+   "jira"
+  ],
+  "color": "#00C1DE",
+  "popular": false,
+  "mcp_check": true
+ },
+ {
+  "id": "eslint",
+  "name": "ESLint",
+  "sub": "qualidade-seguranca",
+  "desc": {
+   "en": "Open source linter for JavaScript and TypeScript, with configurable rules.",
+   "pt": "Linter open source para JavaScript e TypeScript, com regras configuráveis."
+  },
+  "stages": [
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Detects code errors and patterns",
+    "Project-specific custom rules",
+    "Automatic issue fixing",
+    "Plugins for React and Vue",
+    "Editor and CI integration"
+   ],
+   "pt": [
+    "Detecção de erros e padrões no código",
+    "Regras customizáveis por projeto",
+    "Correção automática de problemas",
+    "Plugins para React e Vue",
+    "Integração com editores e CI"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "github-actions",
+   "vs-code",
+   "prettier",
+   "react"
+  ],
+  "color": "#4B32C3",
+  "popular": true,
+  "mcp_check": true
+ },
+ {
+  "id": "prettier",
+  "name": "Prettier",
+  "sub": "qualidade-seguranca",
+  "desc": {
+   "en": "Opinionated code formatter for JavaScript, CSS, Markdown, and more.",
+   "pt": "Formatador de código opinativo para JavaScript, CSS, Markdown e outras linguagens."
+  },
+  "stages": [
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Automatic code formatting",
+    "Minimal configuration",
+    "Editor integration",
+    "Format checks in CI",
+    "Multi-language support"
+   ],
+   "pt": [
+    "Formatação automática de código",
+    "Configuração mínima",
+    "Integração com editores",
+    "Verificação de formatação em CI",
+    "Suporte a várias linguagens"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "vs-code",
+   "github-actions",
+   "eslint",
+   "husky"
+  ],
+  "color": "#F7B93E",
+  "popular": true,
+  "mcp_check": true
+ },
+ {
+  "id": "jmeter",
+  "name": "JMeter",
+  "sub": "performance",
+  "desc": {
+   "en": "Open source load testing tool for web applications and APIs.",
+   "pt": "Ferramenta open source de teste de carga para aplicações web e APIs."
+  },
+  "stages": [
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "HTTP and API load tests",
+    "GUI test plan",
+    "Headless run in CI",
+    "Latency and throughput reports",
+    "Extensible by plugins"
+   ],
+   "pt": [
+    "Testes de carga em HTTP e APIs",
+    "Plano de testes em interface gráfica",
+    "Execução headless em CI",
+    "Relatórios de latência e throughput",
+    "Extensível por plugins"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "jenkins",
+   "github-actions",
+   "docker",
+   "grafana"
+  ],
+  "color": "#D22128",
+  "popular": true,
+  "mcp_check": true
+ },
+ {
+  "id": "locust",
+  "name": "Locust",
+  "sub": "performance",
+  "desc": {
+   "en": "Python load testing tool, with scenarios written in code.",
+   "pt": "Ferramenta de teste de carga em Python, com cenários escritos em código."
+  },
+  "stages": [
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Load scenarios written in Python",
+    "Web UI for monitoring",
+    "Tests distributed across nodes",
+    "HTTP API testing",
+    "CI and Docker integration"
+   ],
+   "pt": [
+    "Cenários de carga escritos em Python",
+    "Interface web de acompanhamento",
+    "Testes distribuídos em vários nós",
+    "Testes de APIs HTTP",
+    "Integração com CI e Docker"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "docker",
+   "kubernetes",
+   "github-actions",
+   "grafana"
+  ],
+  "color": "#78D64B",
+  "popular": false,
+  "mcp_check": true
+ },
+ {
+  "id": "gatling",
+  "name": "Gatling",
+  "sub": "performance",
+  "desc": {
+   "en": "Load testing tool with scenarios written in Scala, Java, or Kotlin.",
+   "pt": "Ferramenta de teste de carga com cenários em Scala, Java ou Kotlin."
+  },
+  "stages": [
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Load scenarios as code",
+    "Detailed HTML reports",
+    "HTTP, WebSocket, and MQTT tests",
+    "Jenkins and GitLab CI integration",
+    "Distributed cloud execution"
+   ],
+   "pt": [
+    "Cenários de carga como código",
+    "Relatórios HTML detalhados",
+    "Testes de HTTP, WebSocket e MQTT",
+    "Integração com Jenkins e GitLab CI",
+    "Execução distribuída na nuvem"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "jenkins",
+   "gitlab",
+   "github-actions",
+   "docker"
+  ],
+  "color": "#FF7300",
+  "popular": false,
+  "mcp_check": true
+ },
+ {
+  "id": "dependabot",
+  "name": "Dependabot",
+  "sub": "qualidade-seguranca",
+  "desc": {
+   "en": "Automatic dependency updates and GitHub vulnerability alerts.",
+   "pt": "Atualização automática de dependências e alertas de vulnerabilidade do GitHub."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Dependency update pull requests",
+    "Vulnerability alerts",
+    "Update grouping rules",
+    "Many package managers supported",
+    "Native GitHub Actions integration"
+   ],
+   "pt": [
+    "Pull requests de atualização de dependências",
+    "Alertas de vulnerabilidade",
+    "Regras de agrupamento de atualizações",
+    "Suporte a muitos gerenciadores de pacotes",
+    "Integração nativa ao GitHub Actions"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "github",
+   "github-actions",
+   "npm",
+   "docker"
+  ],
+  "color": "#025E8C",
+  "popular": true,
+  "mcp_check": true
+ },
+ {
+  "id": "plantuml",
+  "name": "PlantUML",
+  "sub": "arquitetura",
+  "desc": {
+   "en": "Text-based diagrams as code for UML, C4, and other diagram types.",
+   "pt": "Diagramas como código em texto para UML, C4 e outros tipos de diagrama."
+  },
+  "stages": [
+   "design"
+  ],
+  "uses": {
+   "en": [
+    "UML diagrams as code",
+    "Sequence and class diagrams",
+    "C4 models with dedicated library",
+    "SVG and PNG rendering",
+    "Confluence and VS Code integration"
+   ],
+   "pt": [
+    "Diagramas UML como código",
+    "Diagramas de sequência e de classes",
+    "Modelos C4 com biblioteca dedicada",
+    "Renderização em SVG e PNG",
+    "Integração com Confluence e VS Code"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "confluence",
+   "vs-code",
+   "github",
+   "jira"
+  ],
+  "color": "#FEFECE",
+  "popular": true,
+  "mcp_check": true
+ },
+ {
+  "id": "icepanel",
+  "name": "IcePanel",
+  "sub": "arquitetura",
+  "desc": {
+   "en": "Collaborative C4 architecture modeling, with current and planned views.",
+   "pt": "Plataforma de modelagem de arquitetura C4 colaborativa, com visão atual e planejada."
+  },
+  "stages": [
+   "design",
+   "plan"
+  ],
+  "uses": {
+   "en": [
+    "Collaborative C4 models",
+    "Current and planned architecture views",
+    "Diagrams synced with the model",
+    "Component documentation",
+    "Repository integration"
+   ],
+   "pt": [
+    "Modelos C4 colaborativos",
+    "Visões de arquitetura atual e planejada",
+    "Diagramas sincronizados com o modelo",
+    "Documentação de componentes",
+    "Integração com repositórios"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "github",
+   "jira",
+   "aws",
+   "backstage"
+  ],
+  "color": "#2F6BFF",
+  "popular": false,
+  "mcp_check": true
+ },
+ {
+  "id": "archi",
+  "name": "Archi",
+  "sub": "arquitetura",
+  "desc": {
+   "en": "Open source ArchiMate modeling tool, with views and reports.",
+   "pt": "Ferramenta open source para modelagem em ArchiMate, com visões e relatórios."
+  },
+  "stages": [
+   "design"
+  ],
+  "uses": {
+   "en": [
+    "ArchiMate modeling",
+    "Enterprise architecture views",
+    "HTML report export",
+    "Shared model repository",
+    "Plugins and scripts in jArchi"
+   ],
+   "pt": [
+    "Modelagem em ArchiMate",
+    "Visões de arquitetura corporativa",
+    "Exportação de relatórios HTML",
+    "Repositório de modelos compartilhado",
+    "Plugins e scripts em jArchi"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "github",
+   "sparx-enterprise-architect",
+   "draw-io",
+   "confluence"
+  ],
+  "color": "#B8D432",
+  "popular": false,
+  "mcp_check": true
+ },
+ {
+  "id": "enterprise-architect",
+  "name": "Enterprise Architect",
+  "sub": "arquitetura",
+  "desc": {
+   "en": "UML, ArchiMate, and BPMN modeling tool from Sparx Systems.",
+   "pt": "Ferramenta de modelagem UML, ArchiMate e BPMN da Sparx Systems."
+  },
+  "stages": [
+   "design",
+   "plan"
+  ],
+  "uses": {
+   "en": [
+    "UML and ArchiMate modeling",
+    "BPMN process modeling",
+    "Code generation from models",
+    "Requirements traceability",
+    "Shared team model repository"
+   ],
+   "pt": [
+    "Modelagem UML e ArchiMate",
+    "Modelagem de processos BPMN",
+    "Geração de código a partir de modelos",
+    "Rastreabilidade de requisitos",
+    "Repositório de modelos em equipe"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "jira",
+   "github",
+   "confluence",
+   "visual-studio"
+  ],
+  "color": "#B8A146",
+  "popular": false,
+  "mcp_check": true
+ },
+ {
+  "id": "lambdatest",
+  "name": "LambdaTest",
+  "sub": "gestao-testes",
+  "desc": {
+   "en": "Cloud testing platform for web and mobile on real browsers.",
+   "pt": "Plataforma de testes em nuvem para web e mobile, com execução em navegadores reais."
+  },
+  "stages": [
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Tests on real browsers and devices",
+    "Automated cloud testing",
+    "Visual regression testing",
+    "Accessibility testing",
+    "Selenium, Cypress, and Playwright integration"
+   ],
+   "pt": [
+    "Testes em navegadores e dispositivos reais",
+    "Testes automatizados em nuvem",
+    "Testes de regressão visual",
+    "Testes de acessibilidade",
+    "Integração com Selenium, Cypress e Playwright"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "selenium",
+   "cypress",
+   "playwright",
+   "github-actions"
+  ],
+  "color": "#E0287D",
+  "popular": false,
+  "mcp_check": true
+ }
+]

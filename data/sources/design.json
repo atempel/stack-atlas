@@ -1,0 +1,1699 @@
+[
+ {
+  "id": "figma",
+  "name": "Figma",
+  "sub": "ui-design",
+  "desc": {
+   "en": "Collaborative interface design, prototypes, and design systems in the browser.",
+   "pt": "Design colaborativo de interfaces, protótipos e design systems no navegador."
+  },
+  "stages": [
+   "design",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Screens, components, and variants",
+    "Interactive prototypes",
+    "Auto layout and variables",
+    "Dev Mode for handoff",
+    "Real-time comments and review"
+   ],
+   "pt": [
+    "Telas, componentes e variantes",
+    "Protótipos interativos",
+    "Auto layout e variáveis",
+    "Dev Mode para handoff",
+    "Comentários e revisão em tempo real"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "slack",
+   "jira",
+   "notion",
+   "github",
+   "storybook",
+   "vs-code"
+  ],
+  "color": "#F24E1E",
+  "popular": true
+ },
+ {
+  "id": "sketch",
+  "name": "Sketch",
+  "sub": "ui-design",
+  "desc": {
+   "en": "Mac interface editor with symbol libraries and plugins.",
+   "pt": "Editor de interface para Mac com bibliotecas de símbolos e plugins."
+  },
+  "stages": [
+   "design"
+  ],
+  "uses": {
+   "en": [
+    "Screens and reusable symbols",
+    "Shared libraries",
+    "Plugins and Mac ecosystem",
+    "Asset export"
+   ],
+   "pt": [
+    "Telas e símbolos reutilizáveis",
+    "Bibliotecas compartilhadas",
+    "Plugins e ecossistema Mac",
+    "Exportação de assets"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "zeplin",
+   "notion",
+   "slack",
+   "jira",
+   "github"
+  ],
+  "color": "#FDAD00",
+  "popular": true
+ },
+ {
+  "id": "penpot",
+  "name": "Penpot",
+  "sub": "ui-design",
+  "desc": {
+   "en": "Open source design tool with native SVG and self-hosting.",
+   "pt": "Ferramenta de design open source, com SVG nativo e self-hosting."
+  },
+  "stages": [
+   "design",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Open source interface design",
+    "Components and variants",
+    "Real-time collaboration",
+    "Self-hosting the platform",
+    "Export to SVG and CSS"
+   ],
+   "pt": [
+    "Design de interfaces open source",
+    "Componentes e variantes",
+    "Colaboração em tempo real",
+    "Self-hosting da plataforma",
+    "Exportação em SVG e CSS"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "github",
+   "slack",
+   "docker",
+   "vs-code"
+  ],
+  "color": "#00A99D",
+  "popular": false
+ },
+ {
+  "id": "adobe-xd",
+  "name": "Adobe XD",
+  "sub": "ui-design",
+  "desc": {
+   "en": "Adobe UI design and prototyping, in maintenance mode since 2024.",
+   "pt": "Design de UI e protótipos da Adobe, em modo de manutenção desde 2024."
+  },
+  "stages": [
+   "design",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Wireframes and prototypes",
+    "Sharing with a link",
+    "Reusable components",
+    "Prototypes with microinteractions"
+   ],
+   "pt": [
+    "Wireframes e protótipos",
+    "Compartilhamento com link",
+    "Componentes repetíveis",
+    "Protótipos com microinterações"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "photoshop",
+   "illustrator",
+   "slack",
+   "jira",
+   "notion"
+  ],
+  "color": "#FF61F6",
+  "popular": false
+ },
+ {
+  "id": "framer",
+  "name": "Framer",
+  "sub": "ui-design",
+  "desc": {
+   "en": "Website and prototype builder with AI, direct publishing, and React code.",
+   "pt": "Construtor de sites e protótipos com IA, publicação direta e código React."
+  },
+  "stages": [
+   "design",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "No-code responsive websites",
+    "Interactive prototypes",
+    "Publishing with a custom domain",
+    "React components"
+   ],
+   "pt": [
+    "Sites responsivos sem código",
+    "Protótipos interativos",
+    "Publicação com domínio próprio",
+    "Componentes em React"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "figma",
+   "github",
+   "google-drive",
+   "notion",
+   "slack"
+  ],
+  "color": "#0055FF",
+  "popular": true
+ },
+ {
+  "id": "webflow",
+  "name": "Webflow",
+  "sub": "ui-design",
+  "desc": {
+   "en": "Visual website builder with CMS, hosting, and clean code export.",
+   "pt": "Construtor visual de sites com CMS, hospedagem e exportação de código limpo."
+  },
+  "stages": [
+   "design",
+   "release",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Visual responsive websites",
+    "CMS and collections",
+    "Hosting and domains",
+    "E-commerce",
+    "No-code interactions"
+   ],
+   "pt": [
+    "Sites responsivos visuais",
+    "CMS e coleções",
+    "Hospedagem e domínios",
+    "E-commerce",
+    "Interações sem código"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "figma",
+   "google-analytics",
+   "zapier",
+   "slack",
+   "hubspot"
+  ],
+  "color": "#4353FF",
+  "popular": true
+ },
+ {
+  "id": "uizard",
+  "name": "Uizard",
+  "sub": "ui-design",
+  "desc": {
+   "en": "Generates screens and prototypes from text, sketches, and images with AI.",
+   "pt": "Gera telas e protótipos a partir de texto, esboços e imagens com IA."
+  },
+  "stages": [
+   "design",
+   "plan"
+  ],
+  "uses": {
+   "en": [
+    "Screen generation from text",
+    "Turn sketches into screens",
+    "Clickable prototypes",
+    "Interface templates",
+    "Team collaboration"
+   ],
+   "pt": [
+    "Geração de telas por texto",
+    "Transformar esboço em tela",
+    "Protótipos clicáveis",
+    "Templates de interface",
+    "Colaboração em equipe"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "figma",
+   "slack",
+   "notion",
+   "jira",
+   "google-drive"
+  ],
+  "color": "#5B4BFF",
+  "popular": false
+ },
+ {
+  "id": "relume",
+  "name": "Relume",
+  "sub": "ui-design",
+  "desc": {
+   "en": "Generates sitemaps, wireframes, and components with AI, exportable to Figma.",
+   "pt": "Gera sitemaps, wireframes e componentes de site com IA, exportáveis ao Figma."
+  },
+  "stages": [
+   "plan",
+   "design"
+  ],
+  "uses": {
+   "en": [
+    "AI-generated sitemap",
+    "Section wireframes",
+    "Component library",
+    "Export to Figma",
+    "Webflow integration"
+   ],
+   "pt": [
+    "Sitemap gerado com IA",
+    "Wireframes de seções",
+    "Biblioteca de componentes",
+    "Exportação para Figma",
+    "Integração com Webflow"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "figma",
+   "webflow",
+   "framer",
+   "notion",
+   "slack"
+  ],
+  "color": "#111111",
+  "popular": false
+ },
+ {
+  "id": "v0",
+  "name": "v0",
+  "sub": "ui-design",
+  "desc": {
+   "en": "Generates React and Tailwind interfaces from prompts, by Vercel.",
+   "pt": "Gera interfaces React e Tailwind a partir de prompts, da Vercel."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Interfaces from a prompt",
+    "React and Tailwind code",
+    "Visual iteration with chat",
+    "Deploy to Vercel",
+    "Import ready-made components"
+   ],
+   "pt": [
+    "Interfaces a partir de prompt",
+    "Código React e Tailwind",
+    "Iteração visual com chat",
+    "Deploy na Vercel",
+    "Importar componentes prontos"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "vercel",
+   "github",
+   "figma",
+   "claude",
+   "chatgpt"
+  ],
+  "color": "#000000",
+  "popular": true
+ },
+ {
+  "id": "photoshop",
+  "name": "Adobe Photoshop",
+  "sub": "grafico",
+  "desc": {
+   "en": "Pixel-based image editing, with Adobe Firefly generative features.",
+   "pt": "Edição de imagens em pixels, com recursos generativos da Adobe Firefly."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Pixel-based image editing",
+    "Compositing and masks",
+    "Generative Fill",
+    "Photo retouching",
+    "Export for web"
+   ],
+   "pt": [
+    "Edição de imagens em pixels",
+    "Composição e máscaras",
+    "Preenchimento generativo",
+    "Retoque fotográfico",
+    "Exportação para web"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": true,
+  "integrates": [
+   "illustrator",
+   "after-effects",
+   "figma",
+   "lightroom",
+   "claude"
+  ],
+  "color": "#31A8FF",
+  "popular": true
+ },
+ {
+  "id": "illustrator",
+  "name": "Adobe Illustrator",
+  "sub": "grafico",
+  "desc": {
+   "en": "Vector illustration and logos, the industry standard for SVG and print.",
+   "pt": "Ilustração vetorial e logotipos, padrão de mercado para SVG e impressão."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Vector illustration",
+    "Logos and icons",
+    "Vector typography",
+    "SVG and PDF export",
+    "Maps and infographics"
+   ],
+   "pt": [
+    "Ilustração vetorial",
+    "Logotipos e ícones",
+    "Tipografia vetorial",
+    "Exportação SVG e PDF",
+    "Mapas e infográficos"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": true,
+  "integrates": [
+   "photoshop",
+   "after-effects",
+   "figma",
+   "indesign",
+   "google-drive"
+  ],
+  "color": "#FF9A00",
+  "popular": true
+ },
+ {
+  "id": "affinity",
+  "name": "Affinity",
+  "sub": "grafico",
+  "desc": {
+   "en": "Graphic and photo design suite from Canva, with a one-time license.",
+   "pt": "Suíte de design gráfico e foto da Canva, com licença de compra única."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Vectors and page layout",
+    "RAW photo editing",
+    "Vector illustration",
+    "One-time purchase, no subscription"
+   ],
+   "pt": [
+    "Vetores e layout de página",
+    "Edição de fotos em RAW",
+    "Ilustração vetorial",
+    "Compra única, sem assinatura"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "photoshop",
+   "illustrator",
+   "canva",
+   "figma"
+  ],
+  "color": "#5C2D91",
+  "popular": false
+ },
+ {
+  "id": "canva",
+  "name": "Canva",
+  "sub": "grafico",
+  "desc": {
+   "en": "Quick design of graphics, presentations, and social media with templates.",
+   "pt": "Design rápido de peças gráficas, apresentações e social media com templates."
+  },
+  "stages": [
+   "design",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Social media graphics",
+    "Presentations and documents",
+    "Templates and branding",
+    "Collaborative editing",
+    "AI tools for images"
+   ],
+   "pt": [
+    "Peças para redes sociais",
+    "Apresentações e documentos",
+    "Templates e marca",
+    "Edição colaborativa",
+    "Ferramentas de IA para imagens"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "slack",
+   "google-drive",
+   "notion",
+   "figma",
+   "hubspot"
+  ],
+  "color": "#00C4CC",
+  "popular": true
+ },
+ {
+  "id": "procreate",
+  "name": "Procreate",
+  "sub": "grafico",
+  "desc": {
+   "en": "Digital painting and illustration for iPad, with brushes and layers.",
+   "pt": "Pintura e ilustração digital para iPad, com pincéis e camadas."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Freehand illustration",
+    "Brushes and layers",
+    "Frame-by-frame animation",
+    "Export to Photoshop"
+   ],
+   "pt": [
+    "Ilustração à mão livre",
+    "Pincéis e camadas",
+    "Animação frame a frame",
+    "Exportação para Photoshop"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "photoshop",
+   "affinity",
+   "figma",
+   "illustrator",
+   "dropbox"
+  ],
+  "color": "#2B2B2B",
+  "popular": false
+ },
+ {
+  "id": "blender",
+  "name": "Blender",
+  "sub": "grafico",
+  "desc": {
+   "en": "Open source 3D modeling and rendering, also used for UI objects.",
+   "pt": "Modelagem 3D e renderização open source, usada também para objetos de UI."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "3D modeling",
+    "Scene rendering",
+    "Animation and rigging",
+    "Icons and 3D objects for UI",
+    "Python scripts"
+   ],
+   "pt": [
+    "Modelagem 3D",
+    "Renderização de cenas",
+    "Animação e rigging",
+    "Ícones e objetos 3D para UI",
+    "Scripts em Python"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "unreal-engine",
+   "unity",
+   "photoshop",
+   "figma",
+   "github"
+  ],
+  "color": "#EA7600",
+  "popular": true
+ },
+ {
+  "id": "spline",
+  "name": "Spline",
+  "sub": "grafico",
+  "desc": {
+   "en": "Interactive 3D design for the web, with an AI scene generator.",
+   "pt": "Design 3D interativo para web, com gerador de cenas por IA."
+  },
+  "stages": [
+   "design",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "3D scenes in the browser",
+    "Interactions and events",
+    "Export to React",
+    "AI 3D generator",
+    "Scroll animations"
+   ],
+   "pt": [
+    "Cenas 3D no navegador",
+    "Interações e eventos",
+    "Exportação para React",
+    "Gerador de 3D com IA",
+    "Animações de scroll"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "figma",
+   "framer",
+   "webflow",
+   "unity",
+   "blender"
+  ],
+  "color": "#1C1C1C",
+  "popular": false
+ },
+ {
+  "id": "after-effects",
+  "name": "Adobe After Effects",
+  "sub": "grafico",
+  "desc": {
+   "en": "Motion graphics and animation with layered compositions and expressions.",
+   "pt": "Motion graphics e animação com composições em camadas e expressões."
+  },
+  "stages": [
+   "design",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "Layered motion graphics",
+    "Expressions and scripts",
+    "Interface animation",
+    "Integration with Premiere",
+    "Export to Lottie"
+   ],
+   "pt": [
+    "Motion graphics em camadas",
+    "Expressões e scripts",
+    "Animação de interfaces",
+    "Integração com Premiere",
+    "Exportação para Lottie"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "photoshop",
+   "illustrator",
+   "rive",
+   "lottiefiles",
+   "premiere-pro"
+  ],
+  "color": "#9999FF",
+  "popular": true
+ },
+ {
+  "id": "rive",
+  "name": "Rive",
+  "sub": "grafico",
+  "desc": {
+   "en": "Real-time interactive animations, with state machines for apps and web.",
+   "pt": "Animações interativas em tempo real, com máquinas de estado para apps e web."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "State machine animations",
+    "Interactive animated icons",
+    "Runtime for iOS and Android",
+    "Runtime for web",
+    "Figma integration"
+   ],
+   "pt": [
+    "Animações com máquina de estados",
+    "Ícones animados interativos",
+    "Runtime para iOS e Android",
+    "Runtime para web",
+    "Integração com Figma"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "figma",
+   "flutter",
+   "react",
+   "unity",
+   "lottiefiles"
+  ],
+  "color": "#E8423B",
+  "popular": false
+ },
+ {
+  "id": "lottiefiles",
+  "name": "LottieFiles",
+  "sub": "grafico",
+  "desc": {
+   "en": "Lightweight Lottie animation library and player, with editor and AI generation.",
+   "pt": "Biblioteca e player de animações Lottie leves, com editor e geração por IA."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Lottie animation library",
+    "Player for web and apps",
+    "Animation editor",
+    "AI animation generation",
+    "Lottie JSON export"
+   ],
+   "pt": [
+    "Biblioteca de animações Lottie",
+    "Player para web e apps",
+    "Editor de animação",
+    "Geração de animação com IA",
+    "Exportação de JSON Lottie"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "after-effects",
+   "figma",
+   "rive",
+   "react",
+   "flutter"
+  ],
+  "color": "#00DDB3",
+  "popular": true
+ },
+ {
+  "id": "midjourney",
+  "name": "Midjourney",
+  "sub": "grafico",
+  "desc": {
+   "en": "AI image generation from prompts, used for moodboards.",
+   "pt": "Geração de imagens por IA a partir de prompts, usada para moodboards."
+  },
+  "stages": [
+   "design",
+   "discover"
+  ],
+  "uses": {
+   "en": [
+    "Moodboards and references",
+    "Images from text",
+    "Variations and upscaling",
+    "Styles and prompt parameters"
+   ],
+   "pt": [
+    "Moodboards e referências",
+    "Imagens a partir de texto",
+    "Variações e upscale",
+    "Estilos e parâmetros de prompt"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "discord",
+   "photoshop",
+   "figma",
+   "canva",
+   "slack"
+  ],
+  "color": "#1E1E1E",
+  "popular": true
+ },
+ {
+  "id": "protopie",
+  "name": "ProtoPie",
+  "sub": "prototipo",
+  "desc": {
+   "en": "Advanced prototyping with sensors, variables, and no-code logic.",
+   "pt": "Prototipagem avançada com sensores, variáveis e lógica sem código."
+  },
+  "stages": [
+   "design",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Prototypes with logic and variables",
+    "Phone sensors and gestures",
+    "Complex interactions",
+    "Import from Figma and Sketch"
+   ],
+   "pt": [
+    "Protótipos com lógica e variáveis",
+    "Sensores e gestos de celular",
+    "Interações complexas",
+    "Importação do Figma e Sketch"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "figma",
+   "sketch",
+   "adobe-xd",
+   "illustrator",
+   "slack"
+  ],
+  "color": "#7A4DF7",
+  "popular": false
+ },
+ {
+  "id": "principle",
+  "name": "Principle",
+  "sub": "prototipo",
+  "desc": {
+   "en": "Animation and interactive prototypes for macOS, focused on screen transitions.",
+   "pt": "Animação e protótipos interativos para macOS, com foco em transições de tela."
+  },
+  "stages": [
+   "design",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Interface animations",
+    "Interactive prototypes",
+    "Transition timeline",
+    "Import from Figma and Sketch"
+   ],
+   "pt": [
+    "Animações de interface",
+    "Protótipos interativos",
+    "Timeline de transições",
+    "Importação do Figma e Sketch"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "figma",
+   "sketch",
+   "adobe-xd",
+   "illustrator",
+   "slack"
+  ],
+  "color": "#6B5CFF",
+  "popular": false
+ },
+ {
+  "id": "axure",
+  "name": "Axure RP",
+  "sub": "prototipo",
+  "desc": {
+   "en": "High-fidelity prototypes and app specs with conditional logic.",
+   "pt": "Protótipos de alta fidelidade e especificações para apps, com lógica condicional."
+  },
+  "stages": [
+   "design",
+   "plan"
+  ],
+  "uses": {
+   "en": [
+    "Prototypes with conditional logic",
+    "Functional specification",
+    "Component repository",
+    "Collaboration and review",
+    "Export to HTML"
+   ],
+   "pt": [
+    "Protótipos com lógica condicional",
+    "Especificação funcional",
+    "Repositório de componentes",
+    "Colaboração e revisão",
+    "Exportação para HTML"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "jira",
+   "confluence",
+   "figma",
+   "sketch",
+   "slack"
+  ],
+  "color": "#0077C8",
+  "popular": true
+ },
+ {
+  "id": "origami-studio",
+  "name": "Origami Studio",
+  "sub": "prototipo",
+  "desc": {
+   "en": "Meta's patch-based prototyping editor, used for reality apps.",
+   "pt": "Editor de protótipos da Meta, baseado em patches e usado em apps de realidade."
+  },
+  "stages": [
+   "design",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Prototypes with visual patches",
+    "Motion interactions",
+    "Figma integration",
+    "AR and app prototypes"
+   ],
+   "pt": [
+    "Protótipos com patches visuais",
+    "Interações de movimento",
+    "Integração com Figma",
+    "Protótipos de AR e apps"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "figma",
+   "sketch",
+   "adobe-xd",
+   "slack",
+   "github"
+  ],
+  "color": "#1877F2",
+  "popular": false
+ },
+ {
+  "id": "maze",
+  "name": "Maze",
+  "sub": "pesquisa",
+  "desc": {
+   "en": "Remote usability testing and user research, with metrics and analysis.",
+   "pt": "Testes de usabilidade remotos e pesquisa com usuários, com métricas e análise."
+  },
+  "stages": [
+   "test",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Prototype testing with users",
+    "Tree tests and card sorting",
+    "Task metrics",
+    "Research and surveys",
+    "Reports and insights"
+   ],
+   "pt": [
+    "Teste de protótipo com usuários",
+    "Testes de árvore e card sorting",
+    "Métricas de tarefa",
+    "Pesquisa e surveys",
+    "Relatórios e insights"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "figma",
+   "slack",
+   "notion",
+   "jira",
+   "dovetail"
+  ],
+  "color": "#6A3DEB",
+  "popular": true
+ },
+ {
+  "id": "dovetail",
+  "name": "Dovetail",
+  "sub": "pesquisa",
+  "desc": {
+   "en": "Research repository with transcription, tagging, and AI insight synthesis.",
+   "pt": "Repositório de pesquisa com transcrição, tagging e síntese de insights com IA."
+  },
+  "stages": [
+   "analyze",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Interview transcription",
+    "Tagging and themes",
+    "Insight synthesis",
+    "Research repository",
+    "Sharing evidence"
+   ],
+   "pt": [
+    "Transcrição de entrevistas",
+    "Tagging e temas",
+    "Síntese de insights",
+    "Repositório de pesquisa",
+    "Compartilhamento de evidências"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "slack",
+   "jira",
+   "notion",
+   "figma",
+   "zoom"
+  ],
+  "color": "#1F1F2E",
+  "popular": true
+ },
+ {
+  "id": "usertesting",
+  "name": "UserTesting",
+  "sub": "pesquisa",
+  "desc": {
+   "en": "Tests with real participants, session recordings, and feedback analysis.",
+   "pt": "Testes com participantes reais, gravações de sessão e análise de feedback."
+  },
+  "stages": [
+   "test",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Tests with real participants",
+    "Session recordings",
+    "Target audience panel",
+    "Feedback analysis",
+    "AI tools integration"
+   ],
+   "pt": [
+    "Testes com participantes reais",
+    "Gravações de sessão",
+    "Painel de público-alvo",
+    "Análise de feedback",
+    "Integração com ferramentas de IA"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "slack",
+   "jira",
+   "figma",
+   "zoom",
+   "salesforce"
+  ],
+  "color": "#0061FE",
+  "popular": true
+ },
+ {
+  "id": "lyssna",
+  "name": "Lyssna",
+  "sub": "pesquisa",
+  "desc": {
+   "en": "Quick design tests with users, such as first impression and card sort.",
+   "pt": "Testes rápidos de design com usuários, como primeira impressão e card sort."
+  },
+  "stages": [
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "First-impression testing",
+    "Card sorting and tree tests",
+    "Preference testing",
+    "Participant panel",
+    "Results reports"
+   ],
+   "pt": [
+    "Teste de primeira impressão",
+    "Card sorting e tree test",
+    "Teste de preferência",
+    "Painel de participantes",
+    "Relatórios de resultados"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "figma",
+   "slack",
+   "notion",
+   "zapier",
+   "miro"
+  ],
+  "color": "#3D5AFE",
+  "popular": false
+ },
+ {
+  "id": "optimal-workshop",
+  "name": "Optimal Workshop",
+  "sub": "pesquisa",
+  "desc": {
+   "en": "Information architecture research suite with card sorting and tree testing.",
+   "pt": "Suíte de pesquisa de arquitetura de informação com card sorting e tree test."
+  },
+  "stages": [
+   "test",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Card sorting",
+    "Tree testing",
+    "First-click testing",
+    "Navigation analysis",
+    "Sitemap mapping"
+   ],
+   "pt": [
+    "Card sorting",
+    "Tree testing",
+    "Teste de primeiro clique",
+    "Análise de navegação",
+    "Mapeamento de sitemap"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "figma",
+   "slack",
+   "zapier",
+   "miro",
+   "notion"
+  ],
+  "color": "#1A6FE0",
+  "popular": false
+ },
+ {
+  "id": "typeform",
+  "name": "Typeform",
+  "sub": "pesquisa",
+  "desc": {
+   "en": "Conversational forms and surveys, with conditional logic and live responses.",
+   "pt": "Formulários e surveys conversacionais, com lógica condicional e respostas ao vivo."
+  },
+  "stages": [
+   "discover",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Conversational surveys",
+    "Conditional logic",
+    "Sign-up forms",
+    "Response analysis",
+    "CRM integration"
+   ],
+   "pt": [
+    "Surveys conversacionais",
+    "Lógica condicional",
+    "Formulários de inscrição",
+    "Análise de respostas",
+    "Integração com CRMs"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "google-sheets",
+   "slack",
+   "hubspot",
+   "notion",
+   "zapier"
+  ],
+  "color": "#262627",
+  "popular": true
+ },
+ {
+  "id": "google-forms",
+  "name": "Google Forms",
+  "sub": "pesquisa",
+  "desc": {
+   "en": "Free Google tool for quizzes and quick response collection.",
+   "pt": "Formulários gratuitos do Google para questionários e coleta rápida de respostas."
+  },
+  "stages": [
+   "discover",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Quick quizzes",
+    "Response spreadsheet",
+    "Sections with logic",
+    "Link sharing",
+    "Integration with Sheets"
+   ],
+   "pt": [
+    "Questionários rápidos",
+    "Planilha de respostas",
+    "Seções com lógica",
+    "Compartilhamento por link",
+    "Integração com Sheets"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "google-sheets",
+   "google-drive",
+   "slack",
+   "zapier",
+   "notion"
+  ],
+  "color": "#7248B6",
+  "popular": true
+ },
+ {
+  "id": "lookback",
+  "name": "Lookback",
+  "sub": "pesquisa",
+  "desc": {
+   "en": "Live moderated interviews and tests, with recording, notes, and transcripts.",
+   "pt": "Entrevistas e testes moderados ao vivo, com gravação, notas e transcrição."
+  },
+  "stages": [
+   "discover",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Live moderated interviews",
+    "Screen and camera recording",
+    "Timestamped notes",
+    "Automatic transcription",
+    "Clip sharing"
+   ],
+   "pt": [
+    "Entrevistas moderadas ao vivo",
+    "Gravação de tela e câmera",
+    "Notas com timestamp",
+    "Transcrição automática",
+    "Compartilhamento de clipes"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "zoom",
+   "slack",
+   "dovetail",
+   "notion",
+   "jira"
+  ],
+  "color": "#FF5A36",
+  "popular": false
+ },
+ {
+  "id": "storybook",
+  "name": "Storybook",
+  "sub": "design-system",
+  "desc": {
+   "en": "Isolated UI component catalog, with tests and docs for React.",
+   "pt": "Catálogo de componentes de UI isolados, com testes e documentação para React."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Component catalog",
+    "Living documentation",
+    "Interface tests",
+    "Isolated states and variants",
+    "Design system publishing"
+   ],
+   "pt": [
+    "Catálogo de componentes",
+    "Documentação viva",
+    "Testes de interface",
+    "Estados e variantes isolados",
+    "Publicação de design system"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "chromatic",
+   "figma",
+   "vercel",
+   "github",
+   "vs-code"
+  ],
+  "color": "#FF4785",
+  "popular": true
+ },
+ {
+  "id": "zeroheight",
+  "name": "Zeroheight",
+  "sub": "design-system",
+  "desc": {
+   "en": "Design system documentation that syncs components and tokens from Figma.",
+   "pt": "Documentação de design system que sincroniza componentes e tokens do Figma."
+  },
+  "stages": [
+   "design",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Published style guide",
+    "Figma sync",
+    "Component documentation",
+    "Tokens and variables",
+    "Developer access"
+   ],
+   "pt": [
+    "Guia de estilo publicado",
+    "Sincronização com Figma",
+    "Documentação de componentes",
+    "Tokens e variáveis",
+    "Acesso para desenvolvedores"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "figma",
+   "storybook",
+   "zeplin",
+   "slack",
+   "notion"
+  ],
+  "color": "#1E1E1E",
+  "popular": false
+ },
+ {
+  "id": "supernova",
+  "name": "Supernova",
+  "sub": "design-system",
+  "desc": {
+   "en": "Design system platform that syncs tokens, Figma, and code.",
+   "pt": "Plataforma de design system que sincroniza tokens, Figma e código."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Token sync",
+    "Component documentation",
+    "Code pipeline",
+    "Figma integration",
+    "Design system versioning"
+   ],
+   "pt": [
+    "Sincronização de tokens",
+    "Documentação de componentes",
+    "Pipeline de código",
+    "Integração com Figma",
+    "Versionamento de design system"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "figma",
+   "storybook",
+   "github",
+   "tokens-studio",
+   "style-dictionary"
+  ],
+  "color": "#6A5CFF",
+  "popular": false
+ },
+ {
+  "id": "tokens-studio",
+  "name": "Tokens Studio",
+  "sub": "design-system",
+  "desc": {
+   "en": "Figma plugin to manage design tokens and export them to code.",
+   "pt": "Plugin do Figma para gerenciar design tokens e exportá-los para código."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Tokens in Figma",
+    "Themes and modes",
+    "GitHub sync",
+    "Export to Style Dictionary",
+    "Design variables"
+   ],
+   "pt": [
+    "Tokens no Figma",
+    "Temas e modos",
+    "Sincronização com GitHub",
+    "Export para Style Dictionary",
+    "Variáveis de design"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "figma",
+   "github",
+   "style-dictionary",
+   "supernova",
+   "storybook"
+  ],
+  "color": "#F7A14B",
+  "popular": true
+ },
+ {
+  "id": "chromatic",
+  "name": "Chromatic",
+  "sub": "design-system",
+  "desc": {
+   "en": "Visual testing and component review in Storybook, with catalog publishing.",
+   "pt": "Teste visual e revisão de componentes em Storybook, com publicação do catálogo."
+  },
+  "stages": [
+   "test",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Visual regression testing",
+    "UI change review",
+    "Storybook publishing",
+    "CI integration",
+    "Component approval"
+   ],
+   "pt": [
+    "Teste de regressão visual",
+    "Revisão de mudanças de UI",
+    "Publicação do Storybook",
+    "Integração com CI",
+    "Aprovação de componentes"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "storybook",
+   "github",
+   "github-actions",
+   "figma",
+   "slack"
+  ],
+  "color": "#FC521F",
+  "popular": false
+ },
+ {
+  "id": "knapsack",
+  "name": "Knapsack",
+  "sub": "design-system",
+  "desc": {
+   "en": "Design system platform connecting code components and Figma.",
+   "pt": "Plataforma de design system que conecta componentes de código e Figma."
+  },
+  "stages": [
+   "build",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Code component catalog",
+    "Figma sync",
+    "Usage documentation",
+    "Component governance",
+    "Adoption monitoring"
+   ],
+   "pt": [
+    "Catálogo de componentes em código",
+    "Sincronização com Figma",
+    "Documentação de uso",
+    "Governança de componentes",
+    "Monitoramento de adoção"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "figma",
+   "storybook",
+   "github",
+   "zeplin",
+   "slack"
+  ],
+  "color": "#2563EB",
+  "popular": false
+ },
+ {
+  "id": "style-dictionary",
+  "name": "Style Dictionary",
+  "sub": "design-system",
+  "desc": {
+   "en": "Open source tool that turns design tokens into CSS, iOS, and Android.",
+   "pt": "Ferramenta open source que transforma tokens de design em CSS, iOS e Android."
+  },
+  "stages": [
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Tokens for CSS and Sass",
+    "Export to iOS and Android",
+    "Custom transforms",
+    "JSON token format",
+    "Pipeline integration"
+   ],
+   "pt": [
+    "Tokens para CSS e Sass",
+    "Export para iOS e Android",
+    "Transformações customizadas",
+    "Formato JSON de tokens",
+    "Integração com pipelines"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "tokens-studio",
+   "figma",
+   "github",
+   "storybook",
+   "react"
+  ],
+  "color": "#2D3748",
+  "popular": true
+ },
+ {
+  "id": "zeplin",
+  "name": "Zeplin",
+  "sub": "handoff",
+  "desc": {
+   "en": "Design handoff with specs, asset export, and style guides.",
+   "pt": "Handoff de design com especificações, exportação de assets e guias de estilo."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Developer specifications",
+    "Asset export",
+    "Style guide",
+    "Integration with Sketch and Figma",
+    "Tokens and colors"
+   ],
+   "pt": [
+    "Especificações para desenvolvedores",
+    "Exportação de assets",
+    "Guia de estilo",
+    "Integração com Sketch e Figma",
+    "Tokens e cores"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "figma",
+   "sketch",
+   "adobe-xd",
+   "jira",
+   "slack"
+  ],
+  "color": "#FDBD39",
+  "popular": true
+ },
+ {
+  "id": "avocode",
+  "name": "Avocode",
+  "sub": "handoff",
+  "desc": {
+   "en": "Design inspection, asset export, and version comparison for developers.",
+   "pt": "Inspeção de designs, exportação de assets e comparação de versões para devs."
+  },
+  "stages": [
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Measurement and CSS inspection",
+    "Asset export",
+    "Version comparison",
+    "Integration with Figma and Sketch",
+    "Spec sharing"
+   ],
+   "pt": [
+    "Inspeção de medidas e CSS",
+    "Exportação de assets",
+    "Comparação de versões",
+    "Integração com Figma e Sketch",
+    "Compartilhamento de specs"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "figma",
+   "sketch",
+   "adobe-xd",
+   "jira",
+   "slack"
+  ],
+  "color": "#1A1A1A",
+  "popular": false
+ },
+ {
+  "id": "anima",
+  "name": "Anima",
+  "sub": "handoff",
+  "desc": {
+   "en": "Turns Figma and Sketch designs into React, HTML, and Vue code.",
+   "pt": "Transforma designs do Figma e Sketch em código React, HTML e Vue."
+  },
+  "stages": [
+   "build",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "React and HTML code export",
+    "Responsive components",
+    "Figma integration",
+    "Prototypes in code",
+    "Site and app builds"
+   ],
+   "pt": [
+    "Export de código React e HTML",
+    "Componentes responsivos",
+    "Integração com Figma",
+    "Protótipos em código",
+    "Build de sites e apps"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "figma",
+   "sketch",
+   "github",
+   "vercel",
+   "react"
+  ],
+  "color": "#6C3FF5",
+  "popular": false
+ },
+ {
+  "id": "locofy",
+  "name": "Locofy",
+  "sub": "handoff",
+  "desc": {
+   "en": "Converts Figma designs into production code with AI, for React and Flutter.",
+   "pt": "Converte designs do Figma em código de produção com IA, para React e Flutter."
+  },
+  "stages": [
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Figma to React and Next.js",
+    "Code for Flutter",
+    "Component mapping",
+    "AI code generation",
+    "Repository integration"
+   ],
+   "pt": [
+    "Figma para React e Next.js",
+    "Código para Flutter",
+    "Mapeamento de componentes",
+    "Geração de código com IA",
+    "Integração com repositório"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "figma",
+   "github",
+   "react",
+   "flutter",
+   "vercel"
+  ],
+  "color": "#3E6CF0",
+  "popular": false
+ }
+]

@@ -1,0 +1,1798 @@
+[
+ {
+  "id": "vs-code",
+  "name": "VS Code",
+  "sub": "ide",
+  "desc": {
+   "en": "Extensible Microsoft code editor with AI features and debugging.",
+   "pt": "Editor de código da Microsoft, extensível, com recursos de IA e depuração."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Code editing and debugging",
+    "Extensions and marketplace",
+    "Integrated terminal and tasks",
+    "Git and diff review",
+    "Copilot and AI assistants"
+   ],
+   "pt": [
+    "Edição e depuração de código",
+    "Extensões e marketplace",
+    "Terminal e tarefas integradas",
+    "Git e revisão de diffs",
+    "Copilot e assistentes de IA"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "github",
+   "gitlab",
+   "docker-desktop",
+   "azure-repos",
+   "postman"
+  ],
+  "color": "#007ACC",
+  "popular": true
+ },
+ {
+  "id": "cursor",
+  "name": "Cursor",
+  "sub": "ide",
+  "desc": {
+   "en": "AI-native editor with code agents and model-assisted editing.",
+   "pt": "Editor com IA nativa, agentes de código e edição assistida por modelos."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Editing with AI agents",
+    "Autocomplete and refactoring",
+    "Chat with project context",
+    "Project rules and commands",
+    "Git and terminal integration"
+   ],
+   "pt": [
+    "Edição com agentes de IA",
+    "Autocomplete e refatoração",
+    "Chat com contexto do projeto",
+    "Regras de projeto e comandos",
+    "Integração com Git e terminal"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "github",
+   "vercel",
+   "supabase",
+   "docker-desktop",
+   "claude"
+  ],
+  "color": "#000000",
+  "popular": true
+ },
+ {
+  "id": "windsurf",
+  "name": "Windsurf",
+  "sub": "ide",
+  "desc": {
+   "en": "AI agentic editor (Cascade), derived from VS Code and focused on flow.",
+   "pt": "Editor com IA agêntica (Cascade), derivado do VS Code e focado em fluxo."
+  },
+  "stages": [
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Cascade agent with broad context",
+    "Multi-file editing",
+    "AI autocomplete",
+    "Integrated terminal with agent",
+    "Project rules and memories"
+   ],
+   "pt": [
+    "Agente Cascade com contexto amplo",
+    "Edição multiarquivo",
+    "Autocomplete com IA",
+    "Terminal integrado com agente",
+    "Regras e memórias do projeto"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "github",
+   "gitlab",
+   "docker-desktop",
+   "vercel",
+   "supabase"
+  ],
+  "color": "#09B6A2",
+  "popular": false
+ },
+ {
+  "id": "zed",
+  "name": "Zed",
+  "sub": "ide",
+  "desc": {
+   "en": "Fast Rust code editor with real-time collaboration and an AI assistant.",
+   "pt": "Editor rápido em Rust, com colaboração em tempo real e assistente de IA."
+  },
+  "stages": [
+   "build",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "High-performance editing",
+    "Real-time collaboration",
+    "Built-in AI assistant",
+    "Embedded terminal",
+    "LSP and extension support"
+   ],
+   "pt": [
+    "Edição de alta performance",
+    "Colaboração em tempo real",
+    "Assistente de IA integrado",
+    "Terminal embutido",
+    "Suporte a LSP e extensões"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "github",
+   "gitlab",
+   "docker-desktop",
+   "claude",
+   "git"
+  ],
+  "color": "#084CCF",
+  "popular": false
+ },
+ {
+  "id": "jetbrains-intellij",
+  "name": "IntelliJ IDEA",
+  "sub": "ide",
+  "desc": {
+   "en": "JetBrains IDE for Java, Kotlin, and the JVM, with advanced refactoring.",
+   "pt": "IDE da JetBrains para Java, Kotlin e ecossistema JVM, com refatoração avançada."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Code analysis and refactoring",
+    "Debugging and profiling",
+    "Java and Kotlin support",
+    "Gradle and Maven integration",
+    "Database tools"
+   ],
+   "pt": [
+    "Análise e refatoração de código",
+    "Depuração e profiling",
+    "Suporte a Java e Kotlin",
+    "Integração com Gradle e Maven",
+    "Ferramentas de banco de dados"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "docker-desktop",
+   "kubernetes",
+   "gitlab",
+   "postgresql"
+  ],
+  "color": "#087CFA",
+  "popular": true
+ },
+ {
+  "id": "jetbrains-webstorm",
+  "name": "WebStorm",
+  "sub": "ide",
+  "desc": {
+   "en": "JetBrains IDE focused on JavaScript, TypeScript, and front-end frameworks.",
+   "pt": "IDE da JetBrains focada em JavaScript, TypeScript e frameworks front-end."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "TypeScript and React support",
+    "Front-end debugging",
+    "JavaScript refactoring",
+    "Built-in testing and linter",
+    "npm integration"
+   ],
+   "pt": [
+    "Suporte a TypeScript e React",
+    "Depuração de front-end",
+    "Refatoração de JavaScript",
+    "Testes e linter integrados",
+    "Integração com npm"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "docker-desktop",
+   "vercel",
+   "netlify",
+   "postman"
+  ],
+  "color": "#07C3F2",
+  "popular": false
+ },
+ {
+  "id": "jetbrains-pycharm",
+  "name": "PyCharm",
+  "sub": "ide",
+  "desc": {
+   "en": "JetBrains IDE for Python, with analysis, debugging, and data science.",
+   "pt": "IDE da JetBrains para Python, com análise, depuração e ciência de dados."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Python debugging",
+    "Jupyter notebooks",
+    "Static analysis and refactoring",
+    "Virtual environments and packages",
+    "Database integration"
+   ],
+   "pt": [
+    "Depuração de Python",
+    "Notebooks Jupyter",
+    "Análise estática e refatoração",
+    "Ambientes virtuais e pacotes",
+    "Integração com bancos de dados"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "docker-desktop",
+   "postgresql",
+   "mongodb-atlas",
+   "aws"
+  ],
+  "color": "#21D789",
+  "popular": false
+ },
+ {
+  "id": "android-studio",
+  "name": "Android Studio",
+  "sub": "ide",
+  "desc": {
+   "en": "Google's official IDE for Android apps, with emulator and build tools.",
+   "pt": "IDE oficial do Google para apps Android, com emulador e ferramentas de build."
+  },
+  "stages": [
+   "build",
+   "test",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "Emulator and virtual devices",
+    "Screen layout and preview",
+    "Performance profiler",
+    "Gradle build",
+    "Play Store publishing"
+   ],
+   "pt": [
+    "Emulador e dispositivos virtuais",
+    "Layout e preview de telas",
+    "Profiler de desempenho",
+    "Build com Gradle",
+    "Publicação na Play Store"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "github",
+   "firebase",
+   "gitlab",
+   "docker-desktop"
+  ],
+  "color": "#3DDC84",
+  "popular": true
+ },
+ {
+  "id": "xcode",
+  "name": "Xcode",
+  "sub": "ide",
+  "desc": {
+   "en": "Apple IDE for iOS, macOS, watchOS, and visionOS apps.",
+   "pt": "IDE da Apple para apps iOS, macOS, watchOS e visionOS."
+  },
+  "stages": [
+   "build",
+   "test",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "Development for iOS and macOS",
+    "Simulator and UI testing",
+    "SwiftUI support",
+    "Signing and distribution",
+    "Performance instruments"
+   ],
+   "pt": [
+    "Desenvolvimento para iOS e macOS",
+    "Simulador e testes de UI",
+    "Interface com SwiftUI",
+    "Assinatura e distribuição",
+    "Instrumentos de performance"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "firebase",
+   "figma",
+   "gitlab",
+   "bitbucket"
+  ],
+  "color": "#147EFB",
+  "popular": true
+ },
+ {
+  "id": "neovim",
+  "name": "Neovim",
+  "sub": "ide",
+  "desc": {
+   "en": "Extensible Lua terminal editor, lightweight and focused on productivity.",
+   "pt": "Editor de terminal extensível em Lua, leve e focado em produtividade."
+  },
+  "stages": [
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Modal editing in the terminal",
+    "Lua configuration",
+    "LSP and autocomplete plugins",
+    "Fast code navigation",
+    "Git integration in the terminal"
+   ],
+   "pt": [
+    "Edição modal no terminal",
+    "Configuração em Lua",
+    "Plugins de LSP e autocomplete",
+    "Navegação rápida no código",
+    "Integração com Git no terminal"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "github",
+   "docker-desktop",
+   "git",
+   "homebrew",
+   "iterm2"
+  ],
+  "color": "#57A143",
+  "popular": false
+ },
+ {
+  "id": "github",
+  "name": "GitHub",
+  "sub": "versionamento",
+  "desc": {
+   "en": "Git repository hosting, pull requests, and code review.",
+   "pt": "Hospedagem de repositórios Git, pull requests e revisão de código."
+  },
+  "stages": [
+   "build",
+   "release",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Pull requests and code review",
+    "Issues and projects",
+    "CI/CD with GitHub Actions",
+    "Host open source code",
+    "Copilot for writing code"
+   ],
+   "pt": [
+    "Pull requests e code review",
+    "Issues e projetos",
+    "CI/CD com GitHub Actions",
+    "Hospedar código open source",
+    "Copilot para escrever código"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "vs-code",
+   "slack",
+   "vercel",
+   "docker-desktop",
+   "jira"
+  ],
+  "color": "#181717",
+  "popular": true
+ },
+ {
+  "id": "gitlab",
+  "name": "GitLab",
+  "sub": "versionamento",
+  "desc": {
+   "en": "DevSecOps platform with Git repositories, CI/CD, and issue management.",
+   "pt": "Plataforma DevSecOps com repositórios Git, CI/CD e gestão de issues."
+  },
+  "stages": [
+   "build",
+   "release",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Merge requests and code review",
+    "Native CI/CD pipelines",
+    "Container registry",
+    "Issue and epic management",
+    "Self-hosting for enterprises"
+   ],
+   "pt": [
+    "Merge requests e code review",
+    "Pipelines de CI/CD nativos",
+    "Registro de contêineres",
+    "Gestão de issues e epics",
+    "Self-hosting para empresas"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "jira",
+   "slack",
+   "vs-code",
+   "kubernetes",
+   "docker-desktop"
+  ],
+  "color": "#FC6D26",
+  "popular": true
+ },
+ {
+  "id": "bitbucket",
+  "name": "Bitbucket",
+  "sub": "versionamento",
+  "desc": {
+   "en": "Atlassian Git hosting, integrated with Jira and CI pipelines.",
+   "pt": "Hospedagem Git da Atlassian, integrada a Jira e pipelines de CI."
+  },
+  "stages": [
+   "build",
+   "release",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Pull requests with review",
+    "CI/CD pipelines",
+    "Jira and Confluence integration",
+    "Private cloud repositories",
+    "Deploys with environments and variables"
+   ],
+   "pt": [
+    "Pull requests com revisão",
+    "Pipelines de CI/CD",
+    "Integração com Jira e Confluence",
+    "Repositórios privados em nuvem",
+    "Deploy com ambientes e variáveis"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "jira",
+   "vs-code",
+   "slack",
+   "aws",
+   "docker-desktop"
+  ],
+  "color": "#0052CC",
+  "popular": true
+ },
+ {
+  "id": "azure-repos",
+  "name": "Azure Repos",
+  "sub": "versionamento",
+  "desc": {
+   "en": "Azure DevOps Git repositories, with branch policies and pipelines.",
+   "pt": "Repositórios Git do Azure DevOps, com políticas de branch e pipelines."
+  },
+  "stages": [
+   "build",
+   "release",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Git and TFVC repositories",
+    "Branch policies and approval",
+    "Pull requests with review",
+    "Azure Pipelines integration",
+    "Boards and work items"
+   ],
+   "pt": [
+    "Repositórios Git e TFVC",
+    "Políticas de branch e aprovação",
+    "Pull requests com revisão",
+    "Integração com Azure Pipelines",
+    "Boards e work items"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "vs-code",
+   "microsoft-teams",
+   "jira",
+   "docker-desktop",
+   "github"
+  ],
+  "color": "#0078D4",
+  "popular": true
+ },
+ {
+  "id": "gitkraken",
+  "name": "GitKraken",
+  "sub": "versionamento",
+  "desc": {
+   "en": "Visual Git client with commit graph, conflict resolution, and CLI.",
+   "pt": "Cliente Git visual com grafo de commits, resolução de conflitos e CLI."
+  },
+  "stages": [
+   "build",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Visual commit graph",
+    "Visual conflict resolution",
+    "Integration with GitHub and GitLab",
+    "Pull request management in the UI",
+    "gk CLI for automation"
+   ],
+   "pt": [
+    "Grafo visual de commits",
+    "Resolução visual de conflitos",
+    "Integração com GitHub e GitLab",
+    "Gestão de pull requests na interface",
+    "gk CLI para automação"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "gitlab",
+   "bitbucket",
+   "azure-repos",
+   "jira"
+  ],
+  "color": "#179287",
+  "popular": false
+ },
+ {
+  "id": "git",
+  "name": "Git",
+  "sub": "versionamento",
+  "desc": {
+   "en": "Distributed version control system, the basis of all Git platforms.",
+   "pt": "Sistema de controle de versão distribuído, base de todas as plataformas Git."
+  },
+  "stages": [
+   "build",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Commits, branches, and merges",
+    "Rebase and history rewriting",
+    "Stash and partial staging",
+    "Git hooks",
+    "Commit recovery"
+   ],
+   "pt": [
+    "Commits, branches e merges",
+    "Rebase e reescrita de histórico",
+    "Stash e staging parcial",
+    "Hooks de Git",
+    "Recuperação de commits"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "github",
+   "gitlab",
+   "bitbucket",
+   "vs-code",
+   "docker-desktop"
+  ],
+  "color": "#F05032",
+  "popular": true
+ },
+ {
+  "id": "postman",
+  "name": "Postman",
+  "sub": "api",
+  "desc": {
+   "en": "API client to test, document, and automate HTTP requests.",
+   "pt": "Cliente de API para testar, documentar e automatizar requisições HTTP."
+  },
+  "stages": [
+   "design",
+   "test",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Automated API tests",
+    "Collections and environments",
+    "API documentation",
+    "Mock servers",
+    "Workspace collaboration"
+   ],
+   "pt": [
+    "Testes automatizados de API",
+    "Coleções e ambientes",
+    "Documentação de APIs",
+    "Mock servers",
+    "Colaboração em workspaces"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "gitlab",
+   "swagger-openapi",
+   "vs-code",
+   "slack"
+  ],
+  "color": "#FF6C37",
+  "popular": true
+ },
+ {
+  "id": "insomnia",
+  "name": "Insomnia",
+  "sub": "api",
+  "desc": {
+   "en": "Open source API client from Kong for REST, GraphQL, and gRPC.",
+   "pt": "Cliente de API open source da Kong para REST, GraphQL e gRPC."
+  },
+  "stages": [
+   "design",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Testing REST, GraphQL, and gRPC",
+    "API design with OpenAPI",
+    "Environments and variables",
+    "Extension plugins",
+    "Git sync"
+   ],
+   "pt": [
+    "Testes de REST, GraphQL e gRPC",
+    "Design de APIs com OpenAPI",
+    "Ambientes e variáveis",
+    "Plugins de extensão",
+    "Sincronização com Git"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "github",
+   "swagger-openapi",
+   "vs-code",
+   "docker-desktop"
+  ],
+  "color": "#4000BF",
+  "popular": false
+ },
+ {
+  "id": "bruno",
+  "name": "Bruno",
+  "sub": "api",
+  "desc": {
+   "en": "Open source API client that stores collections in local files.",
+   "pt": "Cliente de API open source que guarda coleções em arquivos locais."
+  },
+  "stages": [
+   "test",
+   "design"
+  ],
+  "uses": {
+   "en": [
+    "Collections in text files",
+    "Versioned alongside code",
+    "API tests via scripts",
+    "Local environments without cloud",
+    "REST and GraphQL support"
+   ],
+   "pt": [
+    "Coleções em arquivos de texto",
+    "Versionamento junto ao código",
+    "Testes de API via scripts",
+    "Ambientes locais sem nuvem",
+    "Suporte a REST e GraphQL"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "github",
+   "gitlab",
+   "swagger-openapi",
+   "vs-code"
+  ],
+  "color": "#F5A524",
+  "popular": false
+ },
+ {
+  "id": "swagger-openapi",
+  "name": "Swagger / OpenAPI",
+  "sub": "api",
+  "desc": {
+   "en": "Specification and tools to document and generate REST API code.",
+   "pt": "Especificação e ferramentas para documentar e gerar código de APIs REST."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "OpenAPI API contract",
+    "Interactive docs with Swagger UI",
+    "Client and server generation",
+    "Contract validation",
+    "Visual editing with Swagger Editor"
+   ],
+   "pt": [
+    "Contrato de API em OpenAPI",
+    "Documentação interativa com Swagger UI",
+    "Geração de clientes e servidores",
+    "Validação de contratos",
+    "Edição visual com Swagger Editor"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "postman",
+   "github",
+   "vs-code",
+   "insomnia",
+   "hoppscotch"
+  ],
+  "color": "#85EA2D",
+  "popular": true
+ },
+ {
+  "id": "hoppscotch",
+  "name": "Hoppscotch",
+  "sub": "api",
+  "desc": {
+   "en": "Lightweight open source API client available in the browser.",
+   "pt": "Cliente de API open source, leve e disponível no navegador."
+  },
+  "stages": [
+   "design",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Request testing in the browser",
+    "Shared collections",
+    "WebSocket and SSE testing",
+    "Open source self-hosting",
+    "OpenAPI import"
+   ],
+   "pt": [
+    "Testes de requisições no navegador",
+    "Coleções compartilhadas",
+    "Testes de WebSocket e SSE",
+    "Auto-hospedagem open source",
+    "Importação de OpenAPI"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "github",
+   "swagger-openapi",
+   "postman",
+   "vs-code"
+  ],
+  "color": "#09B1BA",
+  "popular": false
+ },
+ {
+  "id": "apidog",
+  "name": "Apidog",
+  "sub": "api",
+  "desc": {
+   "en": "API design, testing, and documentation platform in one place.",
+   "pt": "Plataforma de design, teste e documentação de APIs em um só lugar."
+  },
+  "stages": [
+   "design",
+   "test",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "API design with OpenAPI",
+    "API tests and mocks",
+    "Published documentation",
+    "Client code generation",
+    "Team collaboration"
+   ],
+   "pt": [
+    "Design de API com OpenAPI",
+    "Testes e mocks de API",
+    "Documentação publicada",
+    "Geração de código de cliente",
+    "Colaboração de equipe"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "swagger-openapi",
+   "github",
+   "postman",
+   "vs-code",
+   "gitlab"
+  ],
+  "color": "#6D4AFF",
+  "popular": false
+ },
+ {
+  "id": "supabase",
+  "name": "Supabase",
+  "sub": "backend-baas",
+  "desc": {
+   "en": "Open source platform with Postgres, auth, storage, and functions.",
+   "pt": "Plataforma open source com Postgres, autenticação, storage e funções."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Managed Postgres database",
+    "Authentication and users",
+    "Storage and file buckets",
+    "Edge Functions",
+    "Realtime and automatic APIs"
+   ],
+   "pt": [
+    "Banco Postgres gerenciado",
+    "Autenticação e usuários",
+    "Storage e buckets de arquivos",
+    "Edge Functions",
+    "Realtime e APIs automáticas"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "postgresql",
+   "vercel",
+   "github",
+   "stripe",
+   "clerk"
+  ],
+  "color": "#3ECF8E",
+  "popular": true
+ },
+ {
+  "id": "firebase",
+  "name": "Firebase",
+  "sub": "backend-baas",
+  "desc": {
+   "en": "Google platform with NoSQL database, auth, hosting, and functions.",
+   "pt": "Plataforma do Google com banco NoSQL, autenticação, hospedagem e funções."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Firestore and Realtime Database",
+    "Authentication with providers",
+    "Hosting and Cloud Functions",
+    "Push notifications via FCM",
+    "Analytics and Crashlytics"
+   ],
+   "pt": [
+    "Firestore e Realtime Database",
+    "Autenticação com provedores",
+    "Hosting e Cloud Functions",
+    "Notificações push via FCM",
+    "Analytics e Crashlytics"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "flutterflow",
+   "stripe",
+   "github",
+   "vercel",
+   "auth0"
+  ],
+  "color": "#FFCA28",
+  "popular": true
+ },
+ {
+  "id": "neon",
+  "name": "Neon",
+  "sub": "backend-baas",
+  "desc": {
+   "en": "Serverless Postgres with database branching and scale-to-zero.",
+   "pt": "Postgres serverless com branching de banco e escala para zero."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Serverless Postgres",
+    "Database branches per environment",
+    "Automatic scale to zero",
+    "Vercel integration",
+    "Snapshots and restore"
+   ],
+   "pt": [
+    "Postgres serverless",
+    "Branches de banco por ambiente",
+    "Escala automática para zero",
+    "Integração com Vercel",
+    "Snapshots e restauração"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "postgresql",
+   "prisma",
+   "vercel",
+   "github",
+   "docker-desktop"
+  ],
+  "color": "#00E599",
+  "popular": true
+ },
+ {
+  "id": "planetscale",
+  "name": "PlanetScale",
+  "sub": "backend-baas",
+  "desc": {
+   "en": "MySQL and Postgres database platform with branching and horizontal scale.",
+   "pt": "Plataforma de bancos MySQL e Postgres com branching e escala horizontal."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Managed MySQL and Postgres",
+    "Schema branches with deploy",
+    "Horizontal scale with Vitess",
+    "Schema review via pull request",
+    "Prisma integration"
+   ],
+   "pt": [
+    "Banco MySQL e Postgres gerenciado",
+    "Branches de schema com deploy",
+    "Escala horizontal com Vitess",
+    "Revisão de schema via pull request",
+    "Integração com Prisma"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "prisma",
+   "vercel",
+   "github",
+   "postgresql",
+   "docker-desktop"
+  ],
+  "color": "#000000",
+  "popular": false
+ },
+ {
+  "id": "mongodb-atlas",
+  "name": "MongoDB Atlas",
+  "sub": "backend-baas",
+  "desc": {
+   "en": "Managed cloud NoSQL document database, with vector search.",
+   "pt": "Banco de documentos NoSQL gerenciado na nuvem, com busca vetorial."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Cloud document database",
+    "Vector search for AI",
+    "Atlas Search full-text",
+    "Clusters across multiple clouds",
+    "Monitoring and backups"
+   ],
+   "pt": [
+    "Banco de documentos na nuvem",
+    "Busca vetorial para IA",
+    "Atlas Search full-text",
+    "Clusters gerenciados em múltiplas nuvens",
+    "Monitoramento e backups"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "vercel",
+   "aws",
+   "docker-desktop",
+   "prisma",
+   "github"
+  ],
+  "color": "#13AA52",
+  "popular": true
+ },
+ {
+  "id": "postgresql",
+  "name": "PostgreSQL",
+  "sub": "backend-baas",
+  "desc": {
+   "en": "Open source relational database, extensible and base of many managed services.",
+   "pt": "Banco relacional open source, extensível e base de muitos serviços gerenciados."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Advanced SQL queries",
+    "Extensions like pgvector",
+    "Indexes and optimization",
+    "Replication and high availability",
+    "JSON and flexible types"
+   ],
+   "pt": [
+    "Consultas SQL avançadas",
+    "Extensões como pgvector",
+    "Índices e otimização",
+    "Replicação e alta disponibilidade",
+    "JSON e tipos flexíveis"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "prisma",
+   "docker-desktop",
+   "supabase",
+   "neon",
+   "github"
+  ],
+  "color": "#336791",
+  "popular": true
+ },
+ {
+  "id": "redis",
+  "name": "Redis",
+  "sub": "backend-baas",
+  "desc": {
+   "en": "In-memory storage for cache, queues, sessions, and vector search.",
+   "pt": "Armazenamento em memória para cache, filas, sessões e busca vetorial."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "High-speed cache",
+    "Queues and pub/sub",
+    "Session storage",
+    "Rate limiting",
+    "Vector search"
+   ],
+   "pt": [
+    "Cache de alta velocidade",
+    "Filas e pub/sub",
+    "Armazenamento de sessões",
+    "Rate limiting",
+    "Busca vetorial"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "docker-desktop",
+   "postgresql",
+   "vercel",
+   "kubernetes",
+   "aws"
+  ],
+  "color": "#DC382D",
+  "popular": true
+ },
+ {
+  "id": "prisma",
+  "name": "Prisma",
+  "sub": "backend-baas",
+  "desc": {
+   "en": "TypeScript ORM with schema modeling, migrations, and type safety.",
+   "pt": "ORM TypeScript com modelagem de schema, migrações e type safety."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Declarative schema and migrations",
+    "Typed TypeScript client",
+    "Prisma Studio for data",
+    "Serverless integration",
+    "Query caching"
+   ],
+   "pt": [
+    "Schema declarativo e migrações",
+    "Client TypeScript tipado",
+    "Prisma Studio para dados",
+    "Integração com serverless",
+    "Cache de queries"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "postgresql",
+   "neon",
+   "supabase",
+   "vercel",
+   "planetscale"
+  ],
+  "color": "#2D3748",
+  "popular": true
+ },
+ {
+  "id": "stripe",
+  "name": "Stripe",
+  "sub": "backend-baas",
+  "desc": {
+   "en": "Online payment platform with APIs for subscriptions and billing.",
+   "pt": "Plataforma de pagamentos online com APIs para assinaturas e faturamento."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Charges and subscriptions",
+    "Checkout and invoicing",
+    "Event webhooks",
+    "Accounts and marketplaces",
+    "Financial reports"
+   ],
+   "pt": [
+    "Cobranças e assinaturas",
+    "Checkout e faturamento",
+    "Webhooks de eventos",
+    "Contas e marketplaces",
+    "Relatórios financeiros"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "vercel",
+   "github",
+   "supabase",
+   "firebase",
+   "clerk"
+  ],
+  "color": "#635BFF",
+  "popular": true
+ },
+ {
+  "id": "auth0",
+  "name": "Auth0",
+  "sub": "backend-baas",
+  "desc": {
+   "en": "Okta's identity platform for login, SSO, and access control.",
+   "pt": "Plataforma de identidade da Okta para login, SSO e controle de acesso."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Social login and SSO",
+    "Multifactor authentication",
+    "User and role management",
+    "API protection with OAuth",
+    "Login for AI agents"
+   ],
+   "pt": [
+    "Login social e SSO",
+    "Autenticação multifator",
+    "Gestão de usuários e papéis",
+    "Proteção de APIs com OAuth",
+    "Login para agentes de IA"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "vercel",
+   "github",
+   "aws",
+   "firebase",
+   "supabase"
+  ],
+  "color": "#EB5424",
+  "popular": true
+ },
+ {
+  "id": "clerk",
+  "name": "Clerk",
+  "sub": "backend-baas",
+  "desc": {
+   "en": "Authentication and user management with ready-made React and Next.js components.",
+   "pt": "Autenticação e gestão de usuários com componentes prontos para React e Next."
+  },
+  "stages": [
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Ready-made login components",
+    "Organization management",
+    "Sessions and tokens",
+    "Integration with Next.js",
+    "User dashboard"
+   ],
+   "pt": [
+    "Componentes de login prontos",
+    "Gestão de organizações",
+    "Sessões e tokens",
+    "Integração com Next.js",
+    "Painel de usuários"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "vercel",
+   "supabase",
+   "stripe",
+   "github",
+   "firebase"
+  ],
+  "color": "#6C47FF",
+  "popular": true
+ },
+ {
+  "id": "iterm2",
+  "name": "iTerm2",
+  "sub": "terminal",
+  "desc": {
+   "en": "Advanced macOS terminal with panes, profiles, and shell integration.",
+   "pt": "Terminal avançado para macOS, com painéis, perfis e integração com shell."
+  },
+  "stages": [
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Split panes and tabs",
+    "Profiles and keyboard shortcuts",
+    "Terminal history search",
+    "Shell integration",
+    "Triggers and automations"
+   ],
+   "pt": [
+    "Painéis e abas divididas",
+    "Perfis e atalhos de teclado",
+    "Busca no histórico do terminal",
+    "Integração com shell",
+    "Triggers e automações"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "homebrew",
+   "docker-desktop",
+   "github",
+   "vs-code"
+  ],
+  "color": "#1F1F1F",
+  "popular": true
+ },
+ {
+  "id": "warp",
+  "name": "Warp",
+  "sub": "terminal",
+  "desc": {
+   "en": "Terminal with agentic AI, command blocks, and a built-in editor.",
+   "pt": "Terminal com IA agêntica, blocos de comandos e editor embutido."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "AI agent in the terminal",
+    "Command blocks",
+    "AI autocomplete",
+    "Workflow sharing",
+    "MCP support as client"
+   ],
+   "pt": [
+    "Agente de IA no terminal",
+    "Blocos de comando",
+    "Autocomplete com IA",
+    "Compartilhamento de workflows",
+    "Suporte a MCP como cliente"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "github",
+   "docker-desktop",
+   "claude",
+   "vs-code"
+  ],
+  "color": "#01A4FF",
+  "popular": false
+ },
+ {
+  "id": "windows-terminal",
+  "name": "Windows Terminal",
+  "sub": "terminal",
+  "desc": {
+   "en": "Modern Microsoft terminal for Windows, with tabs and shell profiles.",
+   "pt": "Terminal moderno da Microsoft para Windows, com abas e perfis de shell."
+  },
+  "stages": [
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Tabs and panes",
+    "PowerShell and WSL support",
+    "Profiles and themes",
+    "GPU acceleration",
+    "Azure CLI integration"
+   ],
+   "pt": [
+    "Abas e painéis",
+    "Suporte a PowerShell e WSL",
+    "Perfis e temas",
+    "Aceleração por GPU",
+    "Integração com Azure CLI"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "vs-code",
+   "docker-desktop",
+   "github",
+   "azure-repos"
+  ],
+  "color": "#0078D4",
+  "popular": true
+ },
+ {
+  "id": "docker-desktop",
+  "name": "Docker Desktop",
+  "sub": "terminal",
+  "desc": {
+   "en": "Environment to build, run, and distribute containers on the desktop.",
+   "pt": "Ambiente para criar, executar e distribuir contêineres no desktop."
+  },
+  "stages": [
+   "build",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "Local containers",
+    "Docker Compose",
+    "Local Kubernetes",
+    "Image builds",
+    "Docker MCP Toolkit"
+   ],
+   "pt": [
+    "Contêineres locais",
+    "Docker Compose",
+    "Kubernetes local",
+    "Builds de imagem",
+    "Docker MCP Toolkit"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "vs-code",
+   "github",
+   "kubernetes",
+   "aws",
+   "gitlab"
+  ],
+  "color": "#2496ED",
+  "popular": true
+ },
+ {
+  "id": "homebrew",
+  "name": "Homebrew",
+  "sub": "terminal",
+  "desc": {
+   "en": "Package manager for macOS and Linux that installs CLIs and apps.",
+   "pt": "Gerenciador de pacotes para macOS e Linux, instala CLIs e apps."
+  },
+  "stages": [
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Install CLIs and tools",
+    "Casks for GUI apps",
+    "Third-party taps",
+    "Package updates",
+    "Formulas in Ruby"
+   ],
+   "pt": [
+    "Instalar CLIs e ferramentas",
+    "Casks para apps gráficos",
+    "Taps de terceiros",
+    "Atualização de pacotes",
+    "Fórmulas em Ruby"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "git",
+   "github",
+   "docker-desktop",
+   "iterm2"
+  ],
+  "color": "#FBB040",
+  "popular": true
+ },
+ {
+  "id": "retool",
+  "name": "Retool",
+  "sub": "low-code",
+  "desc": {
+   "en": "Low-code platform to build internal tools and dashboards connected to data.",
+   "pt": "Plataforma low-code para criar painéis e ferramentas internas conectadas a dados."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Dashboards and internal tools",
+    "Connections to databases and APIs",
+    "Ready-made table components",
+    "Automated workflows",
+    "Permissions by team"
+   ],
+   "pt": [
+    "Painéis e ferramentas internas",
+    "Conexão com bancos e APIs",
+    "Componentes prontos de tabela",
+    "Workflows automatizados",
+    "Permissões por time"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "postgresql",
+   "supabase",
+   "stripe",
+   "github",
+   "slack"
+  ],
+  "color": "#3D3D3D",
+  "popular": true
+ },
+ {
+  "id": "bubble",
+  "name": "Bubble",
+  "sub": "low-code",
+  "desc": {
+   "en": "No-code builder for web apps with database and visual logic.",
+   "pt": "Construtor no-code para apps web com banco de dados e lógica visual."
+  },
+  "stages": [
+   "build",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "No-code web apps",
+    "Visual database",
+    "Workflow flows",
+    "Community plugins",
+    "Publishing with a custom domain"
+   ],
+   "pt": [
+    "Apps web sem código",
+    "Banco de dados visual",
+    "Fluxos de workflow",
+    "Plugins da comunidade",
+    "Publicação com domínio próprio"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": true,
+  "integrates": [
+   "stripe",
+   "firebase",
+   "slack",
+   "github",
+   "postgresql"
+  ],
+  "color": "#2D6DF6",
+  "popular": true
+ },
+ {
+  "id": "flutterflow",
+  "name": "FlutterFlow",
+  "sub": "low-code",
+  "desc": {
+   "en": "Visual builder for Flutter mobile and web apps, with code export.",
+   "pt": "Construtor visual de apps Flutter para mobile e web, com exportação de código."
+  },
+  "stages": [
+   "design",
+   "build",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "Visual Flutter editor",
+    "AI screen generation",
+    "Firebase and Supabase integration",
+    "Flutter code export",
+    "App store publishing"
+   ],
+   "pt": [
+    "Editor visual de Flutter",
+    "Geração de telas com IA",
+    "Integração com Firebase e Supabase",
+    "Exportação de código Flutter",
+    "Publicação nas lojas de apps"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": true,
+  "integrates": [
+   "firebase",
+   "supabase",
+   "github",
+   "stripe",
+   "figma"
+  ],
+  "color": "#4B39EF",
+  "popular": true
+ },
+ {
+  "id": "appsmith",
+  "name": "Appsmith",
+  "sub": "low-code",
+  "desc": {
+   "en": "Open source platform to build internal dashboards and admin tools.",
+   "pt": "Plataforma open source para criar painéis internos e ferramentas de admin."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Open source internal dashboards",
+    "Connections to databases and APIs",
+    "Table and chart widgets",
+    "Self-hosting",
+    "AI assistant"
+   ],
+   "pt": [
+    "Painéis internos open source",
+    "Conexão com bancos e APIs",
+    "Widgets de tabela e gráfico",
+    "Auto-hospedagem",
+    "Assistente de IA"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": true,
+  "integrates": [
+   "postgresql",
+   "github",
+   "stripe",
+   "supabase",
+   "docker-desktop"
+  ],
+  "color": "#4A6CF7",
+  "popular": false
+ },
+ {
+  "id": "lovable",
+  "name": "Lovable",
+  "sub": "low-code",
+  "desc": {
+   "en": "Generates full web apps from prompts, with Supabase integration.",
+   "pt": "Gera aplicativos web completos a partir de prompts, com integração a Supabase."
+  },
+  "stages": [
+   "design",
+   "build",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "Full web apps from prompts",
+    "Visual component editing",
+    "Supabase integration",
+    "GitHub sync",
+    "Application deployment"
+   ],
+   "pt": [
+    "Apps web completos por prompt",
+    "Edição visual de componentes",
+    "Integração com Supabase",
+    "Sincronização com GitHub",
+    "Deploy de aplicações"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "supabase",
+   "stripe",
+   "vercel",
+   "figma"
+  ],
+  "color": "#FF4FA3",
+  "popular": true
+ },
+ {
+  "id": "bolt-new",
+  "name": "Bolt.new",
+  "sub": "low-code",
+  "desc": {
+   "en": "Generates and runs full-stack apps in the browser from prompts.",
+   "pt": "Gera e executa apps full-stack no navegador a partir de prompts."
+  },
+  "stages": [
+   "build",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "Full-stack apps from a prompt",
+    "Code execution in the browser",
+    "Netlify integration",
+    "GitHub project import",
+    "Direct deploy"
+   ],
+   "pt": [
+    "Apps full-stack por prompt",
+    "Execução de código no navegador",
+    "Integração com Netlify",
+    "Importação de projetos GitHub",
+    "Deploy direto"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "github",
+   "netlify",
+   "supabase",
+   "stripe",
+   "vercel"
+  ],
+  "color": "#0E0E0E",
+  "popular": true
+ },
+ {
+  "id": "replit",
+  "name": "Replit",
+  "sub": "low-code",
+  "desc": {
+   "en": "Cloud development environment with AI to build and publish apps.",
+   "pt": "Ambiente de desenvolvimento na nuvem com IA para criar e publicar apps."
+  },
+  "stages": [
+   "build",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "Browser-based IDE",
+    "AI agent for apps",
+    "Hosting and deployment",
+    "Built-in database",
+    "Real-time collaboration"
+   ],
+   "pt": [
+    "IDE no navegador",
+    "Agente de IA para apps",
+    "Hospedagem e deploy",
+    "Banco de dados integrado",
+    "Colaboração em tempo real"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "vercel",
+   "stripe",
+   "postgresql",
+   "supabase"
+  ],
+  "color": "#F26207",
+  "popular": true
+ }
+]

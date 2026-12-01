@@ -1,0 +1,1663 @@
+[
+ {
+  "id": "jira",
+  "name": "Jira",
+  "sub": "gestao-projeto",
+  "desc": {
+   "en": "Issue, sprint, and roadmap management for software teams.",
+   "pt": "Gestão de issues, sprints e roadmaps para times de software."
+  },
+  "stages": [
+   "plan",
+   "build",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "Agile backlog and sprints",
+    "Customizable workflows",
+    "Roadmaps and sprint reports",
+    "Integration with repositories and CI"
+   ],
+   "pt": [
+    "Backlog e sprints ágeis",
+    "Fluxos de trabalho customizáveis",
+    "Roadmaps e relatórios de sprint",
+    "Integração com repositórios e CI"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "confluence",
+   "slack",
+   "github",
+   "microsoft-teams"
+  ],
+  "color": "#0052CC",
+  "popular": true
+ },
+ {
+  "id": "linear",
+  "name": "Linear",
+  "sub": "gestao-projeto",
+  "desc": {
+   "en": "Issue and cycle management for product and engineering teams, focused on speed.",
+   "pt": "Gestão de issues e ciclos para equipes de produto e engenharia, com foco em velocidade."
+  },
+  "stages": [
+   "plan",
+   "build",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "Issues, cycles, and projects",
+    "Roadmaps and initiatives",
+    "Keyboard shortcuts and quick search",
+    "Automatic AI triage"
+   ],
+   "pt": [
+    "Issues, ciclos e projetos",
+    "Roadmaps e iniciativas",
+    "Atalhos de teclado e busca rápida",
+    "Triagem automática com IA"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "slack",
+   "figma",
+   "notion"
+  ],
+  "color": "#5E6AD2",
+  "popular": true
+ },
+ {
+  "id": "asana",
+  "name": "Asana",
+  "sub": "gestao-projeto",
+  "desc": {
+   "en": "Task and project management with timelines, goals, and automations.",
+   "pt": "Gestão de tarefas e projetos com timelines, metas e automações."
+  },
+  "stages": [
+   "plan",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Projects with timeline and Kanban",
+    "Goals and portfolios",
+    "No-code automations",
+    "Forms for work requests"
+   ],
+   "pt": [
+    "Projetos com timeline e Kanban",
+    "Metas e portfólios",
+    "Automações sem código",
+    "Formulários para pedidos de trabalho"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "slack",
+   "microsoft-teams",
+   "google-drive",
+   "jira"
+  ],
+  "color": "#F06A6A",
+  "popular": true
+ },
+ {
+  "id": "trello",
+  "name": "Trello",
+  "sub": "gestao-projeto",
+  "desc": {
+   "en": "Simple Kanban boards to organize tasks and visual workflows.",
+   "pt": "Quadros Kanban simples para organizar tarefas e fluxos visuais."
+  },
+  "stages": [
+   "plan",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Kanban boards and cards",
+    "Power-Ups and integrations",
+    "Automation with Butler",
+    "Checklists and due dates"
+   ],
+   "pt": [
+    "Quadros Kanban e cartões",
+    "Power-Ups e integrações",
+    "Automação com Butler",
+    "Checklists e prazos"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "slack",
+   "google-drive",
+   "jira",
+   "confluence"
+  ],
+  "color": "#0079BF",
+  "popular": true
+ },
+ {
+  "id": "clickup",
+  "name": "ClickUp",
+  "sub": "gestao-projeto",
+  "desc": {
+   "en": "All-in-one platform for tasks, docs, goals, and chat with AI.",
+   "pt": "Plataforma all-in-one de tarefas, docs, metas e chat com IA."
+  },
+  "stages": [
+   "plan",
+   "build",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Tasks, lists, and spaces",
+    "Integrated docs and wiki",
+    "Goals and dashboards",
+    "Brain: AI features for tasks"
+   ],
+   "pt": [
+    "Tarefas, listas e espaços",
+    "Docs e wiki integrados",
+    "Metas e dashboards",
+    "Brain: recursos de IA para tarefas"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "slack",
+   "github",
+   "google-drive",
+   "zoom"
+  ],
+  "color": "#7B68EE",
+  "popular": true
+ },
+ {
+  "id": "monday",
+  "name": "monday.com",
+  "sub": "gestao-projeto",
+  "desc": {
+   "en": "Visual Work OS for projects, CRM, and customizable workflows.",
+   "pt": "Work OS visual para projetos, CRM e fluxos de trabalho customizáveis."
+  },
+  "stages": [
+   "plan",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Visual boards by columns",
+    "Dashboards and automations",
+    "CRM and sales workflows",
+    "Forms and integrations"
+   ],
+   "pt": [
+    "Boards visuais por colunas",
+    "Dashboards e automações",
+    "CRM e fluxos de vendas",
+    "Formulários e integrações"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "slack",
+   "jira",
+   "google-drive",
+   "microsoft-teams"
+  ],
+  "color": "#FF3D57",
+  "popular": true
+ },
+ {
+  "id": "azure-boards",
+  "name": "Azure Boards",
+  "sub": "gestao-projeto",
+  "desc": {
+   "en": "Work items, backlog, and sprints integrated with Azure DevOps.",
+   "pt": "Work items, backlog e sprints integrados ao Azure DevOps."
+  },
+  "stages": [
+   "plan",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Scrum and Kanban backlogs and sprints",
+    "Work items and traceability",
+    "Queries and dashboards",
+    "Integration with Azure pipelines"
+   ],
+   "pt": [
+    "Backlogs e sprints Scrum e Kanban",
+    "Work items e rastreabilidade",
+    "Consultas e painéis",
+    "Integração com pipelines Azure"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "microsoft-teams",
+   "slack",
+   "vs-code"
+  ],
+  "color": "#0078D4",
+  "popular": false
+ },
+ {
+  "id": "github-projects",
+  "name": "GitHub Projects",
+  "sub": "gestao-projeto",
+  "desc": {
+   "en": "Planning with boards, tables, and roadmaps inside GitHub.",
+   "pt": "Planejamento em quadros, tabelas e roadmaps dentro do GitHub."
+  },
+  "stages": [
+   "plan",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Boards, tables, and roadmaps",
+    "Automation with issues and PRs",
+    "Custom fields and filters",
+    "Views grouped by sprint"
+   ],
+   "pt": [
+    "Quadros, tabelas e roadmaps",
+    "Automação com issues e PRs",
+    "Campos customizados e filtros",
+    "Visões agrupadas por sprint"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "vs-code",
+   "slack",
+   "microsoft-teams"
+  ],
+  "color": "#181717",
+  "popular": true
+ },
+ {
+  "id": "basecamp",
+  "name": "Basecamp",
+  "sub": "gestao-projeto",
+  "desc": {
+   "en": "Projects with to-dos, messages, and schedules for lean teams.",
+   "pt": "Projetos com to-dos, mensagens e cronogramas para times enxutos."
+  },
+  "stages": [
+   "plan",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "To-dos and lists per project",
+    "Message board",
+    "Simple schedules",
+    "Automatic check-ins"
+   ],
+   "pt": [
+    "To-dos e listas por projeto",
+    "Quadro de mensagens",
+    "Cronogramas simples",
+    "Check-ins automáticos"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "slack",
+   "google-drive",
+   "microsoft-teams",
+   "zapier"
+  ],
+  "color": "#1D2D35",
+  "popular": false
+ },
+ {
+  "id": "smartsheet",
+  "name": "Smartsheet",
+  "sub": "gestao-projeto",
+  "desc": {
+   "en": "Collaborative spreadsheets for projects, timelines, and process automation.",
+   "pt": "Planilhas colaborativas para projetos, cronogramas e automação de processos."
+  },
+  "stages": [
+   "plan",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Spreadsheets and Gantt charts",
+    "Workflow automation",
+    "Dashboards and reports",
+    "Data entry forms"
+   ],
+   "pt": [
+    "Planilhas e Gantt",
+    "Automação de workflows",
+    "Dashboards e relatórios",
+    "Formulários de entrada de dados"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "microsoft-teams",
+   "slack",
+   "salesforce",
+   "google-drive"
+  ],
+  "color": "#0077C8",
+  "popular": false
+ },
+ {
+  "id": "ms-project",
+  "name": "Microsoft Project",
+  "sub": "gestao-projeto",
+  "desc": {
+   "en": "Portfolio management and schedules with Gantt charts, resources, and costs.",
+   "pt": "Gestão de portfólio e cronogramas com Gantt, recursos e custos."
+  },
+  "stages": [
+   "plan",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Schedules and Gantt charts",
+    "Resource and cost management",
+    "Baselines and critical path",
+    "Integration with Teams and Excel"
+   ],
+   "pt": [
+    "Cronogramas e Gantt",
+    "Gestão de recursos e custos",
+    "Linhas de base e caminho crítico",
+    "Integração com Teams e Excel"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "microsoft-teams",
+   "outlook",
+   "sharepoint",
+   "power-bi"
+  ],
+  "color": "#107C41",
+  "popular": true
+ },
+ {
+  "id": "wrike",
+  "name": "Wrike",
+  "sub": "gestao-projeto",
+  "desc": {
+   "en": "Work management for teams and marketing, with Gantt charts and automations.",
+   "pt": "Gestão de trabalho para equipes e marketing, com Gantt e automações."
+  },
+  "stages": [
+   "plan",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Gantt and Kanban boards",
+    "Approvals and requests",
+    "Real-time reports",
+    "Automations and templates"
+   ],
+   "pt": [
+    "Gantt e quadros Kanban",
+    "Aprovações e solicitações",
+    "Relatórios em tempo real",
+    "Automações e modelos"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "slack",
+   "microsoft-teams",
+   "salesforce",
+   "google-drive"
+  ],
+  "color": "#00A3E0",
+  "popular": false
+ },
+ {
+  "id": "plane",
+  "name": "Plane",
+  "sub": "gestao-projeto",
+  "desc": {
+   "en": "Open source project management, a self-hosted alternative to Jira and Linear.",
+   "pt": "Gestão de projetos open source, alternativa self-hosted ao Jira e Linear."
+  },
+  "stages": [
+   "plan",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Issues, cycles, and modules",
+    "Pages and wiki per project",
+    "Self-hosting with Docker",
+    "Kanban and Gantt views"
+   ],
+   "pt": [
+    "Issues, ciclos e módulos",
+    "Páginas e wiki por projeto",
+    "Self-hosting com Docker",
+    "Visualizações Kanban e Gantt"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "github",
+   "gitlab",
+   "slack",
+   "docker"
+  ],
+  "color": "#3F76FF",
+  "popular": false
+ },
+ {
+  "id": "shortcut",
+  "name": "Shortcut",
+  "sub": "gestao-projeto",
+  "desc": {
+   "en": "Story, epic, and iteration management for software teams.",
+   "pt": "Gestão de histórias, épicos e iterações para equipes de software."
+  },
+  "stages": [
+   "plan",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Stories, epics, and iterations",
+    "Objectives roadmap",
+    "Integration with GitHub and GitLab",
+    "Workspaces per team"
+   ],
+   "pt": [
+    "Histórias, épicos e iterações",
+    "Roadmap de objetivos",
+    "Integração com GitHub e GitLab",
+    "Espaços de trabalho por time"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "github",
+   "gitlab",
+   "slack",
+   "figma"
+  ],
+  "color": "#5F3FD8",
+  "popular": false
+ },
+ {
+  "id": "productboard",
+  "name": "Productboard",
+  "sub": "produto",
+  "desc": {
+   "en": "Customer insight management, prioritization, and product roadmaps.",
+   "pt": "Gestão de insights de clientes, priorização e roadmaps de produto."
+  },
+  "stages": [
+   "discover",
+   "plan"
+  ],
+  "uses": {
+   "en": [
+    "Customer feedback capture",
+    "Prioritization by impact",
+    "Product roadmaps",
+    "Jira and Slack connection"
+   ],
+   "pt": [
+    "Captura de feedback de clientes",
+    "Priorização por impacto",
+    "Roadmaps de produto",
+    "Conexão com Jira e Slack"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "jira",
+   "slack",
+   "linear",
+   "zendesk"
+  ],
+  "color": "#3D3DF5",
+  "popular": true
+ },
+ {
+  "id": "aha",
+  "name": "Aha!",
+  "sub": "produto",
+  "desc": {
+   "en": "Product strategy, roadmaps, and idea management for product teams.",
+   "pt": "Estratégia de produto, roadmaps e gestão de ideias para times de produto."
+  },
+  "stages": [
+   "plan",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Strategic roadmaps",
+    "Idea capture and voting",
+    "Goals and OKRs",
+    "Integration with Jira and Azure"
+   ],
+   "pt": [
+    "Roadmaps estratégicos",
+    "Captura e votação de ideias",
+    "Metas e OKRs",
+    "Integração com Jira e Azure"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "jira",
+   "azure-boards",
+   "slack",
+   "confluence"
+  ],
+  "color": "#6E3DDB",
+  "popular": false
+ },
+ {
+  "id": "amplitude",
+  "name": "Amplitude",
+  "sub": "produto",
+  "desc": {
+   "en": "Product and user behavior analytics with funnels and experiments.",
+   "pt": "Análise de produto e comportamento de usuários com funis e experimentos."
+  },
+  "stages": [
+   "analyze",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Funnels and retention",
+    "Cohort analysis",
+    "Experiments and feature flags",
+    "Queries in natural language"
+   ],
+   "pt": [
+    "Funis e retenção",
+    "Análise de coortes",
+    "Experimentos e feature flags",
+    "Consultas com linguagem natural"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "segment",
+   "snowflake",
+   "jira",
+   "slack"
+  ],
+  "color": "#1E61F0",
+  "popular": true
+ },
+ {
+  "id": "mixpanel",
+  "name": "Mixpanel",
+  "sub": "produto",
+  "desc": {
+   "en": "Event and funnel analytics to measure engagement and conversion.",
+   "pt": "Analytics de eventos e funis para medir engajamento e conversão."
+  },
+  "stages": [
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Funnels and user flows",
+    "Retention and cohorts",
+    "Event reports",
+    "AI assistant for queries"
+   ],
+   "pt": [
+    "Funis e fluxos de usuário",
+    "Retenção e coortes",
+    "Relatórios de eventos",
+    "Assistente de IA para consultas"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "segment",
+   "slack",
+   "snowflake",
+   "hubspot"
+  ],
+  "color": "#7856FF",
+  "popular": true
+ },
+ {
+  "id": "posthog",
+  "name": "PostHog",
+  "sub": "produto",
+  "desc": {
+   "en": "Open source analytics with replay, feature flags, and experiments.",
+   "pt": "Analytics open source com replay, feature flags e experimentos."
+  },
+  "stages": [
+   "analyze",
+   "test",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Product analytics and funnels",
+    "Session replay",
+    "Feature flags and A/B tests",
+    "Self-hosted option"
+   ],
+   "pt": [
+    "Product analytics e funis",
+    "Session replay",
+    "Feature flags e A/B tests",
+    "Opção self-hosted"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "slack",
+   "segment",
+   "vercel"
+  ],
+  "color": "#F54E00",
+  "popular": false
+ },
+ {
+  "id": "hotjar",
+  "name": "Hotjar",
+  "sub": "produto",
+  "desc": {
+   "en": "Heatmaps, session recordings, and feedback surveys on your site.",
+   "pt": "Mapas de calor, gravações de sessão e pesquisas de feedback no site."
+  },
+  "stages": [
+   "discover",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Heatmaps",
+    "Session recordings",
+    "In-app surveys and feedback",
+    "Conversion funnels"
+   ],
+   "pt": [
+    "Mapas de calor",
+    "Gravações de sessões",
+    "Pesquisas e feedback in-app",
+    "Funis de conversão"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "google-analytics",
+   "slack",
+   "hubspot",
+   "wordpress"
+  ],
+  "color": "#FD3A5C",
+  "popular": true
+ },
+ {
+  "id": "pendo",
+  "name": "Pendo",
+  "sub": "produto",
+  "desc": {
+   "en": "In-app onboarding, usage analytics, and feedback for digital products.",
+   "pt": "Onboarding in-app, analytics de uso e feedback para produtos digitais."
+  },
+  "stages": [
+   "analyze",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "In-app guides and onboarding",
+    "Product usage analytics",
+    "In-app feedback and NPS",
+    "Roadmap with usage data"
+   ],
+   "pt": [
+    "Guias e onboarding in-app",
+    "Analytics de uso de produto",
+    "Feedback e NPS in-app",
+    "Roadmap com dados de uso"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "salesforce",
+   "jira",
+   "slack",
+   "segment"
+  ],
+  "color": "#2D2E83",
+  "popular": false
+ },
+ {
+  "id": "launchdarkly",
+  "name": "LaunchDarkly",
+  "sub": "produto",
+  "desc": {
+   "en": "Feature flags and controlled rollouts to reduce release risk.",
+   "pt": "Feature flags e entregas controladas para reduzir risco em releases."
+  },
+  "stages": [
+   "release",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Feature flags with targeting",
+    "Gradual rollouts",
+    "Experiments and metrics",
+    "Kill switch in production"
+   ],
+   "pt": [
+    "Feature flags com segmentação",
+    "Rollouts graduais",
+    "Experimentos e métricas",
+    "Kill switch em produção"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "jira",
+   "slack",
+   "datadog"
+  ],
+  "color": "#405BFF",
+  "popular": true
+ },
+ {
+  "id": "statsig",
+  "name": "Statsig",
+  "sub": "produto",
+  "desc": {
+   "en": "Feature gates, A/B experiments, and statistical product analysis.",
+   "pt": "Feature gates, experimentos A/B e análise estatística de produto."
+  },
+  "stages": [
+   "release",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Feature gates and rollouts",
+    "A/B experiments",
+    "Metrics analysis",
+    "Native analysis in the data warehouse"
+   ],
+   "pt": [
+    "Feature gates e rollouts",
+    "Experimentos A/B",
+    "Análise de métricas",
+    "Análise nativa no data warehouse"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "segment",
+   "snowflake",
+   "slack",
+   "github"
+  ],
+  "color": "#111111",
+  "popular": false
+ },
+ {
+  "id": "google-analytics",
+  "name": "Google Analytics",
+  "sub": "produto",
+  "desc": {
+   "en": "Google's web and app analytics, with reports and attribution.",
+   "pt": "Analytics web e de apps do Google, com relatórios e atribuição."
+  },
+  "stages": [
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Traffic and event reports",
+    "Funnels and audiences",
+    "Conversion attribution",
+    "Google Ads integration"
+   ],
+   "pt": [
+    "Relatórios de tráfego e eventos",
+    "Funis e públicos",
+    "Atribuição de conversões",
+    "Integração com Google Ads"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "google-ads",
+   "google-tag-manager",
+   "looker-studio",
+   "bigquery"
+  ],
+  "color": "#E37400",
+  "popular": true
+ },
+ {
+  "id": "notion",
+  "name": "Notion",
+  "sub": "documentacao",
+  "desc": {
+   "en": "Workspace for docs, wikis, and databases for teams.",
+   "pt": "Workspace de docs, wikis e bancos de dados para equipes."
+  },
+  "stages": [
+   "plan",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Docs and wikis",
+    "Relational databases",
+    "Templates and automations",
+    "Notion AI for summaries and search"
+   ],
+   "pt": [
+    "Docs e wikis",
+    "Bancos de dados relacionais",
+    "Templates e automações",
+    "Notion AI para resumos e busca"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "slack",
+   "google-drive",
+   "github",
+   "figma"
+  ],
+  "color": "#000000",
+  "popular": true
+ },
+ {
+  "id": "confluence",
+  "name": "Confluence",
+  "sub": "documentacao",
+  "desc": {
+   "en": "Atlassian's corporate wiki for team and project documentation.",
+   "pt": "Wiki corporativa do Atlassian para documentação de times e projetos."
+  },
+  "stages": [
+   "collaborate",
+   "plan"
+  ],
+  "uses": {
+   "en": [
+    "Team pages and spaces",
+    "Templates and blueprints",
+    "Native Jira integration",
+    "Permissions and version history"
+   ],
+   "pt": [
+    "Páginas e espaços de equipe",
+    "Templates e modelos",
+    "Integração nativa com Jira",
+    "Permissões e histórico de versões"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "jira",
+   "slack",
+   "microsoft-teams",
+   "figma"
+  ],
+  "color": "#1868DB",
+  "popular": true
+ },
+ {
+  "id": "coda",
+  "name": "Coda",
+  "sub": "documentacao",
+  "desc": {
+   "en": "Docs that work like apps, with tables, formulas, and automations.",
+   "pt": "Docs que se comportam como apps, com tabelas, fórmulas e automações."
+  },
+  "stages": [
+   "collaborate",
+   "plan"
+  ],
+  "uses": {
+   "en": [
+    "Docs with tables and formulas",
+    "Packs and integrations",
+    "Automations",
+    "Coda AI for text generation"
+   ],
+   "pt": [
+    "Docs com tabelas e fórmulas",
+    "Packs e integrações",
+    "Automações",
+    "Coda AI para geração de texto"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": true,
+  "integrates": [
+   "slack",
+   "google-drive",
+   "jira",
+   "zapier"
+  ],
+  "color": "#F46A54",
+  "popular": false
+ },
+ {
+  "id": "google-docs",
+  "name": "Google Docs",
+  "sub": "documentacao",
+  "desc": {
+   "en": "Real-time collaborative document editor in Google Workspace.",
+   "pt": "Editor de documentos colaborativo em tempo real do Google Workspace."
+  },
+  "stages": [
+   "collaborate",
+   "plan"
+  ],
+  "uses": {
+   "en": [
+    "Real-time collaborative editing",
+    "Comments and suggestions",
+    "Version history",
+    "Gemini for drafts and summaries"
+   ],
+   "pt": [
+    "Edição colaborativa em tempo real",
+    "Comentários e sugestões",
+    "Histórico de versões",
+    "Gemini para rascunhos e resumos"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "google-drive",
+   "gmail",
+   "google-meet",
+   "slack"
+  ],
+  "color": "#4285F4",
+  "popular": true
+ },
+ {
+  "id": "microsoft-loop",
+  "name": "Microsoft Loop",
+  "sub": "documentacao",
+  "desc": {
+   "en": "Live document components that sync across Teams, Outlook, and Word.",
+   "pt": "Componentes de documento vivos que sincronizam entre Teams, Outlook e Word."
+  },
+  "stages": [
+   "collaborate",
+   "plan"
+  ],
+  "uses": {
+   "en": [
+    "Shareable components",
+    "Collaborative pages",
+    "Integration with Teams and Outlook",
+    "Copilot in documents"
+   ],
+   "pt": [
+    "Componentes compartilháveis",
+    "Páginas colaborativas",
+    "Integração com Teams e Outlook",
+    "Copilot em documentos"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "microsoft-teams",
+   "outlook",
+   "sharepoint",
+   "onedrive"
+  ],
+  "color": "#5B5FC7",
+  "popular": false
+ },
+ {
+  "id": "obsidian",
+  "name": "Obsidian",
+  "sub": "documentacao",
+  "desc": {
+   "en": "Local Markdown knowledge base with a note graph and plugins.",
+   "pt": "Base de conhecimento local em Markdown com grafo de notas e plugins."
+  },
+  "stages": [
+   "plan",
+   "discover"
+  ],
+  "uses": {
+   "en": [
+    "Local Markdown notes",
+    "Graph of note connections",
+    "Plugin ecosystem",
+    "Optional sync"
+   ],
+   "pt": [
+    "Notas em Markdown locais",
+    "Grafo de conexões entre notas",
+    "Ecossistema de plugins",
+    "Sincronização opcional"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "github",
+   "notion",
+   "google-drive",
+   "dropbox"
+  ],
+  "color": "#7C3AED",
+  "popular": true
+ },
+ {
+  "id": "gitbook",
+  "name": "GitBook",
+  "sub": "documentacao",
+  "desc": {
+   "en": "Technical documentation platform and knowledge bases published on the web.",
+   "pt": "Plataforma de documentação técnica e bases de conhecimento publicadas na web."
+  },
+  "stages": [
+   "collaborate",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "Published technical documentation",
+    "Spaces with Git sync",
+    "Search and AI assistant",
+    "Versions and permissions by channel"
+   ],
+   "pt": [
+    "Documentação técnica publicada",
+    "Espaços com sincronização Git",
+    "Busca e assistente com IA",
+    "Versões e permissões por canal"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "gitlab",
+   "slack",
+   "figma"
+  ],
+  "color": "#3884FF",
+  "popular": false
+ },
+ {
+  "id": "slite",
+  "name": "Slite",
+  "sub": "documentacao",
+  "desc": {
+   "en": "Internal wiki and documents with search and an AI assistant.",
+   "pt": "Wiki e documentos internos com busca e assistente de IA."
+  },
+  "stages": [
+   "collaborate",
+   "plan"
+  ],
+  "uses": {
+   "en": [
+    "Team wiki",
+    "Documents with comments",
+    "Unified search",
+    "Slite AI for summaries"
+   ],
+   "pt": [
+    "Wiki de equipe",
+    "Documentos com comentários",
+    "Busca unificada",
+    "Slite AI para resumos"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "slack",
+   "google-drive",
+   "notion",
+   "jira"
+  ],
+  "color": "#5B4BD5",
+  "popular": false
+ },
+ {
+  "id": "slack",
+  "name": "Slack",
+  "sub": "comunicacao",
+  "desc": {
+   "en": "Team messaging with channels, threads, and integrations.",
+   "pt": "Mensagens por canais, threads e integrações para times."
+  },
+  "stages": [
+   "collaborate",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Channels and threads",
+    "Integration with dozens of apps",
+    "Workflows and automations",
+    "Slack AI for channel summaries"
+   ],
+   "pt": [
+    "Canais e threads",
+    "Integração com dezenas de apps",
+    "Workflows e automações",
+    "Slack AI para resumos de canal"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "jira",
+   "github",
+   "google-drive",
+   "zoom"
+  ],
+  "color": "#4A154B",
+  "popular": true
+ },
+ {
+  "id": "microsoft-teams",
+  "name": "Microsoft Teams",
+  "sub": "comunicacao",
+  "desc": {
+   "en": "Chat, meetings, and channels integrated with Microsoft 365.",
+   "pt": "Chat, reuniões e canais integrados ao ecossistema Microsoft 365."
+  },
+  "stages": [
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Team chat and channels",
+    "Meetings and recordings",
+    "Apps and bots",
+    "Copilot for meeting summaries"
+   ],
+   "pt": [
+    "Chat e canais de equipe",
+    "Reuniões e gravações",
+    "Apps e bots",
+    "Copilot para resumos de reunião"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": true,
+  "integrates": [
+   "sharepoint",
+   "outlook",
+   "onedrive",
+   "azure-boards"
+  ],
+  "color": "#6264A7",
+  "popular": true
+ },
+ {
+  "id": "discord",
+  "name": "Discord",
+  "sub": "comunicacao",
+  "desc": {
+   "en": "Voice and text chat with servers and channels, popular in communities.",
+   "pt": "Chat de voz e texto com servidores e canais, popular em comunidades."
+  },
+  "stages": [
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Servers and channels by topic",
+    "Voice and video calls",
+    "Bots and integrations",
+    "Events and stage channels"
+   ],
+   "pt": [
+    "Servidores e canais por tema",
+    "Chamadas de voz e vídeo",
+    "Bots e integrações",
+    "Eventos e palcos"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "github",
+   "twitch",
+   "youtube",
+   "trello"
+  ],
+  "color": "#5865F2",
+  "popular": false
+ },
+ {
+  "id": "google-meet",
+  "name": "Google Meet",
+  "sub": "comunicacao",
+  "desc": {
+   "en": "Google Workspace video calls with captions and Gemini notes.",
+   "pt": "Videochamadas do Google Workspace com legendas e notas com Gemini."
+  },
+  "stages": [
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Video meetings with a link",
+    "Real-time captions",
+    "Recordings in Drive",
+    "Gemini for meeting summaries"
+   ],
+   "pt": [
+    "Reuniões de vídeo com link",
+    "Legendas em tempo real",
+    "Gravações no Drive",
+    "Gemini para resumos de reunião"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "google-calendar",
+   "gmail",
+   "google-drive",
+   "slack"
+  ],
+  "color": "#00897B",
+  "popular": true
+ },
+ {
+  "id": "zoom",
+  "name": "Zoom",
+  "sub": "comunicacao",
+  "desc": {
+   "en": "Video conferencing with rooms, recordings, and built-in AI features.",
+   "pt": "Videoconferência com salas, gravações e recursos de IA integrados."
+  },
+  "stages": [
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Meetings and webinars",
+    "Rooms for groups",
+    "Recordings and transcripts",
+    "AI Companion for summaries"
+   ],
+   "pt": [
+    "Reuniões e webinars",
+    "Salas para grupos",
+    "Gravações e transcrições",
+    "AI Companion para resumos"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "slack",
+   "google-calendar",
+   "jira",
+   "notion"
+  ],
+  "color": "#2D8CFF",
+  "popular": true
+ },
+ {
+  "id": "loom",
+  "name": "Loom",
+  "sub": "comunicacao",
+  "desc": {
+   "en": "Async screen and video recording to explain work to teams.",
+   "pt": "Gravação de tela e vídeo assíncrono para explicar trabalho a times."
+  },
+  "stages": [
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Screen and camera videos",
+    "Video comments",
+    "Shareable links",
+    "AI transcripts and summaries"
+   ],
+   "pt": [
+    "Vídeos de tela e câmera",
+    "Comentários em vídeo",
+    "Links compartilháveis",
+    "Transcrição e resumo por IA"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "slack",
+   "jira",
+   "notion",
+   "confluence"
+  ],
+  "color": "#625DF5",
+  "popular": false
+ },
+ {
+  "id": "gmail",
+  "name": "Gmail / Google Workspace",
+  "sub": "comunicacao",
+  "desc": {
+   "en": "Google Workspace corporate email with calendar and Drive integration.",
+   "pt": "E-mail corporativo do Google Workspace com calendário e integração ao Drive."
+  },
+  "stages": [
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Email with filters and labels",
+    "Calendar and Drive integration",
+    "Suggested replies",
+    "Gemini for drafts"
+   ],
+   "pt": [
+    "E-mail com filtros e rótulos",
+    "Integração com Calendar e Drive",
+    "Respostas sugeridas",
+    "Gemini para rascunhos"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "google-calendar",
+   "google-drive",
+   "google-docs",
+   "slack"
+  ],
+  "color": "#EA4335",
+  "popular": true
+ },
+ {
+  "id": "outlook",
+  "name": "Outlook",
+  "sub": "comunicacao",
+  "desc": {
+   "en": "Microsoft email and calendar integrated with Microsoft 365.",
+   "pt": "E-mail e calendário da Microsoft integrados ao Microsoft 365."
+  },
+  "stages": [
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Email and shared calendar",
+    "Rules and folders",
+    "Integration with Teams and Planner",
+    "Copilot for email drafts"
+   ],
+   "pt": [
+    "E-mail e agenda compartilhada",
+    "Regras e pastas",
+    "Integração com Teams e Planner",
+    "Copilot para rascunhos de e-mail"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "microsoft-teams",
+   "sharepoint",
+   "onedrive",
+   "excel"
+  ],
+  "color": "#0078D4",
+  "popular": true
+ },
+ {
+  "id": "miro",
+  "name": "Miro",
+  "sub": "quadros",
+  "desc": {
+   "en": "Infinite whiteboard for brainstorming, maps, and collaborative workshops.",
+   "pt": "Lousa infinita para brainstorm, mapas e workshops colaborativos."
+  },
+  "stages": [
+   "design",
+   "plan",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Infinite whiteboards for brainstorming",
+    "Workshop templates",
+    "Mind maps and flows",
+    "Miro AI to generate content"
+   ],
+   "pt": [
+    "Lousas infinitas para brainstorm",
+    "Templates de workshop",
+    "Mapas mentais e fluxos",
+    "Miro AI para gerar conteúdo"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "jira",
+   "slack",
+   "figma",
+   "microsoft-teams"
+  ],
+  "color": "#050038",
+  "popular": true
+ },
+ {
+  "id": "figjam",
+  "name": "FigJam",
+  "sub": "quadros",
+  "desc": {
+   "en": "Figma's collaborative board for flows, brainstorms, and diagrams.",
+   "pt": "Quadro colaborativo do Figma para fluxos, brainstorms e diagramas."
+  },
+  "stages": [
+   "design",
+   "collaborate",
+   "plan"
+  ],
+  "uses": {
+   "en": [
+    "Brainstorming with sticky notes",
+    "Flowcharts and diagrams",
+    "Figma file integration",
+    "Comments and voting"
+   ],
+   "pt": [
+    "Brainstorm com post-its",
+    "Fluxogramas e diagramas",
+    "Integração com arquivos Figma",
+    "Comentários e votação"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "figma",
+   "jira",
+   "slack",
+   "notion"
+  ],
+  "color": "#9747FF",
+  "popular": true
+ },
+ {
+  "id": "mural",
+  "name": "Mural",
+  "sub": "quadros",
+  "desc": {
+   "en": "Digital whiteboard for workshops, facilitation, and design thinking.",
+   "pt": "Quadro digital para workshops, facilitação e design thinking."
+  },
+  "stages": [
+   "design",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Facilitated workshops",
+    "Design thinking templates",
+    "Voting and grouping",
+    "Integration with Jira and Slack"
+   ],
+   "pt": [
+    "Workshops facilitados",
+    "Templates de design thinking",
+    "Votação e agrupamento",
+    "Integração com Jira e Slack"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "jira",
+   "slack",
+   "microsoft-teams",
+   "google-drive"
+  ],
+  "color": "#FFB300",
+  "popular": false
+ },
+ {
+  "id": "whimsical",
+  "name": "Whimsical",
+  "sub": "quadros",
+  "desc": {
+   "en": "Flowcharts, wireframes, and mind maps in a simple, fast app.",
+   "pt": "Fluxogramas, wireframes e mapas mentais em um app simples e rápido."
+  },
+  "stages": [
+   "design",
+   "plan"
+  ],
+  "uses": {
+   "en": [
+    "Flowcharts and mind maps",
+    "Simple wireframes",
+    "Combined documents and boards",
+    "AI diagram generation"
+   ],
+   "pt": [
+    "Fluxogramas e mapas mentais",
+    "Wireframes simples",
+    "Documentos e quadros combinados",
+    "Geração de diagramas com IA"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "slack",
+   "jira",
+   "notion",
+   "google-drive"
+  ],
+  "color": "#7B5CFA",
+  "popular": false
+ },
+ {
+  "id": "tldraw",
+  "name": "tldraw",
+  "sub": "quadros",
+  "desc": {
+   "en": "Open source whiteboard for diagrams and prototypes, with an embeddable SDK.",
+   "pt": "Lousa open source para diagramas e protótipos, com SDK para incorporar."
+  },
+  "stages": [
+   "design"
+  ],
+  "uses": {
+   "en": [
+    "Open source infinite whiteboard",
+    "SDK to embed in apps",
+    "Quick diagrams and wireframes",
+    "Real-time collaboration"
+   ],
+   "pt": [
+    "Lousa infinita open source",
+    "SDK para embutir em apps",
+    "Diagramas e wireframes rápidos",
+    "Colaboração em tempo real"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "figma",
+   "github",
+   "notion",
+   "vercel"
+  ],
+  "color": "#1F1F1F",
+  "popular": false
+ }
+]

@@ -1,0 +1,1321 @@
+[
+ {
+  "id": "unity",
+  "name": "Unity",
+  "sub": "engine",
+  "desc": {
+   "en": "Cross-platform 2D/3D engine with a visual editor and C# scripting.",
+   "pt": "Engine 2D/3D multiplataforma com editor visual e scripting em C#."
+  },
+  "stages": [
+   "build",
+   "test",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "2D and 3D games for PC, console, mobile",
+    "Visual editor with scenes and prefabs",
+    "C# scripting",
+    "Asset Store with ready packages",
+    "Build and publish to many platforms"
+   ],
+   "pt": [
+    "Jogos 2D e 3D para PC, console e mobile",
+    "Editor visual com cenas e prefabs",
+    "Scripting em C#",
+    "Asset Store com pacotes prontos",
+    "Build e publicação em várias plataformas"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "blender",
+   "maya",
+   "photoshop",
+   "github",
+   "perforce-helix-core",
+   "unity-version-control"
+  ],
+  "color": "#222C37",
+  "popular": true
+ },
+ {
+  "id": "unreal-engine",
+  "name": "Unreal Engine",
+  "sub": "engine",
+  "desc": {
+   "en": "High-fidelity 3D engine with Blueprints and C++.",
+   "pt": "Engine 3D de alta fidelidade com Blueprints e C++."
+  },
+  "stages": [
+   "design",
+   "build",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "High-fidelity 3D graphics",
+    "Blueprints (visual scripting)",
+    "C++ and gameplay system",
+    "Cinematics with Sequencer",
+    "Publishing to PC and consoles"
+   ],
+   "pt": [
+    "Gráficos 3D de alta fidelidade",
+    "Blueprints (programação visual)",
+    "C++ e sistema de gameplay",
+    "Cinematics com Sequencer",
+    "Publicação para PC e consoles"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "blender",
+   "maya",
+   "houdini",
+   "substance-3d-painter",
+   "perforce-helix-core",
+   "github"
+  ],
+  "color": "#313131",
+  "popular": true
+ },
+ {
+  "id": "godot",
+  "name": "Godot",
+  "sub": "engine",
+  "desc": {
+   "en": "Open source 2D/3D engine with GDScript and a lightweight editor.",
+   "pt": "Engine open source 2D/3D com GDScript e editor leve."
+  },
+  "stages": [
+   "build",
+   "test",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "Open source 2D and 3D games",
+    "Custom GDScript language",
+    "Scenes and node trees",
+    "Export to desktop, web, and mobile",
+    "TileMaps and 2D animation"
+   ],
+   "pt": [
+    "Jogos 2D e 3D open source",
+    "Linguagem GDScript própria",
+    "Cenas e nós em árvore",
+    "Export para desktop, web e mobile",
+    "TileMaps e animação 2D"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "blender",
+   "aseprite",
+   "tiled",
+   "github",
+   "itch-io"
+  ],
+  "color": "#478CBF",
+  "popular": true
+ },
+ {
+  "id": "gamemaker",
+  "name": "GameMaker",
+  "sub": "engine",
+  "desc": {
+   "en": "2D engine with GML language and drag-and-drop for prototyping.",
+   "pt": "Engine 2D com linguagem GML e arrastar-e-soltar para prototipar."
+  },
+  "stages": [
+   "build",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "2D games in GML language",
+    "Drag-and-drop prototyping",
+    "Room and sprite editor",
+    "Export to many platforms",
+    "Publishing on Steam and stores"
+   ],
+   "pt": [
+    "Jogos 2D com linguagem GML",
+    "Prototipagem com arrastar e soltar",
+    "Editor de salas e sprites",
+    "Export para várias plataformas",
+    "Publicação na Steam e em lojas"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "aseprite",
+   "steamworks",
+   "itch-io",
+   "github",
+   "tiled"
+  ],
+  "color": "#2B2B2B",
+  "popular": true
+ },
+ {
+  "id": "defold",
+  "name": "Defold",
+  "sub": "engine",
+  "desc": {
+   "en": "Lightweight open source 2D/3D engine with Lua, focused on mobile.",
+   "pt": "Engine 2D/3D leve e open source, com Lua e foco em mobile."
+  },
+  "stages": [
+   "build",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "Lightweight engine for mobile and web",
+    "Lua scripting",
+    "Editor with collections and game objects",
+    "Fast builds for many platforms",
+    "Publishing to mobile stores and web"
+   ],
+   "pt": [
+    "Engine leve para mobile e web",
+    "Scripting em Lua",
+    "Editor com coleções e game objects",
+    "Build rápido para várias plataformas",
+    "Publicação em lojas móveis e web"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "aseprite",
+   "tiled",
+   "github",
+   "steamworks",
+   "itch-io"
+  ],
+  "color": "#0F6CBD",
+  "popular": false
+ },
+ {
+  "id": "cocos-creator",
+  "name": "Cocos Creator",
+  "sub": "engine",
+  "desc": {
+   "en": "2D/3D engine for games and apps, strong on mobile and web.",
+   "pt": "Engine 2D/3D para jogos e apps, forte em mobile e web."
+  },
+  "stages": [
+   "build",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "2D and 3D games for mobile and web",
+    "Visual editor with TypeScript",
+    "Mini-game builds for Chinese platforms",
+    "Animation and UI with components",
+    "Export to app stores"
+   ],
+   "pt": [
+    "Jogos 2D e 3D para mobile e web",
+    "Editor visual com TypeScript",
+    "Build para mini-games em plataformas chinesas",
+    "Animação e UI com componentes",
+    "Export para lojas móveis"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "aseprite",
+   "photoshop",
+   "github",
+   "tiled",
+   "itch-io"
+  ],
+  "color": "#3FA9F5",
+  "popular": true
+ },
+ {
+  "id": "phaser",
+  "name": "Phaser",
+  "sub": "engine",
+  "desc": {
+   "en": "Open source JavaScript/TypeScript framework for 2D web games.",
+   "pt": "Framework open source em JavaScript/TypeScript para jogos web 2D."
+  },
+  "stages": [
+   "build",
+   "test",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "2D games for the browser",
+    "WebGL and Canvas rendering",
+    "Arcade and Matter physics",
+    "Phaser Editor visual editor",
+    "Export to web and hybrid apps"
+   ],
+   "pt": [
+    "Jogos 2D para navegador",
+    "Renderização WebGL e Canvas",
+    "Física Arcade e Matter",
+    "Editor visual Phaser Editor",
+    "Export para web e apps híbridos"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "cocos-creator",
+   "tiled",
+   "aseprite",
+   "github",
+   "itch-io"
+  ],
+  "color": "#2D6CDF",
+  "popular": true
+ },
+ {
+  "id": "bevy",
+  "name": "Bevy",
+  "sub": "engine",
+  "desc": {
+   "en": "Open source 2D/3D engine in Rust, built around ECS.",
+   "pt": "Engine 2D/3D open source em Rust, orientada a ECS."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Games and simulations in Rust",
+    "ECS architecture",
+    "2D and 3D rendering",
+    "Fast iteration with hot reload",
+    "Community plugins"
+   ],
+   "pt": [
+    "Jogos e simulações em Rust",
+    "Arquitetura ECS",
+    "Renderização 2D e 3D",
+    "Iteração rápida com recarga",
+    "Plugins da comunidade"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "github",
+   "blender",
+   "aseprite",
+   "tiled"
+  ],
+  "color": "#232326",
+  "popular": false
+ },
+ {
+  "id": "roblox-studio",
+  "name": "Roblox Studio",
+  "sub": "engine",
+  "desc": {
+   "en": "Roblox's official editor for building experiences and publishing games.",
+   "pt": "Editor oficial da Roblox para criar experiências e publicar jogos."
+  },
+  "stages": [
+   "design",
+   "build",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "Multiplayer experiences on Roblox",
+    "Scripting in Luau",
+    "3D editor with asset library",
+    "Testing with play modes",
+    "Publishing to the Roblox platform"
+   ],
+   "pt": [
+    "Experiências multiplayer na Roblox",
+    "Scripting em Luau",
+    "Editor 3D com biblioteca de assets",
+    "Testes com modo de jogo",
+    "Publicação na plataforma Roblox"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "blender",
+   "photoshop",
+   "github",
+   "figma"
+  ],
+  "color": "#E2231A",
+  "popular": true
+ },
+ {
+  "id": "blender",
+  "name": "Blender",
+  "sub": "arte-3d",
+  "desc": {
+   "en": "Open source 3D modeling and rendering, also used for UI objects.",
+   "pt": "Suite 3D open source para modelagem, animação, render e pipelines."
+  },
+  "stages": [
+   "design",
+   "build",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "3D modeling",
+    "Scene rendering",
+    "Animation and rigging",
+    "Icons and 3D objects for UI",
+    "Python scripts"
+   ],
+   "pt": [
+    "Modelagem e escultura poligonal",
+    "Animação e rigging",
+    "Render Cycles e Eevee",
+    "Add-ons e scripting em Python",
+    "Exportar assets para engines"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "unity",
+   "unreal-engine",
+   "godot",
+   "substance-3d-painter",
+   "github",
+   "houdini"
+  ],
+  "color": "#E87D0D",
+  "popular": true
+ },
+ {
+  "id": "maya",
+  "name": "Maya",
+  "sub": "arte-3d",
+  "desc": {
+   "en": "Autodesk 3D software for animation, rigging, and effects.",
+   "pt": "Software 3D da Autodesk para animação, rigging e efeitos."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Character animation",
+    "Rigging and skinning",
+    "Polygon modeling",
+    "Simulations and effects",
+    "Scripting with MEL and Python"
+   ],
+   "pt": [
+    "Animação de personagens",
+    "Rigging e skinning",
+    "Modelagem poligonal",
+    "Simulações e efeitos",
+    "Scripting com MEL e Python"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "unreal-engine",
+   "unity",
+   "substance-3d-painter",
+   "zbrush",
+   "perforce-helix-core"
+  ],
+  "color": "#00A3E0",
+  "popular": true
+ },
+ {
+  "id": "3ds-max",
+  "name": "3ds Max",
+  "sub": "arte-3d",
+  "desc": {
+   "en": "Autodesk 3D software for modeling and visualization.",
+   "pt": "Software 3D da Autodesk voltado a modelagem e visualização."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Modeling props and environments",
+    "Arnold rendering",
+    "MAXScript scripting",
+    "Basic animation",
+    "Asset export to engines"
+   ],
+   "pt": [
+    "Modelagem de props e ambientes",
+    "Renderização com Arnold",
+    "Scripting em MAXScript",
+    "Animação básica",
+    "Export de assets para engines"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "unreal-engine",
+   "unity",
+   "substance-3d-painter",
+   "zbrush",
+   "perforce-helix-core"
+  ],
+  "color": "#0696D7",
+  "popular": true
+ },
+ {
+  "id": "zbrush",
+  "name": "ZBrush",
+  "sub": "arte-3d",
+  "desc": {
+   "en": "Maxon's digital 3D sculpting tool, used for characters and details.",
+   "pt": "Escultura digital 3D da Maxon, usada para personagens e detalhes."
+  },
+  "stages": [
+   "design"
+  ],
+  "uses": {
+   "en": [
+    "High-density sculpting",
+    "Retopology with ZRemesher",
+    "Vertex painting",
+    "Details projected to normal maps",
+    "Export to Blender and engines"
+   ],
+   "pt": [
+    "Escultura de alta densidade",
+    "Retopologia com ZRemesher",
+    "Pintura por vértice",
+    "Detalhes projetados em normal maps",
+    "Export para Blender e engines"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "blender",
+   "substance-3d-painter",
+   "maya",
+   "3ds-max",
+   "unreal-engine"
+  ],
+  "color": "#CA8A04",
+  "popular": true
+ },
+ {
+  "id": "substance-3d-painter",
+  "name": "Substance 3D Painter",
+  "sub": "arte-3d",
+  "desc": {
+   "en": "Adobe's PBR 3D texture painting tool.",
+   "pt": "Pintura de texturas 3D em PBR, da Adobe."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "PBR textures for 3D models",
+    "Masks and smart layers",
+    "Smart materials",
+    "Baking maps from meshes",
+    "Export to Unity and Unreal"
+   ],
+   "pt": [
+    "Texturas PBR para modelos 3D",
+    "Máscaras e camadas inteligentes",
+    "Smart materials",
+    "Bake de mapas a partir de malhas",
+    "Export para Unity e Unreal"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": true,
+  "integrates": [
+   "blender",
+   "maya",
+   "zbrush",
+   "unreal-engine",
+   "unity",
+   "substance-3d-designer"
+  ],
+  "color": "#EB1000",
+  "popular": true
+ },
+ {
+  "id": "substance-3d-designer",
+  "name": "Substance 3D Designer",
+  "sub": "arte-3d",
+  "desc": {
+   "en": "Node-based procedural 3D material creation, from Adobe.",
+   "pt": "Criação de materiais procedurais 3D em grafos, da Adobe."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Procedural materials in node graphs",
+    "Tileable, parametric textures",
+    "Material library",
+    "PBR map export",
+    "Integration with Painter and engines"
+   ],
+   "pt": [
+    "Materiais procedurais em grafos",
+    "Texturas tileable e parametrizáveis",
+    "Biblioteca de materiais",
+    "Export de mapas PBR",
+    "Integração com o Painter e engines"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "substance-3d-painter",
+   "unreal-engine",
+   "unity",
+   "blender",
+   "maya"
+  ],
+  "color": "#9A1B2E",
+  "popular": true
+ },
+ {
+  "id": "houdini",
+  "name": "Houdini",
+  "sub": "arte-3d",
+  "desc": {
+   "en": "SideFX's procedural software for effects, simulations, and pipelines.",
+   "pt": "Software procedural de efeitos, simulações e pipelines da SideFX."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Procedural effects and simulations",
+    "Procedural scene generation",
+    "FX and Solaris pipeline",
+    "Node graphs",
+    "Python automation (HOM)"
+   ],
+   "pt": [
+    "Efeitos e simulações procedurais",
+    "Geração procedural de cenários",
+    "Pipeline de FX e Solaris",
+    "Grafos de nodes",
+    "Automação com Python (HOM)"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "unreal-engine",
+   "unity",
+   "blender",
+   "maya",
+   "substance-3d-painter"
+  ],
+  "color": "#FF4713",
+  "popular": true
+ },
+ {
+  "id": "aseprite",
+  "name": "Aseprite",
+  "sub": "arte-2d",
+  "desc": {
+   "en": "Pixel art and sprite animation editor with palettes and Lua scripts.",
+   "pt": "Editor de pixel art e animação sprite com paleta e scripts Lua."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Pixel art and sprites",
+    "Frame-by-frame animation",
+    "Palettes and color indexes",
+    "Spritesheet export",
+    "Lua scripts"
+   ],
+   "pt": [
+    "Pixel art e sprites",
+    "Animação quadro a quadro",
+    "Paletas e índices de cor",
+    "Export de spritesheets",
+    "Scripts em Lua"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "godot",
+   "unity",
+   "phaser",
+   "tiled",
+   "gamemaker"
+  ],
+  "color": "#6B8AA0",
+  "popular": true
+ },
+ {
+  "id": "krita",
+  "name": "Krita",
+  "sub": "arte-2d",
+  "desc": {
+   "en": "Open source digital painting editor for illustration and textures.",
+   "pt": "Editor de pintura digital open source para ilustração e texturas."
+  },
+  "stages": [
+   "design"
+  ],
+  "uses": {
+   "en": [
+    "Digital painting and illustration",
+    "Customizable brushes",
+    "Layers and masks",
+    "Concept art and comic panels",
+    "Python support and plugins"
+   ],
+   "pt": [
+    "Pintura digital e ilustração",
+    "Pincéis personalizáveis",
+    "Camadas e máscaras",
+    "Concept art e painéis de quadrinhos",
+    "Suporte a Python e plugins"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "blender",
+   "photoshop",
+   "aseprite",
+   "godot"
+  ],
+  "color": "#3DAEE9",
+  "popular": false
+ },
+ {
+  "id": "spine",
+  "name": "Spine",
+  "sub": "arte-2d",
+  "desc": {
+   "en": "Skeletal 2D animation editor with meshes and rigs.",
+   "pt": "Editor de animação 2D esquelética com malhas e rigs."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Skeletal 2D animation",
+    "Meshes and deformation",
+    "Rigs and IK",
+    "Runtimes for Unity and Godot",
+    "Character skins and variations"
+   ],
+   "pt": [
+    "Animação 2D esquelética",
+    "Malhas e deformação",
+    "Rigs e IK",
+    "Runtimes para Unity e Godot",
+    "Skins e variações de personagem"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "unity",
+   "godot",
+   "phaser",
+   "cocos-creator",
+   "photoshop"
+  ],
+  "color": "#E5562C",
+  "popular": true
+ },
+ {
+  "id": "photoshop",
+  "name": "Photoshop",
+  "sub": "arte-2d",
+  "desc": {
+   "en": "Pixel-based image editing, with Adobe Firefly generative features.",
+   "pt": "Editor de imagens da Adobe, padrão para arte e texturas."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Pixel-based image editing",
+    "Compositing and masks",
+    "Generative Fill",
+    "Photo retouching",
+    "Export for web"
+   ],
+   "pt": [
+    "Edição e composição de imagens",
+    "Pintura e retoque",
+    "Texturas e UI",
+    "Export para web e engines",
+    "Recursos de IA generativa"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": true,
+  "integrates": [
+   "blender",
+   "substance-3d-painter",
+   "aseprite",
+   "unity",
+   "figma"
+  ],
+  "color": "#31A8FF",
+  "popular": true
+ },
+ {
+  "id": "tiled",
+  "name": "Tiled",
+  "sub": "arte-2d",
+  "desc": {
+   "en": "2D tile map editor, with export to many engines.",
+   "pt": "Editor de mapas 2D por tiles, com export para várias engines."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Tile maps and layers",
+    "Objects and tilesets",
+    "TMX and JSON export",
+    "Engine integration plugins",
+    "2D level editor"
+   ],
+   "pt": [
+    "Mapas por tiles e camadas",
+    "Objetos e tilesets",
+    "Export para TMX e JSON",
+    "Plugins de integração com engines",
+    "Editor de níveis 2D"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "godot",
+   "phaser",
+   "unity",
+   "defold",
+   "gamemaker"
+  ],
+  "color": "#3F4B52",
+  "popular": true
+ },
+ {
+  "id": "fmod",
+  "name": "FMOD",
+  "sub": "audio",
+  "desc": {
+   "en": "Interactive audio middleware for games, with a studio and API.",
+   "pt": "Middleware de áudio interativo para jogos, com studio e API."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Interactive music and effects",
+    "Real-time parameters",
+    "Mixing and buses",
+    "Unity and Unreal integration",
+    "Audio profiler and debugging"
+   ],
+   "pt": [
+    "Trilhas e efeitos interativos",
+    "Parâmetros em tempo real",
+    "Mixagem e buses",
+    "Integração com Unity e Unreal",
+    "Profiler e depuração de áudio"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "unity",
+   "unreal-engine",
+   "godot",
+   "wwise",
+   "reaper"
+  ],
+  "color": "#303030",
+  "popular": true
+ },
+ {
+  "id": "wwise",
+  "name": "Wwise",
+  "sub": "audio",
+  "desc": {
+   "en": "Audiokinetic's audio middleware for AAA and indie games.",
+   "pt": "Middleware de áudio da Audiokinetic para jogos AAA e indies."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Interactive sound system",
+    "Events and RTPCs",
+    "Actor-Mixer mixing",
+    "Spatial audio and reverb",
+    "Integration with Unity and Unreal"
+   ],
+   "pt": [
+    "Sistema de som interativo",
+    "Eventos e RTPCs",
+    "Mixagem com Actor-Mixer",
+    "Spatial audio e reverb",
+    "Integração com Unity e Unreal"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "unity",
+   "unreal-engine",
+   "godot",
+   "fmod",
+   "reaper"
+  ],
+  "color": "#0A6EBD",
+  "popular": true
+ },
+ {
+  "id": "reaper",
+  "name": "REAPER",
+  "sub": "audio",
+  "desc": {
+   "en": "Low-cost DAW for audio recording, editing, and mixing.",
+   "pt": "DAW de baixo custo para gravação, edição e mixagem de áudio."
+  },
+  "stages": [
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Multitrack recording and editing",
+    "Mixing and automation",
+    "VST and JSFX plugins",
+    "Scripting in Lua and Python",
+    "Stem rendering for games"
+   ],
+   "pt": [
+    "Gravação e edição multipista",
+    "Mixagem e automação",
+    "Plugins VST e JSFX",
+    "Scripting em Lua e Python",
+    "Renderização de stems para jogos"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "fmod",
+   "wwise",
+   "audacity",
+   "ableton-live",
+   "unity"
+  ],
+  "color": "#6E8B2C",
+  "popular": true
+ },
+ {
+  "id": "audacity",
+  "name": "Audacity",
+  "sub": "audio",
+  "desc": {
+   "en": "Open source audio editor to cut, clean, and convert sounds.",
+   "pt": "Editor de áudio open source para cortar, limpar e converter sons."
+  },
+  "stages": [
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Audio editing and cutting",
+    "Noise reduction",
+    "Normalization and effects",
+    "Export to many formats",
+    "Macros and scripting"
+   ],
+   "pt": [
+    "Edição e cortes de áudio",
+    "Redução de ruído",
+    "Normalização e efeitos",
+    "Export em vários formatos",
+    "Macros e scripting"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "reaper",
+   "ableton-live",
+   "fmod",
+   "wwise"
+  ],
+  "color": "#F28C28",
+  "popular": true
+ },
+ {
+  "id": "ableton-live",
+  "name": "Ableton Live",
+  "sub": "audio",
+  "desc": {
+   "en": "DAW for composing, recording, and producing music and sound.",
+   "pt": "DAW para composição, gravação e produção musical e sonora."
+  },
+  "stages": [
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Music composition and production",
+    "Session view and clips",
+    "Built-in instruments and effects",
+    "Automation and Max for Live",
+    "Sound design for games"
+   ],
+   "pt": [
+    "Composição e produção musical",
+    "Sessão e clipes",
+    "Instrumentos e efeitos nativos",
+    "Automação e Max for Live",
+    "Sound design para jogos"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "reaper",
+   "fmod",
+   "wwise",
+   "audacity",
+   "unity"
+  ],
+  "color": "#111111",
+  "popular": true
+ },
+ {
+  "id": "perforce-helix-core",
+  "name": "Perforce Helix Core",
+  "sub": "producao-game",
+  "desc": {
+   "en": "Centralized version control for large files, used in games.",
+   "pt": "Controle de versão centralizado para arquivos grandes, usado em games."
+  },
+  "stages": [
+   "build",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Binary file versioning",
+    "Asset locks",
+    "Workspaces and streams",
+    "Unreal, Unity, and Maya integration",
+    "Central version server"
+   ],
+   "pt": [
+    "Versionamento de arquivos binários",
+    "Locks para assets",
+    "Workspaces e streams",
+    "Integração com Unreal, Unity e Maya",
+    "Servidor centralizado de versões"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "unreal-engine",
+   "unity",
+   "maya",
+   "github"
+  ],
+  "color": "#003B5C",
+  "popular": true
+ },
+ {
+  "id": "unity-version-control",
+  "name": "Unity Version Control (Plastic SCM)",
+  "sub": "producao-game",
+  "desc": {
+   "en": "Unity's visual version control, with branches and asset locks.",
+   "pt": "Controle de versão visual da Unity, com branches e locks para assets."
+  },
+  "stages": [
+   "build",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Unity project versioning",
+    "Visual branches and merges",
+    "Locks for binary files",
+    "Integration with Unity editor",
+    "Team and permission management"
+   ],
+   "pt": [
+    "Versionamento de projetos Unity",
+    "Branches e merges visuais",
+    "Locks para arquivos binários",
+    "Integração com o editor Unity",
+    "Gestão de equipes e permissões"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "unity",
+   "github",
+   "perforce-helix-core",
+   "codecks",
+   "hacknplan"
+  ],
+  "color": "#F2A900",
+  "popular": true
+ },
+ {
+  "id": "steamworks",
+  "name": "Steamworks",
+  "sub": "producao-game",
+  "desc": {
+   "en": "Valve's SDK and dashboard to publish and integrate games on Steam.",
+   "pt": "SDK e painel da Valve para publicar e integrar jogos na Steam."
+  },
+  "stages": [
+   "release",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Store page and publishing",
+    "Achievements and stats",
+    "Steam Cloud and Workshop",
+    "Regional pricing and launch",
+    "Sales and review reports"
+   ],
+   "pt": [
+    "Página de loja e publicação",
+    "Conquistas e estatísticas",
+    "Steam Cloud e Workshop",
+    "Preços e lançamento por região",
+    "Relatórios de vendas e reviews"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "unity",
+   "unreal-engine",
+   "godot",
+   "gamemaker",
+   "itch-io"
+  ],
+  "color": "#171A21",
+  "popular": true
+ },
+ {
+  "id": "itch-io",
+  "name": "itch.io",
+  "sub": "producao-game",
+  "desc": {
+   "en": "Indie distribution platform for games, web projects, and assets.",
+   "pt": "Plataforma de distribuição indie para jogos, web e assets."
+  },
+  "stages": [
+   "release",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Indie game publishing",
+    "Sales, payments, and bundles",
+    "Game jams and community",
+    "Pages with devlogs",
+    "HTML5 and desktop build export"
+   ],
+   "pt": [
+    "Publicação de jogos indie",
+    "Vendas, pagamentos e bundles",
+    "Game jams e comunidade",
+    "Páginas com devlogs",
+    "Export de builds HTML5 e desktop"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "unity",
+   "godot",
+   "gamemaker",
+   "steamworks",
+   "phaser"
+  ],
+  "color": "#FA5C5C",
+  "popular": true
+ },
+ {
+  "id": "epic-games-store-dev-portal",
+  "name": "Epic Games Store Dev Portal",
+  "sub": "producao-game",
+  "desc": {
+   "en": "Developer portal to publish and manage games on Epic.",
+   "pt": "Portal de desenvolvedores para publicar e gerenciar jogos na Epic."
+  },
+  "stages": [
+   "release",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Publishing to Epic Games Store",
+    "Offer and pricing setup",
+    "Build management",
+    "Sales reports",
+    "Epic Online Services integration"
+   ],
+   "pt": [
+    "Publicação na Epic Games Store",
+    "Configuração de ofertas e preços",
+    "Gestão de builds",
+    "Relatórios de vendas",
+    "Integração com Epic Online Services"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "unreal-engine",
+   "unity",
+   "steamworks",
+   "itch-io"
+  ],
+  "color": "#2D2D2D",
+  "popular": true
+ },
+ {
+  "id": "codecks",
+  "name": "Codecks",
+  "sub": "producao-game",
+  "desc": {
+   "en": "Card-based project management with roadmaps for game teams.",
+   "pt": "Gestão de projetos com cards e roadmap para times de games."
+  },
+  "stages": [
+   "plan",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Backlog and task cards",
+    "Sprints and roadmap",
+    "Card view in decks",
+    "Design and dev collaboration",
+    "Organization by game areas"
+   ],
+   "pt": [
+    "Backlog e cards de tarefas",
+    "Sprints e roadmap",
+    "Visão de cards em decks",
+    "Colaboração entre design e dev",
+    "Organização por áreas do jogo"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "github",
+   "unity",
+   "perforce-helix-core",
+   "hacknplan",
+   "slack"
+  ],
+  "color": "#5D3FD3",
+  "popular": false
+ },
+ {
+  "id": "hacknplan",
+  "name": "HacknPlan",
+  "sub": "producao-game",
+  "desc": {
+   "en": "Task management and game design docs for game teams.",
+   "pt": "Gestão de tarefas e game design docs voltada a equipes de jogos."
+  },
+  "stages": [
+   "plan",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Sprint planning",
+    "Task board and backlog",
+    "Game design documents",
+    "Tasks by project area",
+    "Progress reports"
+   ],
+   "pt": [
+    "Planejamento de sprints",
+    "Board e backlog de tarefas",
+    "Game design documents",
+    "Tarefas por área do projeto",
+    "Relatórios de progresso"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "unity",
+   "unreal-engine",
+   "github",
+   "codecks",
+   "notion"
+  ],
+  "color": "#1E88E5",
+  "popular": false
+ }
+]

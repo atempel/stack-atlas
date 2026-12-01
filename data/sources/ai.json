@@ -1,0 +1,1706 @@
+[
+ {
+  "id": "claude",
+  "name": "Claude",
+  "sub": "assistentes",
+  "desc": {
+   "en": "Anthropic's assistant for writing, document analysis, code, and research.",
+   "pt": "Assistente da Anthropic para escrita, análise de documentos, código e pesquisa."
+  },
+  "stages": [
+   "discover",
+   "plan",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Writing and text review",
+    "Document and spreadsheet analysis",
+    "Projects with files and instructions",
+    "Connectors and MCP servers",
+    "Code generation and review"
+   ],
+   "pt": [
+    "Escrita e revisão de textos",
+    "Análise de documentos e planilhas",
+    "Projetos com arquivos e instruções",
+    "Conectores e servidores MCP",
+    "Geração e revisão de código"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "google-drive",
+   "github",
+   "slack",
+   "notion",
+   "figma"
+  ],
+  "color": "#D97757",
+  "popular": true
+ },
+ {
+  "id": "chatgpt",
+  "name": "ChatGPT",
+  "sub": "assistentes",
+  "desc": {
+   "en": "OpenAI's assistant for text, images, code, search, and data analysis.",
+   "pt": "Assistente da OpenAI para texto, imagens, código, busca e análise de dados."
+  },
+  "stages": [
+   "discover",
+   "build",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Conversations and writing",
+    "File and data analysis",
+    "Image generation",
+    "Web search",
+    "Custom GPTs and apps"
+   ],
+   "pt": [
+    "Conversas e redação",
+    "Análise de arquivos e dados",
+    "Geração de imagens",
+    "Pesquisa na web",
+    "GPTs e apps personalizados"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "google-drive",
+   "github",
+   "notion",
+   "slack",
+   "sharepoint"
+  ],
+  "color": "#10A37F",
+  "popular": true
+ },
+ {
+  "id": "gemini",
+  "name": "Gemini",
+  "sub": "assistentes",
+  "desc": {
+   "en": "Google's assistant with Gmail, Drive, Docs, and search integration.",
+   "pt": "Assistente do Google com integração a Gmail, Drive, Docs e busca."
+  },
+  "stages": [
+   "discover",
+   "analyze",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Chat and writing",
+    "Gmail and Drive summaries",
+    "Image and video analysis",
+    "Search with sources",
+    "Image generation"
+   ],
+   "pt": [
+    "Conversas e redação",
+    "Resumos de Gmail e Drive",
+    "Análise de imagens e vídeos",
+    "Pesquisa com fontes",
+    "Geração de imagens"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "google-drive",
+   "google-docs",
+   "google-sheets",
+   "youtube"
+  ],
+  "color": "#4285F4",
+  "popular": true
+ },
+ {
+  "id": "microsoft-copilot",
+  "name": "Microsoft Copilot",
+  "sub": "assistentes",
+  "desc": {
+   "en": "Microsoft assistant integrated with Windows, Edge, and Microsoft 365.",
+   "pt": "Assistente da Microsoft integrado ao Windows, Edge e Microsoft 365."
+  },
+  "stages": [
+   "discover",
+   "collaborate",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Meeting summaries in Teams",
+    "Writing and spreadsheets in Office",
+    "Web search with sources",
+    "Agents in Copilot Studio",
+    "Chats in Windows and Edge"
+   ],
+   "pt": [
+    "Resumos de reuniões no Teams",
+    "Redação e planilhas no Office",
+    "Pesquisa na web com fontes",
+    "Agentes no Copilot Studio",
+    "Conversas no Windows e Edge"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "microsoft-teams",
+   "sharepoint",
+   "onedrive",
+   "power-automate",
+   "github"
+  ],
+  "color": "#0078D4",
+  "popular": true
+ },
+ {
+  "id": "perplexity",
+  "name": "Perplexity",
+  "sub": "assistentes",
+  "desc": {
+   "en": "AI-powered search engine that answers with cited sources.",
+   "pt": "Motor de busca com IA que responde com fontes e citações."
+  },
+  "stages": [
+   "discover",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Research with cited sources",
+    "Topic comparisons and summaries",
+    "Academic and news search",
+    "Research spaces with files",
+    "API for search in applications"
+   ],
+   "pt": [
+    "Pesquisa com fontes citadas",
+    "Comparações e resumos de temas",
+    "Busca acadêmica e de notícias",
+    "Espaços de pesquisa com arquivos",
+    "API para buscas em aplicações"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "notion",
+   "slack",
+   "google-drive",
+   "github"
+  ],
+  "color": "#20808D",
+  "popular": true
+ },
+ {
+  "id": "mistral-le-chat",
+  "name": "Mistral Le Chat",
+  "sub": "assistentes",
+  "desc": {
+   "en": "Mistral (France) assistant with MCP connectors, memory, and search.",
+   "pt": "Assistente da Mistral (França) com conectores MCP, memória e busca."
+  },
+  "stages": [
+   "discover",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Chat and writing in many languages",
+    "MCP connectors with own tools",
+    "Web search with sources",
+    "Document analysis",
+    "Memory across conversations"
+   ],
+   "pt": [
+    "Conversas e redação em vários idiomas",
+    "Conectores MCP com ferramentas próprias",
+    "Busca na web com fontes",
+    "Análise de documentos",
+    "Memória entre conversas"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "google-drive",
+   "notion",
+   "github",
+   "slack",
+   "jira"
+  ],
+  "color": "#FA520F",
+  "popular": false
+ },
+ {
+  "id": "notebooklm",
+  "name": "NotebookLM",
+  "sub": "assistentes",
+  "desc": {
+   "en": "Google research notebook that answers only from your sources.",
+   "pt": "Caderno de pesquisa do Google que responde só com base nas suas fontes."
+  },
+  "stages": [
+   "discover",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Summaries of uploaded sources",
+    "Questions about your own documents",
+    "Study guides and FAQ",
+    "Audio Overviews",
+    "Mind maps and timelines"
+   ],
+   "pt": [
+    "Resumos de fontes enviadas",
+    "Perguntas sobre documentos próprios",
+    "Guias de estudo e FAQ",
+    "Resumos em áudio (Audio Overviews)",
+    "Mapas mentais e linha do tempo"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": true,
+  "integrates": [
+   "google-drive",
+   "google-docs",
+   "youtube",
+   "gemini"
+  ],
+  "color": "#4285F4",
+  "popular": false
+ },
+ {
+  "id": "claude-code",
+  "name": "Claude Code",
+  "sub": "ia-codigo",
+  "desc": {
+   "en": "Anthropic's coding agent that runs in the terminal and edits your repo.",
+   "pt": "Agente de código da Anthropic que roda no terminal e edita o repositório."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Code editing in the terminal",
+    "Running tests and commands",
+    "Subagents and hooks",
+    "MCP integration",
+    "Commits and pull requests"
+   ],
+   "pt": [
+    "Edição de código no terminal",
+    "Execução de testes e comandos",
+    "Subagentes e hooks",
+    "Integração com MCP",
+    "Commits e pull requests"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "vs-code",
+   "github-actions",
+   "docker",
+   "jetbrains"
+  ],
+  "color": "#D97757",
+  "popular": true
+ },
+ {
+  "id": "github-copilot",
+  "name": "GitHub Copilot",
+  "sub": "ia-codigo",
+  "desc": {
+   "en": "GitHub's code assistant in the editor, in chat, and as a PR agent.",
+   "pt": "Assistente de código do GitHub no editor, no chat e como agente em PRs."
+  },
+  "stages": [
+   "build",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Code suggestions in the editor",
+    "Chat and code explanation",
+    "Agent that opens pull requests",
+    "Automatic PR review",
+    "Official GitHub MCP server"
+   ],
+   "pt": [
+    "Sugestões de código no editor",
+    "Chat e explicação de código",
+    "Agente que abre pull requests",
+    "Revisão automática de PRs",
+    "Servidor MCP oficial do GitHub"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "vs-code",
+   "jetbrains",
+   "github-actions",
+   "visual-studio"
+  ],
+  "color": "#181717",
+  "popular": true
+ },
+ {
+  "id": "cursor",
+  "name": "Cursor",
+  "sub": "ia-codigo",
+  "desc": {
+   "en": "AI-native editor with code agents and model-assisted editing.",
+   "pt": "Editor de código com IA, agente próprio e autocompletar no projeto."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Editing with AI agents",
+    "Autocomplete and refactoring",
+    "Chat with project context",
+    "Project rules and commands",
+    "Git and terminal integration"
+   ],
+   "pt": [
+    "Edição multi-arquivo com agente",
+    "Autocompletar no editor",
+    "Regras de projeto por arquivo",
+    "Execução de comandos no terminal",
+    "Agentes em segundo plano na nuvem"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "slack",
+   "linear",
+   "figma",
+   "vercel"
+  ],
+  "color": "#000000",
+  "popular": true
+ },
+ {
+  "id": "openai-codex",
+  "name": "OpenAI Codex",
+  "sub": "ia-codigo",
+  "desc": {
+   "en": "OpenAI coding agent in the terminal, IDE, and cloud.",
+   "pt": "Agente de código da OpenAI no terminal, na IDE e na nuvem."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Coding tasks in the terminal",
+    "Cloud agent for PRs",
+    "IDE integration",
+    "Configurable MCP servers",
+    "Code review"
+   ],
+   "pt": [
+    "Tarefas de código no terminal",
+    "Agente em nuvem para PRs",
+    "Integração com IDE",
+    "Servidores MCP configuráveis",
+    "Revisão de código"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "vs-code",
+   "jetbrains",
+   "docker",
+   "chatgpt"
+  ],
+  "color": "#10A37F",
+  "popular": true
+ },
+ {
+  "id": "gemini-cli",
+  "name": "Gemini CLI",
+  "sub": "ia-codigo",
+  "desc": {
+   "en": "Google's open source coding agent for the terminal, powered by Gemini.",
+   "pt": "Agente de código open source do Google para o terminal, com Gemini."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Coding tasks in the terminal",
+    "Web search in the workflow",
+    "Configurable MCP servers",
+    "GEMINI.md context files",
+    "Automation in scripts"
+   ],
+   "pt": [
+    "Tarefas de código no terminal",
+    "Pesquisa na web no fluxo",
+    "Servidores MCP configuráveis",
+    "Arquivos GEMINI.md de contexto",
+    "Automação em scripts"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "vs-code",
+   "google-cloud",
+   "docker",
+   "github-actions"
+  ],
+  "color": "#4285F4",
+  "popular": true
+ },
+ {
+  "id": "cline",
+  "name": "Cline",
+  "sub": "ia-codigo",
+  "desc": {
+   "en": "Open source VS Code coding agent with approval for each action.",
+   "pt": "Agente de código open source para VS Code com aprovação de cada ação."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "File editing with approval",
+    "Terminal command execution",
+    "Browser for testing",
+    "MCP servers with marketplace",
+    "Models from any provider"
+   ],
+   "pt": [
+    "Edição de arquivos com aprovação",
+    "Execução de comandos no terminal",
+    "Navegador para testes",
+    "Servidores MCP com marketplace",
+    "Modelos de qualquer provedor"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "vs-code",
+   "github",
+   "openrouter",
+   "ollama",
+   "openai-api"
+  ],
+  "color": "#1E1E1E",
+  "popular": true
+ },
+ {
+  "id": "aider",
+  "name": "Aider",
+  "sub": "ia-codigo",
+  "desc": {
+   "en": "Open source terminal coding agent that commits each change to Git.",
+   "pt": "Agente de código open source no terminal que commita cada mudança no Git."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Code editing via terminal",
+    "Automatic Git commits",
+    "Repository map",
+    "Support for many models",
+    "Built-in tests and lint"
+   ],
+   "pt": [
+    "Edição de código via terminal",
+    "Commits automáticos no Git",
+    "Mapa do repositório",
+    "Suporte a vários modelos",
+    "Testes e lint integrados"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": true,
+  "integrates": [
+   "github",
+   "vs-code",
+   "ollama",
+   "openrouter",
+   "openai-api"
+  ],
+  "color": "#14B014",
+  "popular": false
+ },
+ {
+  "id": "windsurf",
+  "name": "Windsurf",
+  "sub": "ia-codigo",
+  "desc": {
+   "en": "AI agentic editor (Cascade), derived from VS Code and focused on flow.",
+   "pt": "IDE com IA e agente Cascade para edição, terminal e navegador."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Cascade agent with broad context",
+    "Multi-file editing",
+    "AI autocomplete",
+    "Integrated terminal with agent",
+    "Project rules and memories"
+   ],
+   "pt": [
+    "Agente Cascade multi-arquivo",
+    "Autocompletar contextual",
+    "Terminal e comandos integrados",
+    "Servidores MCP no Cascade",
+    "Revisão de mudanças no editor"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "vs-code",
+   "docker",
+   "slack",
+   "figma"
+  ],
+  "color": "#0B1A2A",
+  "popular": true
+ },
+ {
+  "id": "langchain",
+  "name": "LangChain / LangGraph",
+  "sub": "agentes-orquestracao",
+  "desc": {
+   "en": "Python and JS frameworks for agents, chains, and state graphs.",
+   "pt": "Frameworks Python e JS para agentes, cadeias e grafos de estado."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Chains and agents with tools",
+    "State graphs with LangGraph",
+    "Official MCP adapters",
+    "Model and database integrations",
+    "Human-in-the-loop and checkpoints"
+   ],
+   "pt": [
+    "Cadeias e agentes com ferramentas",
+    "Grafos de estado com LangGraph",
+    "Adaptadores MCP oficiais",
+    "Integração com modelos e bases",
+    "Human-in-the-loop e checkpoints"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "openai-api",
+   "anthropic-api",
+   "langfuse",
+   "hugging-face",
+   "ollama"
+  ],
+  "color": "#1C3C3C",
+  "popular": true
+ },
+ {
+  "id": "crewai",
+  "name": "CrewAI",
+  "sub": "agentes-orquestracao",
+  "desc": {
+   "en": "Python framework for agent teams with defined roles and tasks.",
+   "pt": "Framework Python para equipes de agentes com papéis e tarefas definidos."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Agents with roles and goals",
+    "Sequential task flows",
+    "Tools and MCP servers",
+    "Shared memory across agents",
+    "Delegation between agents"
+   ],
+   "pt": [
+    "Agentes com papéis e objetivos",
+    "Fluxos de tarefas sequenciais",
+    "Ferramentas e servidores MCP",
+    "Memória compartilhada entre agentes",
+    "Delegação entre agentes"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "openai-api",
+   "anthropic-api",
+   "langfuse",
+   "ollama",
+   "aws-bedrock"
+  ],
+  "color": "#EF4444",
+  "popular": true
+ },
+ {
+  "id": "openai-agents-sdk",
+  "name": "OpenAI Agents SDK",
+  "sub": "agentes-orquestracao",
+  "desc": {
+   "en": "OpenAI SDK for agents with handoffs, guardrails, and tracing.",
+   "pt": "SDK da OpenAI para agentes com handoffs, guardrails e tracing."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Agents that hand off to each other",
+    "Input and output guardrails",
+    "Run tracing",
+    "Tools and MCP servers",
+    "Sessions and conversation memory"
+   ],
+   "pt": [
+    "Agentes com handoffs entre si",
+    "Guardrails de entrada e saída",
+    "Tracing de execuções",
+    "Ferramentas e servidores MCP",
+    "Sessões e memória de conversa"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "openai-api",
+   "langfuse",
+   "langsmith",
+   "github",
+   "docker"
+  ],
+  "color": "#10A37F",
+  "popular": true
+ },
+ {
+  "id": "claude-agent-sdk",
+  "name": "Claude Agent SDK",
+  "sub": "agentes-orquestracao",
+  "desc": {
+   "en": "Anthropic SDK with the same agent as Claude Code, for your own apps.",
+   "pt": "SDK da Anthropic com o mesmo agente do Claude Code para apps próprios."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Agents with tools and subagents",
+    "Hooks for execution control",
+    "Native MCP servers",
+    "Tool permission control"
+   ],
+   "pt": [
+    "Agentes com ferramentas e subagentes",
+    "Hooks para controle de execução",
+    "Servidores MCP nativos",
+    "Controle de permissões de ferramentas"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "anthropic-api",
+   "github",
+   "docker",
+   "vs-code",
+   "langfuse"
+  ],
+  "color": "#D97757",
+  "popular": false
+ },
+ {
+  "id": "autogen",
+  "name": "AutoGen",
+  "sub": "agentes-orquestracao",
+  "desc": {
+   "en": "Microsoft framework for multi-agent conversations and workflows.",
+   "pt": "Framework da Microsoft para conversas multiagente e fluxos de trabalho."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Conversations between agents",
+    "Workbench for MCP tools",
+    "Agent teams with selection",
+    "Code execution in containers",
+    "Azure and OpenAI integration"
+   ],
+   "pt": [
+    "Conversas entre agentes",
+    "Workbench para ferramentas MCP",
+    "Times de agentes com seleção",
+    "Execução de código em containers",
+    "Integração com Azure e OpenAI"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "azure-openai",
+   "openai-api",
+   "docker",
+   "github",
+   "langfuse"
+  ],
+  "color": "#0078D4",
+  "popular": false
+ },
+ {
+  "id": "llamaindex",
+  "name": "LlamaIndex",
+  "sub": "agentes-orquestracao",
+  "desc": {
+   "en": "Data and RAG framework for agents over documents and databases.",
+   "pt": "Framework de dados e RAG para agentes sobre documentos e bases."
+  },
+  "stages": [
+   "build",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "RAG over documents and databases",
+    "Agents with tools",
+    "PDF indexing and parsing",
+    "Data connectors",
+    "Response evaluation"
+   ],
+   "pt": [
+    "RAG sobre documentos e bases",
+    "Agentes com ferramentas",
+    "Indexação e parsing de PDFs",
+    "Conectores de dados",
+    "Avaliação de respostas"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "openai-api",
+   "anthropic-api",
+   "hugging-face",
+   "ollama",
+   "langfuse"
+  ],
+  "color": "#7C3AED",
+  "popular": true
+ },
+ {
+  "id": "dify",
+  "name": "Dify",
+  "sub": "agentes-orquestracao",
+  "desc": {
+   "en": "Open source platform to build AI apps and agents with visual workflows.",
+   "pt": "Plataforma open source para criar apps e agentes de IA com fluxos visuais."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Visual agent workflows",
+    "Knowledge base (RAG)",
+    "Publish app as API",
+    "MCP server and client",
+    "Log monitoring"
+   ],
+   "pt": [
+    "Fluxos visuais de agentes",
+    "Base de conhecimento (RAG)",
+    "Publicar app como API",
+    "Servidor e cliente MCP",
+    "Monitoramento de logs"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "openai-api",
+   "anthropic-api",
+   "ollama",
+   "openrouter",
+   "langfuse"
+  ],
+  "color": "#155EEF",
+  "popular": true
+ },
+ {
+  "id": "langfuse",
+  "name": "Langfuse",
+  "sub": "agentes-orquestracao",
+  "desc": {
+   "en": "Open source LLM observability with tracing, evaluations, and prompts.",
+   "pt": "Observabilidade open source para LLMs com tracing, avaliações e prompts."
+  },
+  "stages": [
+   "operate",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "LLM call tracing",
+    "Evaluations and datasets",
+    "Versioned prompt management",
+    "Cost and latency metrics",
+    "SDK and framework integration"
+   ],
+   "pt": [
+    "Tracing de chamadas de LLM",
+    "Avaliações e datasets",
+    "Gestão de prompts versionados",
+    "Métricas de custo e latência",
+    "Integração com SDKs e frameworks"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "langchain",
+   "llamaindex",
+   "openai-agents-sdk",
+   "dify",
+   "openai-api"
+  ],
+  "color": "#1B1B1B",
+  "popular": true
+ },
+ {
+  "id": "n8n",
+  "name": "n8n",
+  "sub": "automacao",
+  "desc": {
+   "en": "Open source workflow automation with AI nodes and self-hosted agents.",
+   "pt": "Automação de fluxos open source com nós de IA e agentes self-hosted."
+  },
+  "stages": [
+   "operate",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Visual flows with AI nodes",
+    "Agents with tools",
+    "Self-hosting with your own data",
+    "Integrations with hundreds of apps",
+    "Webhooks and schedules"
+   ],
+   "pt": [
+    "Fluxos visuais com nós de IA",
+    "Agentes com ferramentas",
+    "Self-hosting com dados próprios",
+    "Integrações com centenas de apps",
+    "Webhooks e agendamentos"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "openai-api",
+   "anthropic-api",
+   "slack",
+   "google-drive",
+   "github"
+  ],
+  "color": "#EA4B71",
+  "popular": true
+ },
+ {
+  "id": "zapier",
+  "name": "Zapier",
+  "sub": "automacao",
+  "desc": {
+   "en": "Automation platform with thousands of apps and AI actions.",
+   "pt": "Plataforma de automação com milhares de apps e ações de IA."
+  },
+  "stages": [
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Zaps across thousands of apps",
+    "AI actions in workflows",
+    "Tables and forms",
+    "Agents with app access",
+    "MCP server for assistants"
+   ],
+   "pt": [
+    "Zaps entre milhares de apps",
+    "Ações de IA em fluxos",
+    "Tabelas e formulários",
+    "Agentes com acesso a apps",
+    "Servidor MCP para assistentes"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "slack",
+   "google-drive",
+   "notion",
+   "github",
+   "chatgpt"
+  ],
+  "color": "#FF4A00",
+  "popular": true
+ },
+ {
+  "id": "make",
+  "name": "Make",
+  "sub": "automacao",
+  "desc": {
+   "en": "Visual automation platform with scenarios, logic, and AI modules.",
+   "pt": "Plataforma visual de automação com cenários, lógica e módulos de IA."
+  },
+  "stages": [
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Visual scenarios with branches",
+    "AI modules and agents",
+    "Error handling and routes",
+    "Integration with hundreds of apps",
+    "MCP server for scenarios"
+   ],
+   "pt": [
+    "Cenários visuais com ramificações",
+    "Módulos de IA e agentes",
+    "Tratamento de erros e rotas",
+    "Integração com centenas de apps",
+    "Servidor MCP para cenários"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "google-drive",
+   "slack",
+   "notion",
+   "openai-api",
+   "airtable"
+  ],
+  "color": "#6D00CC",
+  "popular": true
+ },
+ {
+  "id": "power-automate",
+  "name": "Power Automate",
+  "sub": "automacao",
+  "desc": {
+   "en": "Microsoft automation integrated with Microsoft 365, Dataverse, and Power Platform.",
+   "pt": "Automação da Microsoft integrada ao Microsoft 365, Dataverse e Power Platform."
+  },
+  "stages": [
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Flows in Microsoft 365",
+    "Approvals and forms",
+    "Connectors for Dynamics and SQL",
+    "AI actions with AI Builder",
+    "Desktop flows (RPA)"
+   ],
+   "pt": [
+    "Fluxos no Microsoft 365",
+    "Aprovações e formulários",
+    "Conectores para Dynamics e SQL",
+    "Ações de IA com AI Builder",
+    "Fluxos desktop (RPA)"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": true,
+  "integrates": [
+   "microsoft-teams",
+   "sharepoint",
+   "outlook",
+   "onedrive",
+   "github"
+  ],
+  "color": "#0066FF",
+  "popular": true
+ },
+ {
+  "id": "pipedream",
+  "name": "Pipedream",
+  "sub": "automacao",
+  "desc": {
+   "en": "Developer integration platform with code, workflows, and an MCP server.",
+   "pt": "Plataforma de integração para devs com código, workflows e servidor MCP."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Workflows with Node and Python code",
+    "Thousands of apps via APIs",
+    "Webhook and schedule triggers",
+    "Hosted MCP server",
+    "Managed app authentication"
+   ],
+   "pt": [
+    "Workflows com código em Node e Python",
+    "Milhares de apps via APIs",
+    "Gatilhos por webhook e agenda",
+    "Servidor MCP hospedado",
+    "Autenticação gerenciada de apps"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "slack",
+   "github",
+   "google-drive",
+   "notion",
+   "openai-api"
+  ],
+  "color": "#0B6E4F",
+  "popular": false
+ },
+ {
+  "id": "midjourney",
+  "name": "Midjourney",
+  "sub": "ia-criativa",
+  "desc": {
+   "en": null,
+   "pt": "Geração de imagens por IA com estilos artísticos, via Discord e web."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": null,
+   "pt": [
+    "Imagens a partir de texto",
+    "Variações e upscale de imagens",
+    "Referências de estilo e personagem",
+    "Edição de imagens no editor web",
+    "Geração de vídeo a partir de imagem"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": true,
+  "integrates": [
+   "discord",
+   "figma",
+   "canva",
+   "runway"
+  ],
+  "color": "#000000",
+  "popular": true
+ },
+ {
+  "id": "dall-e",
+  "name": "DALL·E / GPT Image",
+  "sub": "ia-criativa",
+  "desc": {
+   "en": "OpenAI image generation and editing, used in ChatGPT and the API.",
+   "pt": "Geração e edição de imagens da OpenAI, usada no ChatGPT e na API."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Images from text",
+    "Editing with mask and reference",
+    "Readable text inside images",
+    "OpenAI API access",
+    "Generation directly in ChatGPT"
+   ],
+   "pt": [
+    "Imagens a partir de texto",
+    "Edição com máscara e referência",
+    "Texto legível dentro das imagens",
+    "Acesso pela API da OpenAI",
+    "Geração direto no ChatGPT"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "openai-api",
+   "chatgpt",
+   "figma",
+   "canva",
+   "zapier"
+  ],
+  "color": "#10A37F",
+  "popular": true
+ },
+ {
+  "id": "stable-diffusion",
+  "name": "Stable Diffusion / ComfyUI",
+  "sub": "ia-criativa",
+  "desc": {
+   "en": "Open image models with ComfyUI for visual and local workflows.",
+   "pt": "Modelos abertos de imagem com ComfyUI para fluxos visuais e locais."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Local generation on your own GPU",
+    "Visual node workflows in ComfyUI",
+    "LoRAs and community models",
+    "Pose and depth control",
+    "Automation via ComfyUI API"
+   ],
+   "pt": [
+    "Geração local em GPU própria",
+    "Fluxos visuais com nós no ComfyUI",
+    "LoRAs e modelos da comunidade",
+    "Controle por pose e profundidade",
+    "Automação via API do ComfyUI"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "hugging-face",
+   "github",
+   "replicate",
+   "docker"
+  ],
+  "color": "#6D28D9",
+  "popular": true
+ },
+ {
+  "id": "runway",
+  "name": "Runway",
+  "sub": "ia-criativa",
+  "desc": {
+   "en": "AI video platform for generation, editing, and visual effects.",
+   "pt": "Plataforma de vídeo com IA para geração, edição e efeitos visuais."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Text-to-video generation",
+    "Image-to-video",
+    "AI video editing",
+    "Background removal",
+    "Official MCP server for assistants"
+   ],
+   "pt": [
+    "Geração de vídeo a partir de texto",
+    "Image-to-video",
+    "Edição de vídeo com IA",
+    "Remoção de fundo",
+    "Servidor MCP oficial para assistentes"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "elevenlabs",
+   "figma",
+   "davinci-resolve",
+   "zapier"
+  ],
+  "color": "#111111",
+  "popular": true
+ },
+ {
+  "id": "elevenlabs",
+  "name": "ElevenLabs",
+  "sub": "ia-criativa",
+  "desc": {
+   "en": "Voice synthesis, cloning, dubbing, and AI audio and music generation.",
+   "pt": "Síntese de voz, clonagem, dublagem e geração de áudio e música com IA."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Narration and synthetic voices",
+    "Authorized voice cloning",
+    "Audio dubbing and translation",
+    "Text-to-sound effects",
+    "Real-time voice agents"
+   ],
+   "pt": [
+    "Narração e vozes sintéticas",
+    "Clonagem de voz autorizada",
+    "Dublagem e tradução de áudio",
+    "Efeitos sonoros por texto",
+    "Agentes de voz em tempo real"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "zapier",
+   "n8n",
+   "make",
+   "runway",
+   "chatgpt"
+  ],
+  "color": "#000000",
+  "popular": true
+ },
+ {
+  "id": "suno",
+  "name": "Suno",
+  "sub": "ia-criativa",
+  "desc": {
+   "en": "Full song generation with lyrics and vocals from text.",
+   "pt": "Geração de músicas completas com letra e voz a partir de texto."
+  },
+  "stages": [
+   "design"
+  ],
+  "uses": {
+   "en": [
+    "Full song from a prompt",
+    "Generated or custom lyrics",
+    "Track extensions and covers",
+    "Voices and styles by genre",
+    "Official MCP server for assistants"
+   ],
+   "pt": [
+    "Música completa a partir de prompt",
+    "Letras geradas ou próprias",
+    "Extensão e covers de faixas",
+    "Vozes e estilos por gênero",
+    "Servidor MCP oficial para assistentes"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "elevenlabs",
+   "zapier",
+   "chatgpt",
+   "claude"
+  ],
+  "color": "#111111",
+  "popular": true
+ },
+ {
+  "id": "sora",
+  "name": "Sora",
+  "sub": "ia-criativa",
+  "desc": {
+   "en": "OpenAI's AI generator for realistic videos from text and images.",
+   "pt": "Geração de vídeos realistas por IA a partir de texto e imagens, da OpenAI."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Video from text",
+    "Video from image",
+    "Clip extension and remix",
+    "Synced audio in video",
+    "Access in app and API"
+   ],
+   "pt": [
+    "Vídeo a partir de texto",
+    "Vídeo a partir de imagem",
+    "Extensão e remix de clipes",
+    "Áudio sincronizado no vídeo",
+    "Acesso no app e na API"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": true,
+  "integrates": [
+   "chatgpt",
+   "openai-api",
+   "runway",
+   "elevenlabs",
+   "canva"
+  ],
+  "color": "#000000",
+  "popular": true
+ },
+ {
+  "id": "openai-api",
+  "name": "OpenAI API",
+  "sub": "modelos-infra",
+  "desc": {
+   "en": "OpenAI API for text, image, and audio models, and agents via Responses.",
+   "pt": "API da OpenAI para modelos de texto, imagem, áudio e agentes via Responses."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Text and reasoning models",
+    "Responses API with tools",
+    "Embeddings and vector search",
+    "Image and audio generation",
+    "Remote MCP tool in Responses"
+   ],
+   "pt": [
+    "Modelos de texto e raciocínio",
+    "Responses API com ferramentas",
+    "Embeddings e busca vetorial",
+    "Geração de imagem e áudio",
+    "Ferramenta MCP remota no Responses"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "langchain",
+   "langfuse",
+   "vercel",
+   "n8n",
+   "llamaindex"
+  ],
+  "color": "#10A37F",
+  "popular": true
+ },
+ {
+  "id": "anthropic-api",
+  "name": "Anthropic API",
+  "sub": "modelos-infra",
+  "desc": {
+   "en": "Anthropic API for Claude models, with tools, MCP connector, and caching.",
+   "pt": "API da Anthropic para modelos Claude com ferramentas, MCP connector e cache."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Claude models via API",
+    "Tool use",
+    "MCP connector in Messages API",
+    "Prompt caching",
+    "Batches and long context"
+   ],
+   "pt": [
+    "Modelos Claude por API",
+    "Uso de ferramentas e tool use",
+    "Conector MCP na Messages API",
+    "Cache de prompt",
+    "Lotes e contexto longo"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "langchain",
+   "langfuse",
+   "vercel",
+   "aws-bedrock",
+   "google-vertex-ai"
+  ],
+  "color": "#D97757",
+  "popular": true
+ },
+ {
+  "id": "hugging-face",
+  "name": "Hugging Face",
+  "sub": "modelos-infra",
+  "desc": {
+   "en": "Hub of open source models, datasets, and Spaces with inference APIs.",
+   "pt": "Hub de modelos, datasets e espaços open source com APIs de inferência."
+  },
+  "stages": [
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Open models and datasets",
+    "Gradio demo Spaces",
+    "Inference API",
+    "transformers and datasets libraries",
+    "Official MCP server for assistants"
+   ],
+   "pt": [
+    "Modelos e datasets abertos",
+    "Espaços de demos em Gradio",
+    "API de inferência",
+    "Bibliotecas transformers e datasets",
+    "Servidor MCP oficial para assistentes"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "docker",
+   "aws",
+   "google-vertex-ai",
+   "replicate"
+  ],
+  "color": "#FFD21E",
+  "popular": true
+ },
+ {
+  "id": "ollama",
+  "name": "Ollama",
+  "sub": "modelos-infra",
+  "desc": {
+   "en": "Runs open models on your computer with a compatible local API.",
+   "pt": "Executa modelos abertos no seu computador com API local compatível."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Open models on local machine",
+    "OpenAI-compatible API",
+    "Vision and embedding models",
+    "Integration with local apps",
+    "Privacy without sending data"
+   ],
+   "pt": [
+    "Modelos abertos em máquina local",
+    "API compatível com OpenAI",
+    "Modelos de visão e embeddings",
+    "Integração com apps locais",
+    "Privacidade sem enviar dados"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": true,
+  "integrates": [
+   "langchain",
+   "llamaindex",
+   "dify",
+   "vs-code",
+   "hugging-face"
+  ],
+  "color": "#000000",
+  "popular": true
+ },
+ {
+  "id": "aws-bedrock",
+  "name": "AWS Bedrock",
+  "sub": "modelos-infra",
+  "desc": {
+   "en": "AWS service with models from several providers, agents, and knowledge bases.",
+   "pt": "Serviço da AWS com modelos de vários provedores, agentes e bases de conhecimento."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Models from multiple providers",
+    "Agents and knowledge bases",
+    "Content guardrails",
+    "Model fine-tuning",
+    "AWS MCP proxy"
+   ],
+   "pt": [
+    "Modelos de vários provedores",
+    "Agentes e bases de conhecimento",
+    "Guardrails de conteúdo",
+    "Ajuste fino de modelos",
+    "Proxy MCP da AWS"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "aws",
+   "langchain",
+   "crewai",
+   "llamaindex",
+   "github"
+  ],
+  "color": "#FF9900",
+  "popular": true
+ },
+ {
+  "id": "google-vertex-ai",
+  "name": "Google Vertex AI",
+  "sub": "modelos-infra",
+  "desc": {
+   "en": "Google Cloud AI platform with Gemini, open models, and agents.",
+   "pt": "Plataforma de IA do Google Cloud com Gemini, modelos abertos e agentes."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Gemini and open models",
+    "Agent Builder and agents",
+    "Search and RAG over data",
+    "MLOps pipelines",
+    "Official MCP reference for the API"
+   ],
+   "pt": [
+    "Gemini e modelos abertos",
+    "Agent Builder e agentes",
+    "Busca e RAG com dados",
+    "Pipelines de MLOps",
+    "Referência MCP oficial da API"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "google-cloud",
+   "langchain",
+   "llamaindex",
+   "hugging-face",
+   "langfuse"
+  ],
+  "color": "#4285F4",
+  "popular": true
+ },
+ {
+  "id": "azure-openai",
+  "name": "Azure OpenAI",
+  "sub": "modelos-infra",
+  "desc": {
+   "en": "OpenAI models hosted on Azure with enterprise security and control.",
+   "pt": "Modelos da OpenAI hospedados no Azure com segurança e controle corporativo."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "OpenAI models with governance",
+    "Azure AI Foundry and agents",
+    "Content filters",
+    "Private network and Entra identity",
+    "Official Azure MCP Server"
+   ],
+   "pt": [
+    "Modelos OpenAI com governança",
+    "Azure AI Foundry e agentes",
+    "Filtros de conteúdo",
+    "Rede privada e identidade Entra",
+    "Azure MCP Server oficial"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "azure",
+   "github",
+   "microsoft-teams",
+   "langchain",
+   "autogen"
+  ],
+  "color": "#0078D4",
+  "popular": true
+ },
+ {
+  "id": "openrouter",
+  "name": "OpenRouter",
+  "sub": "modelos-infra",
+  "desc": {
+   "en": "Single gateway to hundreds of models from many providers via API.",
+   "pt": "Gateway único para centenas de modelos de vários provedores via API."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "One endpoint for many models",
+    "Routing by price and latency",
+    "Credits and unified billing",
+    "Free and open models",
+    "Official MCP server"
+   ],
+   "pt": [
+    "Um endpoint para vários modelos",
+    "Roteamento por preço e latência",
+    "Créditos e cobrança unificada",
+    "Modelos gratuitos e abertos",
+    "Servidor MCP oficial"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "openai-api",
+   "anthropic-api",
+   "vercel",
+   "langfuse",
+   "cline"
+  ],
+  "color": "#6467F2",
+  "popular": true
+ }
+]

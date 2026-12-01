@@ -1,0 +1,1720 @@
+[
+ {
+  "id": "aws",
+  "name": "AWS",
+  "sub": "cloud",
+  "desc": {
+   "en": "Amazon cloud with compute, storage, databases, and managed AI services.",
+   "pt": "Nuvem da Amazon com computação, armazenamento, bancos e serviços gerenciados de IA."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Virtual machines and containers",
+    "Managed storage and databases",
+    "Serverless with Lambda",
+    "Infrastructure as code with CDK",
+    "AI models with Bedrock"
+   ],
+   "pt": [
+    "Máquinas virtuais e containers",
+    "Armazenamento e bancos gerenciados",
+    "Serverless com Lambda",
+    "Infraestrutura como código com CDK",
+    "IA e modelos com Bedrock"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "terraform",
+   "kubernetes",
+   "datadog",
+   "github-actions",
+   "snowflake"
+  ],
+  "color": "#FF9900",
+  "popular": true
+ },
+ {
+  "id": "google-cloud",
+  "name": "Google Cloud",
+  "sub": "cloud",
+  "desc": {
+   "en": "Google's cloud with compute, data, managed Kubernetes, and Vertex AI.",
+   "pt": "Nuvem do Google com computação, dados, Kubernetes gerenciado e IA via Vertex."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Cloud Run and Compute Engine",
+    "GKE for managed Kubernetes",
+    "BigQuery and analytics data",
+    "Vertex AI and Gemini models",
+    "Global storage and networking"
+   ],
+   "pt": [
+    "Cloud Run e Compute Engine",
+    "GKE para Kubernetes gerenciado",
+    "BigQuery e dados analíticos",
+    "Vertex AI e modelos Gemini",
+    "Armazenamento e rede globais"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "bigquery",
+   "kubernetes",
+   "terraform",
+   "github-actions",
+   "datadog"
+  ],
+  "color": "#4285F4",
+  "popular": true
+ },
+ {
+  "id": "microsoft-azure",
+  "name": "Microsoft Azure",
+  "sub": "cloud",
+  "desc": {
+   "en": "Microsoft cloud with VMs, managed services, identity, and AI (Foundry).",
+   "pt": "Nuvem da Microsoft com VMs, serviços gerenciados, identidade e IA (Foundry)."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Virtual machines and App Service",
+    "Azure Kubernetes Service",
+    "Entra ID and access control",
+    "Azure Functions serverless",
+    "AI and OpenAI services"
+   ],
+   "pt": [
+    "Máquinas virtuais e App Service",
+    "Azure Kubernetes Service",
+    "Entra ID e controle de acesso",
+    "Azure Functions serverless",
+    "Serviços de IA e OpenAI"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "azure-pipelines",
+   "github-actions",
+   "terraform",
+   "power-bi",
+   "datadog"
+  ],
+  "color": "#0078D4",
+  "popular": true
+ },
+ {
+  "id": "cloudflare",
+  "name": "Cloudflare",
+  "sub": "cloud",
+  "desc": {
+   "en": "Edge, DNS, CDN, serverless Workers, and DDoS attack protection.",
+   "pt": "Edge, DNS, CDN, Workers serverless e proteção contra ataques DDoS."
+  },
+  "stages": [
+   "release",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Global DNS and CDN",
+    "Serverless Workers and Pages",
+    "WAF and DDoS protection",
+    "Zero Trust and secure access",
+    "R2 object storage"
+   ],
+   "pt": [
+    "DNS e CDN global",
+    "Workers e Pages serverless",
+    "Proteção WAF e DDoS",
+    "Zero Trust e acesso seguro",
+    "R2 para armazenamento de objetos"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "vercel",
+   "github-actions",
+   "terraform",
+   "netlify",
+   "datadog"
+  ],
+  "color": "#F38020",
+  "popular": true
+ },
+ {
+  "id": "digitalocean",
+  "name": "DigitalOcean",
+  "sub": "cloud",
+  "desc": {
+   "en": "Simple cloud with droplets, managed Kubernetes, databases, and App Platform.",
+   "pt": "Nuvem simples com droplets, Kubernetes gerenciado, bancos e App Platform."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Simple droplets (VMs)",
+    "Managed Kubernetes (DOKS)",
+    "App Platform for apps",
+    "Managed databases",
+    "Spaces object storage"
+   ],
+   "pt": [
+    "Droplets (VMs) simples",
+    "Kubernetes gerenciado (DOKS)",
+    "App Platform para apps",
+    "Bancos de dados gerenciados",
+    "Spaces para armazenamento de objetos"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "terraform",
+   "github-actions",
+   "docker",
+   "kubernetes",
+   "grafana"
+  ],
+  "color": "#0080FF",
+  "popular": false
+ },
+ {
+  "id": "vercel",
+  "name": "Vercel",
+  "sub": "cloud",
+  "desc": {
+   "en": "Deployment platform for frontend and Next.js, with previews and edge functions.",
+   "pt": "Plataforma de deploy para frontend e Next.js com previews e edge functions."
+  },
+  "stages": [
+   "release",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Continuous deployment with PR previews",
+    "Hosting for Next.js and frameworks",
+    "Edge and serverless functions",
+    "Web analytics and observability",
+    "v0 and AI SDK for AI apps"
+   ],
+   "pt": [
+    "Deploy contínuo com previews por PR",
+    "Hospedagem de Next.js e frameworks",
+    "Edge e serverless functions",
+    "Analytics e observabilidade web",
+    "v0 e AI SDK para apps com IA"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "gitlab-ci",
+   "netlify",
+   "cloudflare",
+   "sentry"
+  ],
+  "color": "#000000",
+  "popular": true
+ },
+ {
+  "id": "netlify",
+  "name": "Netlify",
+  "sub": "cloud",
+  "desc": {
+   "en": "Site and app hosting with continuous deploys, functions, and forms.",
+   "pt": "Hospedagem de sites e apps com deploy contínuo, funções e formulários."
+  },
+  "stages": [
+   "release",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Continuous deploy from Git",
+    "Netlify and Edge Functions",
+    "Site forms and authentication",
+    "Branch previews and rollback",
+    "Static site hosting"
+   ],
+   "pt": [
+    "Deploy contínuo a partir do Git",
+    "Netlify Functions e Edge Functions",
+    "Formulários e autenticação de sites",
+    "Previews por branch e rollback",
+    "Hospedagem de sites estáticos"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "gitlab-ci",
+   "vercel",
+   "cloudflare",
+   "sentry"
+  ],
+  "color": "#00C7B7",
+  "popular": true
+ },
+ {
+  "id": "render",
+  "name": "Render",
+  "sub": "cloud",
+  "desc": {
+   "en": "Hosting for web services, workers, databases, and cron jobs via Git.",
+   "pt": "Hospedagem de web services, workers, bancos e cron jobs com deploy via Git."
+  },
+  "stages": [
+   "release",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Web services and APIs",
+    "Workers and cron jobs",
+    "Managed Postgres and Redis",
+    "Automatic deploy from Git",
+    "Preview environments per PR"
+   ],
+   "pt": [
+    "Web services e APIs",
+    "Workers e cron jobs",
+    "Postgres e Redis gerenciados",
+    "Deploy automático a partir do Git",
+    "Ambientes de preview por PR"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "github",
+   "gitlab-ci",
+   "docker",
+   "sentry",
+   "datadog"
+  ],
+  "color": "#46E3B7",
+  "popular": false
+ },
+ {
+  "id": "railway",
+  "name": "Railway",
+  "sub": "cloud",
+  "desc": {
+   "en": "Deployment platform with UI- and CLI-provisioned infra, databases, and variables.",
+   "pt": "Plataforma de deploy com infra provisionada por UI e CLI, bancos e variáveis."
+  },
+  "stages": [
+   "release",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Deploy services from Git",
+    "Databases and services in a few clicks",
+    "Environment variables per environment",
+    "Ready-made stack templates",
+    "Basic logs and metrics"
+   ],
+   "pt": [
+    "Deploy de serviços a partir do Git",
+    "Bancos e serviços com poucos cliques",
+    "Variáveis de ambiente por ambiente",
+    "Templates de stacks prontas",
+    "Logs e métricas básicas"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "github",
+   "docker",
+   "sentry",
+   "vercel",
+   "datadog"
+  ],
+  "color": "#0B0D0E",
+  "popular": false
+ },
+ {
+  "id": "heroku",
+  "name": "Heroku",
+  "sub": "cloud",
+  "desc": {
+   "en": "PaaS platform for app deploys with add-ons, pipelines, and Postgres.",
+   "pt": "Plataforma PaaS de deploy de apps com add-ons, pipelines e Postgres."
+  },
+  "stages": [
+   "release",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "App deploys via git push",
+    "Postgres and Redis add-ons",
+    "Staging/prod promotion pipelines",
+    "Review apps per PR",
+    "Scaling with dynos"
+   ],
+   "pt": [
+    "Deploy de apps via git push",
+    "Add-ons de Postgres e Redis",
+    "Pipelines de promoção staging/prod",
+    "Review apps por PR",
+    "Escala com dynos"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "github",
+   "gitlab-ci",
+   "datadog",
+   "sentry",
+   "docker"
+  ],
+  "color": "#430098",
+  "popular": false
+ },
+ {
+  "id": "github-actions",
+  "name": "GitHub Actions",
+  "sub": "ci-cd",
+  "desc": {
+   "en": "GitHub's native CI/CD with YAML workflows, runners, and an action marketplace.",
+   "pt": "CI/CD nativo do GitHub com workflows em YAML, runners e marketplace de ações."
+  },
+  "stages": [
+   "build",
+   "test",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "Build and test workflows in YAML",
+    "Deploy with environments and approvals",
+    "Hosted and self-hosted runners",
+    "Reusable actions marketplace",
+    "Issue and PR automation"
+   ],
+   "pt": [
+    "Workflows de build e teste em YAML",
+    "Deploy com ambientes e aprovações",
+    "Runners hospedados e self-hosted",
+    "Marketplace de actions reutilizáveis",
+    "Automação de issues e PRs"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "docker",
+   "kubernetes",
+   "terraform",
+   "aws",
+   "vercel"
+  ],
+  "color": "#2088FF",
+  "popular": true
+ },
+ {
+  "id": "gitlab-ci",
+  "name": "GitLab CI",
+  "sub": "ci-cd",
+  "desc": {
+   "en": "GitLab-integrated CI/CD pipelines, with runners, environments, and registry.",
+   "pt": "Pipelines de CI/CD integrados ao GitLab, com runners, ambientes e registry."
+  },
+  "stages": [
+   "build",
+   "test",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "Pipelines in .gitlab-ci.yml",
+    "Self-hosted or managed runners",
+    "Built-in container registry",
+    "Environments and approval deploys",
+    "Security scans in the pipeline"
+   ],
+   "pt": [
+    "Pipelines em .gitlab-ci.yml",
+    "Runners próprios ou gerenciados",
+    "Registry de containers integrado",
+    "Ambientes e deploys com aprovação",
+    "Scans de segurança no pipeline"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "docker",
+   "kubernetes",
+   "terraform",
+   "aws",
+   "jira"
+  ],
+  "color": "#FC6D26",
+  "popular": true
+ },
+ {
+  "id": "jenkins",
+  "name": "Jenkins",
+  "sub": "ci-cd",
+  "desc": {
+   "en": "Open source automation server for CI/CD pipelines with thousands of plugins.",
+   "pt": "Servidor de automação open source para pipelines de CI/CD com milhares de plugins."
+  },
+  "stages": [
+   "build",
+   "test",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "Declarative Jenkinsfile pipelines",
+    "Thousands of community plugins",
+    "Distributed self-hosted agents",
+    "Git and Docker integration",
+    "Legacy build automation"
+   ],
+   "pt": [
+    "Pipelines declarativos em Jenkinsfile",
+    "Milhares de plugins da comunidade",
+    "Agentes distribuídos e self-hosted",
+    "Integração com Git e Docker",
+    "Automação de builds legados"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "github",
+   "docker",
+   "kubernetes",
+   "slack",
+   "jira"
+  ],
+  "color": "#D24939",
+  "popular": true
+ },
+ {
+  "id": "circleci",
+  "name": "CircleCI",
+  "sub": "ci-cd",
+  "desc": {
+   "en": "Cloud CI/CD with YAML configs, reusable orbs, and parallel runs.",
+   "pt": "CI/CD em nuvem com configs YAML, orbs reutilizáveis e execução paralela."
+  },
+  "stages": [
+   "build",
+   "test",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "Pipelines in config.yml",
+    "Reusable integration orbs",
+    "Parallel execution and cache",
+    "Self-hosted runners",
+    "Deploy to cloud and Kubernetes"
+   ],
+   "pt": [
+    "Pipelines em config.yml",
+    "Orbs reutilizáveis de integração",
+    "Execução paralela e cache",
+    "Runners self-hosted",
+    "Deploy para cloud e Kubernetes"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "github",
+   "docker",
+   "kubernetes",
+   "aws",
+   "slack"
+  ],
+  "color": "#343434",
+  "popular": true
+ },
+ {
+  "id": "azure-pipelines",
+  "name": "Azure Pipelines",
+  "sub": "ci-cd",
+  "desc": {
+   "en": "Azure DevOps CI/CD pipelines with YAML, environments, and agents.",
+   "pt": "Pipelines de CI/CD do Azure DevOps com YAML, ambientes e agentes."
+  },
+  "stages": [
+   "build",
+   "test",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "Multistage pipelines in YAML",
+    "Hosted and self-hosted agents",
+    "Environments with approvals",
+    "Integration with Azure Repos and GitHub",
+    "Deploy to Azure and Kubernetes"
+   ],
+   "pt": [
+    "Pipelines multiestágio em YAML",
+    "Agentes hospedados e self-hosted",
+    "Ambientes com aprovações",
+    "Integração com Azure Repos e GitHub",
+    "Deploy para Azure e Kubernetes"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "github",
+   "microsoft-azure",
+   "kubernetes",
+   "terraform",
+   "slack"
+  ],
+  "color": "#0078D7",
+  "popular": true
+ },
+ {
+  "id": "argocd",
+  "name": "Argo CD",
+  "sub": "ci-cd",
+  "desc": {
+   "en": "GitOps continuous delivery for Kubernetes: syncs Git manifests to the cluster.",
+   "pt": "Entrega contínua GitOps para Kubernetes: sincroniza manifestos do Git ao cluster."
+  },
+  "stages": [
+   "release",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "GitOps sync with Git",
+    "App status dashboard",
+    "Rollback to previous revisions",
+    "Multi-cluster and multi-tenant",
+    "Helm and Kustomize integration"
+   ],
+   "pt": [
+    "Sincronização GitOps com o Git",
+    "Dashboard de estado dos apps",
+    "Rollback para revisões anteriores",
+    "Multi-cluster e multi-tenant",
+    "Integração com Helm e Kustomize"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "kubernetes",
+   "helm",
+   "github",
+   "gitlab-ci",
+   "datadog"
+  ],
+  "color": "#EF7B4D",
+  "popular": true
+ },
+ {
+  "id": "bitrise",
+  "name": "Bitrise",
+  "sub": "ci-cd",
+  "desc": {
+   "en": "CI/CD for iOS and Android mobile apps, with build, test, and distribution.",
+   "pt": "CI/CD focado em apps mobile iOS e Android com build, teste e distribuição."
+  },
+  "stages": [
+   "build",
+   "test",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "iOS and Android app builds",
+    "Visual and YAML workflows",
+    "Distribution to testers and stores",
+    "Tests on real devices",
+    "Managed code signing"
+   ],
+   "pt": [
+    "Builds de apps iOS e Android",
+    "Workflows visuais e em YAML",
+    "Distribuição para testers e lojas",
+    "Testes em dispositivos reais",
+    "Code signing gerenciado"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "github",
+   "gitlab-ci",
+   "slack",
+   "jira",
+   "bitbucket"
+  ],
+  "color": "#671F9E",
+  "popular": false
+ },
+ {
+  "id": "docker",
+  "name": "Docker",
+  "sub": "infra",
+  "desc": {
+   "en": "Environment to build, run, and distribute containers on the desktop.",
+   "pt": "Plataforma de containers para empacotar, distribuir e executar aplicações."
+  },
+  "stages": [
+   "build",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "Local containers",
+    "Docker Compose",
+    "Local Kubernetes",
+    "Image builds",
+    "Docker MCP Toolkit"
+   ],
+   "pt": [
+    "Build de imagens com Dockerfile",
+    "Execução de containers locais",
+    "Docker Compose para multi-serviço",
+    "Registry e Docker Hub",
+    "Ambientes de dev reprodutíveis"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "kubernetes",
+   "github-actions",
+   "terraform",
+   "vs-code",
+   "aws"
+  ],
+  "color": "#2496ED",
+  "popular": true
+ },
+ {
+  "id": "kubernetes",
+  "name": "Kubernetes",
+  "sub": "infra",
+  "desc": {
+   "en": "Open source container orchestrator to scale, expose, and manage workloads.",
+   "pt": "Orquestrador open source de containers para escalar, expor e gerenciar workloads."
+  },
+  "stages": [
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Deployments, services, and ingress",
+    "Horizontal pod autoscaling",
+    "Operators and custom CRDs",
+    "Config and secrets management",
+    "Multi-cluster and namespaces"
+   ],
+   "pt": [
+    "Deployments, services e ingress",
+    "Autoscaling horizontal de pods",
+    "Operadores e CRDs customizados",
+    "Gestão de configs e secrets",
+    "Multi-cluster e namespaces"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "helm",
+   "argocd",
+   "docker",
+   "terraform",
+   "prometheus"
+  ],
+  "color": "#326CE5",
+  "popular": true
+ },
+ {
+  "id": "terraform",
+  "name": "Terraform",
+  "sub": "infra",
+  "desc": {
+   "en": "Declarative infrastructure as code to provision resources across clouds.",
+   "pt": "Infraestrutura como código declarativa para provisionar recursos em múltiplas nuvens."
+  },
+  "stages": [
+   "plan",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Provisioning on AWS, Azure, and GCP",
+    "Plans and versioned state",
+    "Reusable Registry modules",
+    "Policies with Sentinel or OPA",
+    "Drift detection and import"
+   ],
+   "pt": [
+    "Provisionamento em AWS, Azure e GCP",
+    "Planos e state versionado",
+    "Módulos reutilizáveis do Registry",
+    "Políticas com Sentinel ou OPA",
+    "Detecção de drift e import"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": false,
+  "integrates": [
+   "aws",
+   "microsoft-azure",
+   "google-cloud",
+   "github-actions",
+   "hashicorp-vault"
+  ],
+  "color": "#7B42BC",
+  "popular": true
+ },
+ {
+  "id": "pulumi",
+  "name": "Pulumi",
+  "sub": "infra",
+  "desc": {
+   "en": "Infrastructure as code in real languages (TypeScript, Python, Go) for many clouds.",
+   "pt": "IaC em linguagens reais (TypeScript, Python, Go) para múltiplas nuvens."
+  },
+  "stages": [
+   "plan",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "IaC in TypeScript, Python, and Go",
+    "Stacks per environment with config",
+    "Policies with CrossGuard",
+    "Kubernetes and cloud integration",
+    "AI assistant to generate infra"
+   ],
+   "pt": [
+    "IaC em TypeScript, Python e Go",
+    "Stacks por ambiente com config",
+    "Políticas com CrossGuard",
+    "Integração com Kubernetes e clouds",
+    "Assistente de IA para gerar infra"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "aws",
+   "microsoft-azure",
+   "google-cloud",
+   "kubernetes",
+   "github-actions"
+  ],
+  "color": "#8A3391",
+  "popular": false
+ },
+ {
+  "id": "ansible",
+  "name": "Ansible",
+  "sub": "infra",
+  "desc": {
+   "en": "Configuration and provisioning automation with YAML playbooks, agentless.",
+   "pt": "Automação de configuração e provisionamento via playbooks YAML, sem agentes."
+  },
+  "stages": [
+   "operate",
+   "release"
+  ],
+  "uses": {
+   "en": [
+    "YAML playbooks for configuration",
+    "Agentless host provisioning",
+    "Reusable roles and collections",
+    "Batch deploy orchestration",
+    "Network and security automation"
+   ],
+   "pt": [
+    "Playbooks YAML para configuração",
+    "Provisionamento sem agente nos hosts",
+    "Roles e collections reutilizáveis",
+    "Orquestração de deploys em lote",
+    "Automação de rede e segurança"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "terraform",
+   "kubernetes",
+   "aws",
+   "microsoft-azure",
+   "github-actions"
+  ],
+  "color": "#EE0000",
+  "popular": true
+ },
+ {
+  "id": "helm",
+  "name": "Helm",
+  "sub": "infra",
+  "desc": {
+   "en": "Kubernetes package manager with versioned charts and templates.",
+   "pt": "Gerenciador de pacotes para Kubernetes com charts versionados e templates."
+  },
+  "stages": [
+   "release",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Versioned charts for apps",
+    "Templates parameterized per environment",
+    "Releases with rollback",
+    "Chart repositories",
+    "Dependencies between charts"
+   ],
+   "pt": [
+    "Charts versionados para apps",
+    "Templates parametrizados por ambiente",
+    "Releases com rollback",
+    "Repositórios de charts",
+    "Dependências entre charts"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "kubernetes",
+   "argocd",
+   "github-actions",
+   "terraform",
+   "docker"
+  ],
+  "color": "#0F1689",
+  "popular": true
+ },
+ {
+  "id": "hashicorp-vault",
+  "name": "HashiCorp Vault",
+  "sub": "infra",
+  "desc": {
+   "en": "Secrets and identity management with encryption, rotation, and auditing.",
+   "pt": "Gestão de segredos e identidades com criptografia, rotação e auditoria."
+  },
+  "stages": [
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Encrypted secrets storage",
+    "Dynamic secrets for databases",
+    "Automatic credential rotation",
+    "Access auditing",
+    "Kubernetes and CI integration"
+   ],
+   "pt": [
+    "Armazenamento de segredos criptografados",
+    "Secrets dinâmicos para bancos",
+    "Rotação automática de credenciais",
+    "Auditoria de acessos",
+    "Integração com Kubernetes e CI"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "terraform",
+   "kubernetes",
+   "aws",
+   "github-actions",
+   "microsoft-azure"
+  ],
+  "color": "#000000",
+  "popular": true
+ },
+ {
+  "id": "datadog",
+  "name": "Datadog",
+  "sub": "observabilidade",
+  "desc": {
+   "en": "SaaS observability platform with metrics, logs, APM, and RUM monitoring.",
+   "pt": "Plataforma SaaS de observabilidade com métricas, logs, APM e monitoramento de RUM."
+  },
+  "stages": [
+   "operate",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Metrics, logs, and traces (APM)",
+    "Shared dashboards and alerts",
+    "RUM and synthetic monitoring",
+    "Anomaly detection and SLOs",
+    "Bits AI for incident investigation"
+   ],
+   "pt": [
+    "Métricas, logs e traces (APM)",
+    "Dashboards e alertas compartilhados",
+    "Monitoramento de RUM e sintético",
+    "Detecção de anomalias e SLOs",
+    "Bits AI para investigar incidentes"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "aws",
+   "kubernetes",
+   "pagerduty",
+   "slack",
+   "github"
+  ],
+  "color": "#632CA6",
+  "popular": true
+ },
+ {
+  "id": "grafana",
+  "name": "Grafana",
+  "sub": "observabilidade",
+  "desc": {
+   "en": "Open source dashboards and alerts for metrics, logs, and traces from many sources.",
+   "pt": "Painéis e alertas open source para métricas, logs e traces de várias fontes."
+  },
+  "stages": [
+   "operate",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Dashboards on Prometheus and Loki",
+    "Unified multi-source alerts",
+    "Logs with Loki, traces with Tempo",
+    "Managed Grafana Cloud",
+    "AI assistant for queries"
+   ],
+   "pt": [
+    "Dashboards sobre Prometheus e Loki",
+    "Alertas unificados multi-fonte",
+    "Logs com Loki e traces com Tempo",
+    "Grafana Cloud gerenciado",
+    "Assistente de IA para consultas"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "prometheus",
+   "kubernetes",
+   "pagerduty",
+   "slack",
+   "aws"
+  ],
+  "color": "#F46800",
+  "popular": true
+ },
+ {
+  "id": "prometheus",
+  "name": "Prometheus",
+  "sub": "observabilidade",
+  "desc": {
+   "en": "Metrics collection and time-series storage with PromQL queries.",
+   "pt": "Coleta e armazenamento de métricas em séries temporais com consultas PromQL."
+  },
+  "stages": [
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Pull-based metrics scraping",
+    "PromQL queries",
+    "Alert rules with Alertmanager",
+    "Kubernetes service discovery",
+    "Exporters for many systems"
+   ],
+   "pt": [
+    "Scraping de métricas por pull",
+    "Consultas em PromQL",
+    "Regras de alerta com Alertmanager",
+    "Descoberta de serviços em Kubernetes",
+    "Exporters para sistemas diversos"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "grafana",
+   "kubernetes",
+   "pagerduty",
+   "helm",
+   "slack"
+  ],
+  "color": "#E6522C",
+  "popular": true
+ },
+ {
+  "id": "sentry",
+  "name": "Sentry",
+  "sub": "observabilidade",
+  "desc": {
+   "en": "Application error and performance monitoring with stack traces and replays.",
+   "pt": "Monitoramento de erros e performance de aplicações com stack traces e replays."
+  },
+  "stages": [
+   "operate",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "Error capture with stack traces",
+    "Performance monitoring",
+    "Session replay and breadcrumbs",
+    "Issue alerts and triage",
+    "Seer for AI root cause analysis"
+   ],
+   "pt": [
+    "Captura de erros com stack trace",
+    "Monitoramento de performance",
+    "Session replay e breadcrumbs",
+    "Alertas e triagem de issues",
+    "Seer para análise de causa raiz com IA"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "github",
+   "slack",
+   "jira",
+   "vercel",
+   "pagerduty"
+  ],
+  "color": "#362D59",
+  "popular": true
+ },
+ {
+  "id": "new-relic",
+  "name": "New Relic",
+  "sub": "observabilidade",
+  "desc": {
+   "en": "Full-stack observability platform with APM, infrastructure, logs, and alerts.",
+   "pt": "Plataforma de observabilidade full-stack com APM, infraestrutura, logs e alertas."
+  },
+  "stages": [
+   "operate",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "APM and distributed tracing",
+    "Infra and Kubernetes monitoring",
+    "Centralized logs and NRQL queries",
+    "Alerts and SLOs",
+    "AI features for investigation"
+   ],
+   "pt": [
+    "APM e tracing distribuído",
+    "Monitoramento de infra e Kubernetes",
+    "Logs centralizados e consultas NRQL",
+    "Alertas e SLOs",
+    "Recursos de IA para investigação"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "aws",
+   "kubernetes",
+   "pagerduty",
+   "slack",
+   "github"
+  ],
+  "color": "#1CE783",
+  "popular": true
+ },
+ {
+  "id": "dynatrace",
+  "name": "Dynatrace",
+  "sub": "observabilidade",
+  "desc": {
+   "en": "Enterprise observability with causal AI (Davis) for APM and infrastructure.",
+   "pt": "Observabilidade enterprise com IA causal (Davis) para APM e infraestrutura."
+  },
+  "stages": [
+   "operate",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "APM with automatic mapping",
+    "Causal AI for root cause",
+    "Infra and K8s monitoring",
+    "Unified logs and metrics",
+    "Digital experience observability"
+   ],
+   "pt": [
+    "APM com mapeamento automático",
+    "IA causal para causa raiz",
+    "Monitoramento de infra e K8s",
+    "Logs e métricas unificados",
+    "Observabilidade de experiência digital"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "kubernetes",
+   "aws",
+   "microsoft-azure",
+   "pagerduty",
+   "jira"
+  ],
+  "color": "#1496FF",
+  "popular": false
+ },
+ {
+  "id": "elastic-elk",
+  "name": "Elastic (ELK)",
+  "sub": "observabilidade",
+  "desc": {
+   "en": "Elasticsearch, Logstash, and Kibana stack for search, logs, and observability.",
+   "pt": "Stack Elasticsearch, Logstash e Kibana para busca, logs e observabilidade."
+  },
+  "stages": [
+   "analyze",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Search and indexing in Elasticsearch",
+    "Log ingestion with Logstash and Beats",
+    "Dashboards in Kibana",
+    "Security analytics (SIEM)",
+    "Vector search for AI apps"
+   ],
+   "pt": [
+    "Busca e indexação em Elasticsearch",
+    "Ingestão de logs com Logstash e Beats",
+    "Dashboards no Kibana",
+    "Análise de segurança (SIEM)",
+    "Busca vetorial para apps com IA"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "kubernetes",
+   "aws",
+   "datadog",
+   "grafana",
+   "pagerduty"
+  ],
+  "color": "#005571",
+  "popular": true
+ },
+ {
+  "id": "pagerduty",
+  "name": "PagerDuty",
+  "sub": "observabilidade",
+  "desc": {
+   "en": "Incident management and on-call schedules with escalation and automation.",
+   "pt": "Gestão de incidentes e plantões on-call com escalonamento e automação."
+  },
+  "stages": [
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "On-call schedules and escalation",
+    "Aggregated alerts from many sources",
+    "Incident management and war rooms",
+    "Postmortems and runbooks",
+    "Incident response automation"
+   ],
+   "pt": [
+    "Plantões e escalonamento on-call",
+    "Alertas agregados de várias fontes",
+    "Gestão de incidentes e war rooms",
+    "Postmortems e runbooks",
+    "Automação de respostas a incidentes"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "datadog",
+   "grafana",
+   "sentry",
+   "slack",
+   "jira"
+  ],
+  "color": "#06AC38",
+  "popular": true
+ },
+ {
+  "id": "honeycomb",
+  "name": "Honeycomb",
+  "sub": "observabilidade",
+  "desc": {
+   "en": "Event-driven observability to investigate distributed systems in real time.",
+   "pt": "Observabilidade orientada a eventos para investigar sistemas distribuídos em tempo real."
+  },
+  "stages": [
+   "operate",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "High-cardinality event analysis",
+    "Distributed traces and BubbleUp",
+    "SLOs and burn rate alerts",
+    "Real-time exploratory queries",
+    "AI assistant for queries"
+   ],
+   "pt": [
+    "Análise de eventos de alta cardinalidade",
+    "Traces distribuídos e BubbleUp",
+    "SLOs e alertas por burn rate",
+    "Consultas exploratórias em tempo real",
+    "Assistente de IA para consultas"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "kubernetes",
+   "aws",
+   "pagerduty",
+   "slack",
+   "github"
+  ],
+  "color": "#EB9C1E",
+  "popular": false
+ },
+ {
+  "id": "snowflake",
+  "name": "Snowflake",
+  "sub": "dados",
+  "desc": {
+   "en": "Cloud data warehouse with elastic compute, sharing, and Cortex AI.",
+   "pt": "Data warehouse em nuvem com compute elástico, compartilhamento e Cortex AI."
+  },
+  "stages": [
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Data warehouse with elastic compute",
+    "Secure data sharing",
+    "Pipelines with Snowpark and Python",
+    "Cortex for AI over data",
+    "Integration with dbt and Fivetran"
+   ],
+   "pt": [
+    "Data warehouse com compute elástico",
+    "Compartilhamento seguro de dados",
+    "Pipelines com Snowpark e Python",
+    "Cortex para IA sobre dados",
+    "Integração com dbt e Fivetran"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "dbt",
+   "fivetran",
+   "airflow",
+   "tableau",
+   "power-bi"
+  ],
+  "color": "#29B5E8",
+  "popular": true
+ },
+ {
+  "id": "bigquery",
+  "name": "BigQuery",
+  "sub": "dados",
+  "desc": {
+   "en": "Google's serverless data warehouse with SQL, streaming, and built-in AI.",
+   "pt": "Data warehouse serverless do Google com SQL, streaming e IA integrada."
+  },
+  "stages": [
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Serverless SQL queries at scale",
+    "Streaming ingestion",
+    "BigQuery ML for models",
+    "Gemini for SQL and analysis",
+    "Integration with Looker and Vertex AI"
+   ],
+   "pt": [
+    "Consultas SQL serverless em escala",
+    "Ingestão por streaming",
+    "BigQuery ML para modelos",
+    "Gemini para SQL e análise",
+    "Integração com Looker e Vertex AI"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "google-cloud",
+   "looker",
+   "dbt",
+   "fivetran",
+   "tableau"
+  ],
+  "color": "#4285F4",
+  "popular": true
+ },
+ {
+  "id": "databricks",
+  "name": "Databricks",
+  "sub": "dados",
+  "desc": {
+   "en": "Lakehouse platform with Spark, notebooks, Unity Catalog, and AI.",
+   "pt": "Plataforma lakehouse com Spark, notebooks, governança Unity Catalog e IA."
+  },
+  "stages": [
+   "build",
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Lakehouse with Delta Lake",
+    "Spark notebooks and jobs",
+    "Governance with Unity Catalog",
+    "ML pipelines and MLflow",
+    "Genie for natural language questions"
+   ],
+   "pt": [
+    "Lakehouse com Delta Lake",
+    "Notebooks e jobs em Spark",
+    "Governança com Unity Catalog",
+    "Pipelines de ML e MLflow",
+    "Genie para perguntas em linguagem natural"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "dbt",
+   "airflow",
+   "snowflake",
+   "power-bi",
+   "tableau"
+  ],
+  "color": "#FF3621",
+  "popular": true
+ },
+ {
+  "id": "dbt",
+  "name": "dbt",
+  "sub": "dados",
+  "desc": {
+   "en": "Versioned SQL data transformations with tests, docs, and lineage.",
+   "pt": "Transformações de dados em SQL versionadas com testes, docs e lineage."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    "SQL models versioned in Git",
+    "Data quality tests",
+    "Automatic docs and lineage",
+    "Job orchestration in dbt Cloud",
+    "Semantic layer for metrics"
+   ],
+   "pt": [
+    "Modelos SQL versionados no Git",
+    "Testes de qualidade de dados",
+    "Documentação e lineage automáticos",
+    "Orquestração de jobs no dbt Cloud",
+    "Semantic layer para métricas"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "snowflake",
+   "bigquery",
+   "databricks",
+   "airflow",
+   "github"
+  ],
+  "color": "#FF694B",
+  "popular": true
+ },
+ {
+  "id": "airflow",
+  "name": "Apache Airflow",
+  "sub": "dados",
+  "desc": {
+   "en": "Open source orchestrator for data pipelines as Python DAGs with scheduling.",
+   "pt": "Orquestrador open source de pipelines de dados em DAGs Python com agendamento."
+  },
+  "stages": [
+   "build",
+   "operate"
+  ],
+  "uses": {
+   "en": [
+    "Python pipeline DAGs",
+    "Scheduling and dependencies",
+    "Retries and failure alerts",
+    "Web monitoring interface",
+    "Operators for clouds and databases"
+   ],
+   "pt": [
+    "DAGs de pipelines em Python",
+    "Agendamento e dependências",
+    "Retries e alertas de falha",
+    "Interface web de monitoramento",
+    "Operadores para clouds e bancos"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "databricks",
+   "snowflake",
+   "bigquery",
+   "dbt",
+   "kubernetes"
+  ],
+  "color": "#017CEE",
+  "popular": true
+ },
+ {
+  "id": "metabase",
+  "name": "Metabase",
+  "sub": "dados",
+  "desc": {
+   "en": "Open source BI for dashboards and questions in SQL or a no-code UI.",
+   "pt": "BI open source para dashboards e perguntas em SQL ou interface sem código."
+  },
+  "stages": [
+   "analyze",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "No-code questions for the business",
+    "Shareable dashboards",
+    "Native SQL with variables",
+    "Email and Slack alerts",
+    "Chart embedding in apps"
+   ],
+   "pt": [
+    "Perguntas sem código para o negócio",
+    "Dashboards compartilháveis",
+    "SQL nativo com variáveis",
+    "Alertas por email e Slack",
+    "Embedding de gráficos em apps"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "snowflake",
+   "bigquery",
+   "databricks",
+   "slack",
+   "dbt"
+  ],
+  "color": "#509EE3",
+  "popular": true
+ },
+ {
+  "id": "power-bi",
+  "name": "Power BI",
+  "sub": "dados",
+  "desc": {
+   "en": "Microsoft BI with dashboards, DAX semantic models, and Fabric integration.",
+   "pt": "BI da Microsoft com dashboards, modelos semânticos em DAX e integração com Fabric."
+  },
+  "stages": [
+   "analyze",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Interactive dashboards",
+    "Modeling with DAX and measures",
+    "Reports in Power BI Service",
+    "Microsoft Fabric integration",
+    "Copilot to generate reports"
+   ],
+   "pt": [
+    "Dashboards interativos",
+    "Modelagem com DAX e medidas",
+    "Relatórios no Power BI Service",
+    "Integração com Microsoft Fabric",
+    "Copilot para gerar relatórios"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "microsoft-azure",
+   "snowflake",
+   "databricks",
+   "bigquery",
+   "microsoft-teams"
+  ],
+  "color": "#F2C811",
+  "popular": true
+ },
+ {
+  "id": "tableau",
+  "name": "Tableau",
+  "sub": "dados",
+  "desc": {
+   "en": "Data visualization with dashboards, storytelling, and visual exploration.",
+   "pt": "Visualização de dados com dashboards, storytelling e exploração visual."
+  },
+  "stages": [
+   "analyze",
+   "collaborate"
+  ],
+  "uses": {
+   "en": [
+    "Dashboards and visual storytelling",
+    "Data prep with Prep",
+    "Visual exploration with drill-down",
+    "Sharing and subscriptions",
+    "Pulse for AI-driven insights"
+   ],
+   "pt": [
+    "Dashboards e storytelling visual",
+    "Preparação de dados com Prep",
+    "Exploração visual com drill-down",
+    "Compartilhamento e assinaturas",
+    "Pulse para insights com IA"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "snowflake",
+   "bigquery",
+   "databricks",
+   "salesforce",
+   "slack"
+  ],
+  "color": "#E97627",
+  "popular": true
+ },
+ {
+  "id": "looker",
+  "name": "Looker",
+  "sub": "dados",
+  "desc": {
+   "en": "Google's BI with a LookML semantic model, dashboards, and governed metrics.",
+   "pt": "BI do Google com modelo semântico LookML, dashboards e métricas governadas."
+  },
+  "stages": [
+   "analyze"
+  ],
+  "uses": {
+   "en": [
+    "Semantic modeling in LookML",
+    "Dashboards and explores",
+    "Governed, reusable metrics",
+    "Embedding in applications",
+    "Gemini for natural language questions"
+   ],
+   "pt": [
+    "Modelagem semântica em LookML",
+    "Dashboards e explorações",
+    "Métricas governadas e reutilizáveis",
+    "Embedding em aplicações",
+    "Gemini para perguntas em linguagem natural"
+   ]
+  },
+  "mcp": "oficial",
+  "ai": true,
+  "integrates": [
+   "bigquery",
+   "google-cloud",
+   "snowflake",
+   "databricks",
+   "dbt"
+  ],
+  "color": "#4285F4",
+  "popular": true
+ },
+ {
+  "id": "fivetran",
+  "name": "Fivetran",
+  "sub": "dados",
+  "desc": {
+   "en": "Managed ELT with ready-made connectors to load data into warehouses.",
+   "pt": "ELT gerenciado com conectores prontos para carregar dados em warehouses."
+  },
+  "stages": [
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Ready-made SaaS and database connectors",
+    "Automatic schema sync",
+    "Incremental loads into warehouses",
+    "Sync failure monitoring",
+    "dbt integration for transformation"
+   ],
+   "pt": [
+    "Conectores prontos para SaaS e bancos",
+    "Sincronização automática de schemas",
+    "Carga incremental em warehouses",
+    "Monitoramento de falhas de sync",
+    "Integração com dbt para transformação"
+   ]
+  },
+  "mcp": "comunidade",
+  "ai": false,
+  "integrates": [
+   "snowflake",
+   "bigquery",
+   "databricks",
+   "dbt",
+   "salesforce"
+  ],
+  "color": "#0073FF",
+  "popular": true
+ }
+]

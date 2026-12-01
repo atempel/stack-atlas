@@ -1,0 +1,256 @@
+[
+ {
+  "id": "visual-studio",
+  "name": "Visual Studio",
+  "sub": "ide",
+  "desc": {
+   "en": "Microsoft's IDE for .NET, C++, and game development on Windows.",
+   "pt": "IDE da Microsoft para .NET, C++ e desenvolvimento de jogos no Windows."
+  },
+  "stages": [
+   "build",
+   "test"
+  ],
+  "uses": {
+   "en": [
+    ".NET and C# projects",
+    "C++ and games",
+    "Advanced debugging",
+    "Performance profiling"
+   ],
+   "pt": [
+    "Projetos .NET e C#",
+    "C++ e jogos",
+    "Depuração avançada",
+    "Profiling de performance"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": true,
+  "integrates": [
+   "azure",
+   "github",
+   "azure-repos",
+   "unity"
+  ],
+  "color": "#5C2D91",
+  "popular": true,
+  "mcp_check": true
+ },
+ {
+  "id": "git-lfs",
+  "name": "Git LFS",
+  "sub": "producao-game",
+  "desc": {
+   "en": "Git extension to version large binary files such as textures and audio.",
+   "pt": "Extensão do Git para versionar arquivos binários grandes como texturas e áudio."
+  },
+  "stages": [
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Versioning binary assets",
+    "Game repositories",
+    "Textures and 3D models",
+    "File locking"
+   ],
+   "pt": [
+    "Versionar assets binários",
+    "Repositórios de jogos",
+    "Texturas e modelos 3D",
+    "Lock de arquivos"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "github",
+   "gitlab",
+   "unity",
+   "godot"
+  ],
+  "color": "#F64935",
+  "popular": true,
+  "mcp_check": true
+ },
+ {
+  "id": "construct",
+  "name": "Construct",
+  "sub": "engine",
+  "desc": {
+   "en": "No-code 2D browser engine with event-based programming.",
+   "pt": "Engine 2D no navegador com programação por eventos, sem código."
+  },
+  "stages": [
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "2D games without code",
+    "Rapid prototyping",
+    "Web and mobile games",
+    "Teaching game design"
+   ],
+   "pt": [
+    "Jogos 2D sem código",
+    "Prototipagem rápida",
+    "Jogos web e mobile",
+    "Ensino de game design"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "itch-io",
+   "aseprite"
+  ],
+  "color": "#1E88E5",
+  "popular": false,
+  "mcp_check": true
+ },
+ {
+  "id": "rpg-maker",
+  "name": "RPG Maker",
+  "sub": "engine",
+  "desc": {
+   "en": "2D RPG engine with a map editor and ready-made events.",
+   "pt": "Engine para RPGs 2D com editor de mapas e eventos prontos."
+  },
+  "stages": [
+   "build",
+   "design"
+  ],
+  "uses": {
+   "en": [
+    "2D RPGs",
+    "Maps and events",
+    "Ready-made battle system",
+    "JavaScript plugins"
+   ],
+   "pt": [
+    "RPGs 2D",
+    "Mapas e eventos",
+    "Sistema de batalha pronto",
+    "Plugins em JavaScript"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "steamworks",
+   "aseprite"
+  ],
+  "color": "#C62828",
+  "popular": false,
+  "mcp_check": true
+ },
+ {
+  "id": "ldtk",
+  "name": "LDtk",
+  "sub": "arte-2d",
+  "desc": {
+   "en": "Modern open source 2D level editor with auto-tiles.",
+   "pt": "Editor de níveis 2D moderno, open source, com auto-tiles."
+  },
+  "stages": [
+   "design"
+  ],
+  "uses": {
+   "en": [
+    "2D level design",
+    "Auto-tiles",
+    "Entities and layers",
+    "Export to engines"
+   ],
+   "pt": [
+    "Design de níveis 2D",
+    "Auto-tiles",
+    "Entidades e camadas",
+    "Exportar para engines"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "godot",
+   "unity",
+   "aseprite"
+  ],
+  "color": "#FFCC00",
+  "popular": false,
+  "mcp_check": true
+ },
+ {
+  "id": "yarn-spinner",
+  "name": "Yarn Spinner",
+  "sub": "producao-game",
+  "desc": {
+   "en": "Dialogue and branching narrative tool for games.",
+   "pt": "Ferramenta de diálogo e narrativa ramificada para jogos."
+  },
+  "stages": [
+   "design",
+   "build"
+  ],
+  "uses": {
+   "en": [
+    "Branching dialogue",
+    "Interactive script",
+    "Dialogue localization",
+    "Unity integration"
+   ],
+   "pt": [
+    "Diálogos ramificados",
+    "Roteiro interativo",
+    "Localização de falas",
+    "Integração com Unity"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "unity",
+   "godot"
+  ],
+  "color": "#4A90E2",
+  "popular": false,
+  "mcp_check": true
+ },
+ {
+  "id": "articy-draft",
+  "name": "articy:draft",
+  "sub": "producao-game",
+  "desc": {
+   "en": "Planning game narrative, characters, and dialogue flows.",
+   "pt": "Planejamento de narrativa, personagens e fluxos de diálogo de jogos."
+  },
+  "stages": [
+   "design",
+   "plan"
+  ],
+  "uses": {
+   "en": [
+    "Dialogue flows",
+    "Character bible",
+    "Narrative variables",
+    "Export to Unity and Unreal"
+   ],
+   "pt": [
+    "Fluxos de diálogo",
+    "Bíblia de personagens",
+    "Variáveis de narrativa",
+    "Exportar para Unity e Unreal"
+   ]
+  },
+  "mcp": "nenhum",
+  "ai": false,
+  "integrates": [
+   "unity",
+   "unreal-engine"
+  ],
+  "color": "#E4572E",
+  "popular": false,
+  "mcp_check": true
+ }
+]
