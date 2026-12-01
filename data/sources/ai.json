@@ -1120,21 +1120,25 @@
   "name": "Midjourney",
   "sub": "ia-criativa",
   "desc": {
-   "en": null,
-   "pt": "Geração de imagens por IA com estilos artísticos, via Discord e web."
+   "en": "AI image generation from prompts, used for moodboards.",
+   "pt": "Geração de imagens por IA a partir de prompts, usada para moodboards."
   },
   "stages": [
    "design",
    "build"
   ],
   "uses": {
-   "en": null,
+   "en": [
+    "Moodboards and references",
+    "Images from text",
+    "Variations and upscaling",
+    "Styles and prompt parameters"
+   ],
    "pt": [
+    "Moodboards e referências",
     "Imagens a partir de texto",
-    "Variações e upscale de imagens",
-    "Referências de estilo e personagem",
-    "Edição de imagens no editor web",
-    "Geração de vídeo a partir de imagem"
+    "Variações e upscale",
+    "Estilos e parâmetros de prompt"
    ]
   },
   "mcp": "comunidade",

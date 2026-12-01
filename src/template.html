@@ -16,7 +16,7 @@
   --accent:#FF5A36; --on-accent:#1B1024; --on-brand:#FFFFFF;
   --link:#6B21D8; --hairline:#E4DDEE; --tint:#F3ECFD; --area-fill:.07;
   --d-gestao:#6B21D8; --d-produto:#9446DB; --d-design:#A3348E; --d-dev:#3A1A8A;
-  --d-devops:#7451C2; --d-qa:#86306F; --d-arq:#55399A; --d-game:#B14AA3; --d-ia:#2A0B5E;
+  --d-devops:#7451C2; --d-qa:#86306F; --d-arq:#55399A; --d-game:#B14AA3; --d-ia:#2A0B5E; --d-content:#7A2357;
   --font-display:"Playfair Display", Georgia, "Times New Roman", serif;
   --font-body:Rubik, system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-mono:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -29,7 +29,7 @@
     --face-left:#7B2FF7; --face-top:#C9A7FF; --face-right:#3D1275;
     --link:#C9A7FF; --hairline:#3A2A55; --tint:#26143F; --area-fill:.16;
     --d-gestao:#7B2FF7; --d-produto:#A05CF0; --d-design:#C24FAE; --d-dev:#5B3BD1;
-    --d-devops:#8C6BE0; --d-qa:#A8478F; --d-arq:#6F55C4; --d-game:#C966BC; --d-ia:#4A1D8C;
+    --d-devops:#8C6BE0; --d-qa:#A8478F; --d-arq:#6F55C4; --d-game:#C966BC; --d-ia:#4A1D8C; --d-content:#B0478C;
     color-scheme:dark;
   }
 }
@@ -38,7 +38,7 @@
   --face-left:#7B2FF7; --face-top:#C9A7FF; --face-right:#3D1275;
   --link:#C9A7FF; --hairline:#3A2A55; --tint:#26143F; --area-fill:.16;
   --d-gestao:#7B2FF7; --d-produto:#A05CF0; --d-design:#C24FAE; --d-dev:#5B3BD1;
-  --d-devops:#8C6BE0; --d-qa:#A8478F; --d-arq:#6F55C4; --d-game:#C966BC; --d-ia:#4A1D8C;
+  --d-devops:#8C6BE0; --d-qa:#A8478F; --d-arq:#6F55C4; --d-game:#C966BC; --d-ia:#4A1D8C; --d-content:#B0478C;
   color-scheme:dark;
 }
 *{box-sizing:border-box}
@@ -341,7 +341,8 @@ const ICONS = {
   qa:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z M8.5 12l2.5 2.5 4.5-5"/>',
   arq:'<path d="M12 3l9 5-9 5-9-5z M3 13l9 5 9-5"/>',
   game:'<path d="M6 8h12a4 4 0 0 1 4 4v2a3 3 0 0 1-5.3 1.9L15 14H9l-1.7 1.9A3 3 0 0 1 2 14v-2a4 4 0 0 1 4-4z M7 10v4M5 12h4M16 11h.01M18 13h.01"/>',
-  ia:'<path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2z"/>'
+  ia:'<path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2z"/>',
+  content:'<path d="M4 6h16 M4 10h16 M4 14h10 M4 18h7 M17 15l3 3-3 3"/>'
 };
 // Glyphs are not all centered in their 24x24 box. ICON_VB holds a 24x24 viewBox
 // centered on each glyph's real bounding box, measured once in the browser.
@@ -351,7 +352,7 @@ const ICON_ATTRS = 'fill="none" stroke-width="1.75" stroke-linecap="round" strok
 const svgIcon = k => `<svg viewBox="${iconVB('d:' + k)}" stroke="currentColor" ${ICON_ATTRS}>${ICONS[k]}</svg>`;
 const DOMAINS = {
   ia:loc({label:'IA e automação',en:{label:'AI and automation'}}), gestao:loc({label:'Gestão e colaboração',en:{label:'Management and collaboration'}}),
-  produto:loc({label:'Produto e dados',en:{label:'Product and data'}}), design:loc({label:'Design',en:{label:'Design'}}),
+  produto:loc({label:'Produto e dados',en:{label:'Product and data'}}), design:loc({label:'Design',en:{label:'Design'}}), content:loc({label:'Conteúdo',en:{label:'Content'}}),
   dev:loc({label:'Desenvolvimento',en:{label:'Development'}}), qa:loc({label:'Qualidade e segurança',en:{label:'Quality and security'}}),
   arq:loc({label:'Arquitetura',en:{label:'Architecture'}}), devops:loc({label:'DevOps e cloud',en:{label:'DevOps and cloud'}}),
   game:loc({label:'Game dev',en:{label:'Game dev'}})
@@ -382,6 +383,10 @@ const SUBS = {
   'grafico':loc({d:'design',l:'Gráfico, 3D e motion',q:'Que ferramentas você usa para imagem, ilustração, 3D e animação?',h:'Edição de imagem, vetor, motion e 3D para interface.',en:{l:'Graphics, 3D and motion',q:'What tools do you use for images, illustration, 3D and animation?',h:'Image editing, vector, motion and 3D for interfaces.'}}),
   'design-system':loc({d:'design',l:'Design system',q:'Como você documenta e mantém o design system?',h:'Tokens, documentação de componentes, testes visuais.',en:{l:'Design system',q:'How do you document and maintain the design system?',h:'Tokens, component documentation, visual testing.'}}),
   'handoff':loc({d:'design',l:'Handoff',q:'Como o design chega até o código?',h:'Specs, inspeção e geração de código a partir do design.',en:{l:'Handoff',q:'How does design reach the code?',h:'Specs, inspection and code generation from design.'}}),
+  'ux-writing':loc({d:'content',l:'UX writing e microcopy',q:'Onde você escreve e mantém textos de interface?',h:'Microcopy, conteúdo de telas, guias de voz e tom.',en:{l:'UX writing and microcopy',q:'Where do you write and maintain interface copy?',h:'Microcopy, screen content, voice and tone guides.'}}),
+  'escrita':loc({d:'content',l:'Escrita e revisão',q:'Em que ferramentas você escreve e revisa textos?',h:'Editores, Markdown, revisores de estilo e gramática.',en:{l:'Writing and editing',q:'Which tools do you use to write and review text?',h:'Editors, Markdown, style and grammar checkers.'}}),
+  'localizacao':loc({d:'content',l:'Localização e tradução',q:'Como você traduz e localiza conteúdo?',h:'Plataformas de localização e tradução automática.',en:{l:'Localization and translation',q:'How do you translate and localize content?',h:'Localization platforms and machine translation.'}}),
+  'cms':loc({d:'content',l:'CMS e content ops',q:'Onde o conteúdo é organizado, aprovado e publicado?',h:'CMS, headless CMS e fluxos de produção de conteúdo.',en:{l:'CMS and content ops',q:'Where is content organized, approved and published?',h:'CMS, headless CMS and content production workflows.'}}),
   'ide':loc({d:'dev',l:'Editor / IDE',q:'Em qual editor ou IDE você escreve código?',h:'',en:{l:'Editor / IDE',q:'Which editor or IDE do you write code in?'}}),
   'versionamento':loc({d:'dev',l:'Versionamento',q:'Onde fica o seu código?',h:'Repositórios, revisão e clientes Git.',en:{l:'Version control',q:'Where does your code live?',h:'Repositories, review and Git clients.'}}),
   'api':loc({d:'dev',l:'APIs',q:'Como você testa e documenta APIs?',h:'',en:{l:'APIs',q:'How do you test and document APIs?'}}),
@@ -416,6 +421,7 @@ const ROLES = [
   loc({id:'produto',d:'produto',l:'Produto',desc:'Discovery, métricas, priorização e roadmap',subs:['produto','gestao-projeto','pesquisa','quadros'],en:{l:'Product',desc:'Discovery, metrics, prioritization and roadmap'}}),
   loc({id:'design',d:'design',l:'Design (UI/UX)',desc:'Interfaces, protótipos e pesquisa',subs:['ui-design','prototipo','grafico','pesquisa','handoff','quadros'],en:{l:'Design (UI/UX)',desc:'Interfaces, prototypes and research'}}),
   loc({id:'designops',d:'design',l:'Design Ops',desc:'Design system, handoff e processo de design',subs:['design-system','handoff','gestao-projeto'],en:{l:'Design Ops',desc:'Design system, handoff and design process'}}),
+  loc({id:'content',d:'content',l:'Conteúdo / UX Writing',desc:'Estratégia de conteúdo, microcopy, content ops',subs:['ux-writing','escrita','localizacao','cms'],en:{l:'Content / UX writing',desc:'Content strategy, microcopy and content ops'}}),
   loc({id:'dev',d:'dev',l:'Desenvolvimento',desc:'Código, APIs, banco de dados e ambiente',subs:['ide','versionamento','api','backend-baas','terminal','low-code','ia-codigo'],en:{l:'Development',desc:'Code, APIs, databases and environment'}}),
   loc({id:'qa',d:'qa',l:'QA e testes',desc:'Automação, gestão de testes e performance',subs:['testes-auto','gestao-testes','performance','qualidade-seguranca'],en:{l:'QA and testing',desc:'Automation, test management and performance'}}),
   loc({id:'devops',d:'devops',l:'DevOps / SRE / Cloud',desc:'Infra, pipelines, deploy e monitoramento',subs:['cloud','ci-cd','infra','observabilidade','qualidade-seguranca'],en:{l:'DevOps / SRE / Cloud',desc:'Infra, pipelines, deploy and monitoring'}}),
@@ -468,7 +474,11 @@ const CAT_ICONS = {
   'agentes-orquestracao':'<circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v4 M12 11l-5.6 6.4 M12 11l5.6 6.4"/>',
   'automacao':'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',
   'ia-criativa':'<path d="M4 20l11-11 M13 7l4 4 M18 2v4 M16 4h4 M8 3v2 M7 4h2 M20 13v2 M19 14h2"/>',
-  'modelos-infra':'<rect x="7" y="7" width="10" height="10"/><path d="M9 3v4 M15 3v4 M9 17v4 M15 17v4 M3 9h4 M3 15h4 M17 9h4 M17 15h4"/>'
+  'modelos-infra':'<rect x="7" y="7" width="10" height="10"/><path d="M9 3v4 M15 3v4 M9 17v4 M15 17v4 M3 9h4 M3 15h4 M17 9h4 M17 15h4"/>',
+  'escrita':'<path d="M4 20h16 M14.5 4.5l3 3L8 17H5v-3z"/>',
+  'ux-writing':'<path d="M5 7V5h14v2 M12 5v14 M9 19h6"/><path d="M19 13v6"/>',
+  'localizacao':'<circle cx="12" cy="12" r="9"/><path d="M3 12h18 M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9S9.6 5.5 12 3z"/>',
+  'cms':'<rect x="3" y="3" width="18" height="6"/><rect x="3" y="12" width="8" height="9"/><path d="M14 13h7 M14 17h7 M14 21h4"/>'
 };
 const HUB_SUBS = ['assistentes','ia-codigo','agentes-orquestracao','automacao'];
 

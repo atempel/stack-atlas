@@ -1,0 +1,8 @@
+{
+  "google-docs": ["escrita"],
+  "notion": ["escrita"],
+  "obsidian": ["escrita"],
+  "vs-code": ["escrita"],
+  "figma": ["ux-writing"],
+  "webflow": ["cms"]
+}

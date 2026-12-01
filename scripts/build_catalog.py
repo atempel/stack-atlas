@@ -11,7 +11,7 @@ ALIAS = {"cursor-agent":"cursor","windsurf-cascade":"windsurf","docker-desktop":
  "chat-gpt":"chatgpt","copilot":"github-copilot","claude-ai":"claude","google-sheets":"google-docs","google-drive":"google-docs",
  "jetbrains":"jetbrains-intellij","intellij":"jetbrains-intellij","intellij-idea":"jetbrains-intellij","pycharm":"jetbrains-pycharm","webstorm":"jetbrains-webstorm","elk":"elastic-elk","elasticsearch":"elastic-elk","k8s":"kubernetes",
  "postgres":"postgresql","itch.io":"itch-io","itchio":"itch-io","steam":"steamworks","figma-dev-mode":"figma-dev-mode"}
-order = ["management","design","development","devops","qa-architecture","gamedev","ai","additions"]
+order = ["management","design","content","development","devops","qa-architecture","gamedev","ai","additions"]
 tools = {}
 for name in order:
     for t in json.load(open(f"data/sources/{name}.json")):
@@ -24,6 +24,10 @@ for name in order:
         t["id"] = tid
         t["subs"] = [t.pop("sub")]
         tools[tid] = t
+# Cross-listings: existing tools that also belong to other categories
+for tid, extra in json.load(open("data/sources/cross-listings.json")).items():
+    if tid in tools:
+        tools[tid]["subs"] += [s for s in extra if s not in tools[tid]["subs"]]
 known = set(tools)
 # Resolve integration ids through aliases and simple prefix matches
 def res(i):

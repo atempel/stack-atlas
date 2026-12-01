@@ -39,4 +39,8 @@ Each file in `data/sources/` is a JSON array of tools for one area. Each tool lo
 | `popular` | `true` if it is among the most used in its category; popular tools are listed first. |
 | `mcp_check` | Optional. `true` when the MCP status was not verified by search. |
 
+## Cross-listings
+
+`cross-listings.json` maps existing tool ids to extra categories, for tools that belong to more than one area without a second full entry, e.g. `"figma": ["ux-writing"]`.
+
 Category ids (`sub`) and MCP values are Portuguese words for historical reasons; they are identifiers, not UI copy.
