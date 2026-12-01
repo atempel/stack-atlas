@@ -14,7 +14,7 @@
   --surface:#FFFFFF; --surface-alt:#F5F1EA; --ink:#1B1024; --ink-muted:#6B6470;
   --face-left:#6B21D8; --face-top:#B38CFF; --face-right:#2A0B5E;
   --accent:#FF5A36; --on-accent:#1B1024; --on-brand:#FFFFFF;
-  --link:#6B21D8; --hairline:#E4DDEE; --tint:#F3ECFD;
+  --link:#6B21D8; --hairline:#E4DDEE; --tint:#F3ECFD; --area-fill:.07;
   --d-gestao:#6B21D8; --d-produto:#9446DB; --d-design:#A3348E; --d-dev:#3A1A8A;
   --d-devops:#7451C2; --d-qa:#86306F; --d-arq:#55399A; --d-game:#B14AA3; --d-ia:#2A0B5E;
   --font-display:"Playfair Display", Georgia, "Times New Roman", serif;
@@ -27,7 +27,7 @@
   :root:not([data-theme="light"]){
     --surface:#1A0B2E; --surface-alt:#0B0710; --ink:#F4EFFA; --ink-muted:#9C86BF;
     --face-left:#7B2FF7; --face-top:#C9A7FF; --face-right:#3D1275;
-    --link:#C9A7FF; --hairline:#3A2A55; --tint:#26143F;
+    --link:#C9A7FF; --hairline:#3A2A55; --tint:#26143F; --area-fill:.16;
     --d-gestao:#7B2FF7; --d-produto:#A05CF0; --d-design:#C24FAE; --d-dev:#5B3BD1;
     --d-devops:#8C6BE0; --d-qa:#A8478F; --d-arq:#6F55C4; --d-game:#C966BC; --d-ia:#4A1D8C;
     color-scheme:dark;
@@ -36,7 +36,7 @@
 :root[data-theme="dark"]{
   --surface:#1A0B2E; --surface-alt:#0B0710; --ink:#F4EFFA; --ink-muted:#9C86BF;
   --face-left:#7B2FF7; --face-top:#C9A7FF; --face-right:#3D1275;
-  --link:#C9A7FF; --hairline:#3A2A55; --tint:#26143F;
+  --link:#C9A7FF; --hairline:#3A2A55; --tint:#26143F; --area-fill:.16;
   --d-gestao:#7B2FF7; --d-produto:#A05CF0; --d-design:#C24FAE; --d-dev:#5B3BD1;
   --d-devops:#8C6BE0; --d-qa:#A8478F; --d-arq:#6F55C4; --d-game:#C966BC; --d-ia:#4A1D8C;
   color-scheme:dark;
@@ -188,6 +188,7 @@ main{flex:1;width:100%}
 .canvas-tools .chip{background:var(--surface);min-height:32px;font-size:13px;padding:4px 10px}
 .legend{position:absolute;left:10px;bottom:10px;z-index:2;background:var(--surface);border:1px solid var(--hairline);padding:10px 12px;font-size:12px;line-height:1.4;display:grid;gap:4px;max-width:calc(100% - 20px)}
 .legend div{display:flex;align-items:center;gap:8px}
+.legend .legend-hint{color:var(--ink-muted);display:block;max-width:34ch}
 .legend svg{flex:none}
 .side{border-left:1px solid var(--hairline);padding:20px;display:flex;flex-direction:column;gap:16px;overflow:auto;max-height:720px;background:var(--surface)}
 .side-empty{color:var(--ink-muted);font-size:14px}
@@ -208,8 +209,22 @@ svg .node{cursor:pointer}
 svg .node text{font-family:var(--font-body);pointer-events:none}
 svg .node .nm{fill:var(--ink);font-size:11px;font-weight:500;paint-order:stroke;stroke:var(--surface-alt);stroke-width:3px}
 svg .node .mono{fill:#fff;font-size:12px;font-weight:600}
-svg .halo{fill:none;stroke:var(--ink-muted);stroke-opacity:.35;stroke-dasharray:2 5}
-svg .halo-l{paint-order:stroke;stroke:var(--surface-alt);stroke-width:4px;fill:var(--ink-muted);font-family:var(--font-body);font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+svg .area circle{fill-opacity:var(--area-fill);stroke-opacity:.45;stroke-width:1.25}
+svg .area-l text{font-family:var(--font-body);font-size:12px;font-weight:600;letter-spacing:.08em;paint-order:stroke;stroke:var(--surface-alt);stroke-width:5px;stroke-linejoin:round}
+svg .agg{fill:none;stroke:var(--ink);stroke-opacity:.22;stroke-linecap:round}
+svg .agg.pot{stroke-dasharray:1 7}
+svg .agg-ai{fill:none;stroke:var(--accent);stroke-opacity:.7;stroke-linecap:round}
+svg .agg-ai.want{stroke-opacity:.5;stroke-dasharray:1 8}
+svg .agg-n circle{fill:var(--surface);stroke:var(--ink);stroke-opacity:.35}
+svg .agg-n text{fill:var(--ink);font-family:var(--font-body);font-size:11px;font-weight:600;font-variant-numeric:tabular-nums}
+svg .agg-n.ai circle{fill:var(--accent);stroke:none}
+svg .agg-n.ai text{fill:var(--on-accent)}
+svg .mcp-bg{fill:var(--surface-alt)}
+svg .edge{display:none}
+svg.all .edge.inall, svg .edge.on{display:inline}
+svg.all .agg, svg.all .agg-ai, svg.all .agg-n{display:none}
+svg.dim .agg, svg.dim .agg-ai, svg.dim .agg-n{opacity:.08}
+svg.dim .area{opacity:.5}
 svg .edge{fill:none}
 svg .e-active{stroke:var(--ink);stroke-opacity:.55;stroke-width:1.6}
 svg .e-manual{stroke:var(--ink-muted);stroke-opacity:.8;stroke-width:1.3;stroke-dasharray:5 4}
@@ -478,7 +493,7 @@ const CTX_OLD = {'Empresa':'company','Consultoria / agência':'agency','Freelanc
     d.u = out;
   });
 })();
-const ui = {q:'', onlyMcp:false, selNode:null, showPotential:true, showAI:true};
+const ui = {q:'', onlyMcp:false, selNode:null, showAll:false, showPotential:false, showAI:true};
 
 const tool = id => BY_ID[id] || S.custom[id];
 const domOf = t => SUBS[t.s[0]] ? SUBS[t.s[0]].d : 'dev';
@@ -857,23 +872,24 @@ function renderMap(){
 
 function renderEco(M){
   const v = document.getElementById('view');
+  const line = (style, w=28) => `<svg width="${w}" height="8" aria-hidden="true"><line x1="1" y1="4" x2="${w-1}" y2="4" style="${style}"/></svg>`;
   v.innerHTML = `<div class="map-body"><div class="canvas-col"><div class="canvas" id="cv">
       <div class="canvas-tools">
+        <button class="chip" id="tgAll" aria-pressed="${ui.showAll}">${T('Todas as conexões','All connections')}</button>
         <button class="chip" id="tgPot" aria-pressed="${ui.showPotential}">${T('Integrações possíveis','Possible integrations')}</button>
         <button class="chip" id="tgAI" aria-pressed="${ui.showAI}">${T('Camada de IA','AI layer')}</button>
         <button class="chip" id="fit">${T('Enquadrar','Fit to view')}</button>
       </div>
     </div>
       <div class="legend" aria-label="${T('Legenda','Legend')}">
-        <div><svg width="28" height="6"><line x1="0" y1="3" x2="28" y2="3" class="edge e-active" style="stroke:var(--ink);stroke-opacity:.55;stroke-width:1.6"/></svg>${T('Integração ativa','Active integration')}</div>
-        <div><svg width="28" height="6"><line x1="0" y1="3" x2="28" y2="3" style="stroke:var(--ink-muted);stroke-width:1.3;stroke-dasharray:5 4"/></svg>${T('Você passa à mão','You hand it off manually')}</div>
-        <div><svg width="28" height="6"><line x1="0" y1="3" x2="28" y2="3" style="stroke:var(--ink-muted);stroke-width:1;stroke-dasharray:1 4"/></svg>${T('Integração possível','Possible integration')}</div>
-        <div><svg width="28" height="6"><line x1="0" y1="3" x2="28" y2="3" style="stroke:var(--accent);stroke-width:1.8"/></svg>${T('IA acessa via MCP','AI accesses via MCP')}</div>
-        <div><svg width="28" height="6"><line x1="0" y1="3" x2="28" y2="3" style="stroke:var(--accent);stroke-width:1.5;stroke-dasharray:7 4"/></svg>${T('IA via integração','AI via integration')}</div>
-        <div><svg width="28" height="6"><line x1="0" y1="3" x2="28" y2="3" style="stroke:var(--accent);stroke-width:1.3;stroke-dasharray:1 4"/></svg>${T('Quer conectar à IA','Wants to connect to AI')}</div>
-        <div><svg width="12" height="12"><rect x="1" y="1" width="10" height="10" fill="none" style="stroke:var(--ink)" stroke-dasharray="2 2"/></svg>${T('Quero trocar · tamanho = frequência','Want to switch · size = frequency')}</div>
+        <div>${line('stroke:var(--ink);stroke-opacity:.35;stroke-width:6;stroke-linecap:round')}${T('Conexões entre áreas (espessura = quantidade)','Connections between areas (width = count)')}</div>
+        <div>${line('stroke:var(--accent);stroke-width:4;stroke-linecap:round')}${T('Ferramentas da área que sua IA alcança','Tools in that area your AI reaches')}</div>
+        <div><svg width="28" height="12" aria-hidden="true"><circle cx="14" cy="6" r="4" style="fill:var(--accent)"/></svg>${T('Tem MCP (vazado: só da comunidade)','Has MCP (hollow: community only)')}</div>
+        <div><svg width="28" height="12" aria-hidden="true"><rect x="8" y="1" width="10" height="10" fill="none" style="stroke:var(--accent)"/></svg>${T('Hub de IA · tracejado: quero trocar','AI hub · dashed: want to switch')}</div>
+        <div class="legend-hint">${T('Toque numa ferramenta para ver as conexões dela. Tamanho = frequência de uso.','Tap a tool to see its connections. Size = how often you use it.')}</div>
       </div>
     </div><aside class="side" id="side" aria-live="polite"></aside></div>`;
+  document.getElementById('tgAll').onclick = () => { ui.showAll = !ui.showAll; renderEco(M); };
   document.getElementById('tgPot').onclick = () => { ui.showPotential = !ui.showPotential; renderEco(M); };
   document.getElementById('tgAI').onclick = () => { ui.showAI = !ui.showAI; renderEco(M); };
   drawGraph(M);
@@ -886,57 +902,115 @@ function drawGraph(M){
   const W = cv.clientWidth || 800, H = cv.clientHeight || 560;
   const hubs = new Set(M.hubs);
   const nodes = M.ids.map(id => { const t = tool(id), d = S.det[id] || {}; const fr = FREQ.find(f => f.id === d.f);
-    return {id, t, dom: domOf(t), r: (fr ? fr.r : 18) + (hubs.has(id) ? 6 : 0), hub: hubs.has(id), swap: d.feel === 'swap'}; });
+    return {id, t, dom: domOf(t), r: (fr ? fr.r : 18) + (hubs.has(id) ? 5 : 0), hub: hubs.has(id), swap: d.feel === 'swap'}; });
   const byId = Object.fromEntries(nodes.map(n => [n.id, n]));
-  const edges = M.edges.filter(e => (ui.showPotential || e.k !== 'potential') && (ui.showAI || !e.k.startsWith('ai')))
-    .map(e => ({...e, source: byId[e.a], target: byId[e.b]}));
-  // cluster centers: AI in the middle, other areas in a ring
-  const doms = [...new Set(nodes.map(n => n.dom))].filter(d => d !== 'ia');
-  const R = Math.max(260, 120 + nodes.length * 9);
-  const centers = {ia:{x:0,y:0}};
-  const asp = Math.max(.55, Math.min(1.5, W / H)); const R2 = W < 600 ? R * .8 : R;
-  doms.forEach((d,i) => { const a = i / doms.length * Math.PI*2 - Math.PI/2; centers[d] = {x: Math.cos(a)*R2*Math.sqrt(asp), y: Math.sin(a)*R2/Math.sqrt(asp)}; });
-  if (!nodes.some(n => n.dom === 'ia') && doms.length === 1) centers[doms[0]] = {x:0,y:0};
-  nodes.forEach((n,i) => { const c = centers[n.dom]; n.x = c.x + Math.cos(i)*30; n.y = c.y + Math.sin(i)*30; });
-  const sim = d3.forceSimulation(nodes)
-    .force('x', d3.forceX(n => centers[n.dom].x).strength(.16))
-    .force('y', d3.forceY(n => centers[n.dom].y).strength(.16))
-    .force('charge', d3.forceManyBody().strength(-90))
-    .force('collide', d3.forceCollide(n => n.r * 1.25 + 16))
-    .force('link', d3.forceLink(edges.filter(e => !e.k.startsWith('ai'))).strength(.015))
-    .stop();
-  for (let i = 0; i < 320; i++) sim.tick();
+  const allEdges = M.edges.map(e => ({...e, source: byId[e.a], target: byId[e.b]})).filter(e => e.source && e.target);
+  const isAI = e => e.k.startsWith('ai');
 
-  const svg = d3.select(cv).append('svg').attr('role','img').attr('aria-label', T(`Mapa com ${nodes.length} ferramentas e ${edges.length} conexões`, `Map with ${nodes.length} tools and ${edges.length} connections`));
-  const g = svg.append('g');
-  // one halo per area
-  const groups = d3.group(nodes, n => n.dom);
-  const haloG = g.append('g');
-  groups.forEach((ns, d) => {
+  // Layout: compact clusters, AI in the middle, other areas on a ring sized to fit the clusters
+  const groupsBy = d3.group(nodes, n => n.dom);
+  const doms = [...groupsBy.keys()].filter(d => d !== 'ia');
+  const estR = d => 34 + Math.sqrt(groupsBy.get(d).length) * 38;
+  const maxR = d3.max([...groupsBy.keys()], estR) || 80;
+  const ring = doms.length <= 1 ? 0 : Math.max(maxR * 1.7, (doms.length * maxR * 1.7) / (2 * Math.PI)) + (groupsBy.has('ia') ? estR('ia') * 0.5 : 0);
+  const asp = Math.max(.6, Math.min(1.6, W / H));
+  const centers = {};
+  if (groupsBy.has('ia')) centers.ia = {x: 0, y: 0};
+  doms.forEach((d, i) => { const a = i / doms.length * Math.PI * 2 - Math.PI / 2;
+    centers[d] = doms.length === 1 && !groupsBy.has('ia') ? {x: 0, y: 0} : {x: Math.cos(a) * ring * Math.sqrt(asp), y: Math.sin(a) * ring / Math.sqrt(asp)}; });
+  nodes.forEach((n, i) => { const c = centers[n.dom]; n.x = c.x + Math.cos(i * 2.4) * 20; n.y = c.y + Math.sin(i * 2.4) * 20; });
+  const sim = d3.forceSimulation(nodes)
+    .force('x', d3.forceX(n => centers[n.dom].x).strength(.32))
+    .force('y', d3.forceY(n => centers[n.dom].y).strength(.32))
+    .force('charge', d3.forceManyBody().strength(-30))
+    .force('collide', d3.forceCollide(n => n.r * 1.2 + 15).strength(.9))
+    .stop();
+  for (let i = 0; i < 360; i++) sim.tick();
+
+  // Area regions
+  const areas = [...groupsBy.entries()].map(([d, ns]) => {
     const cx = d3.mean(ns, n => n.x), cy = d3.mean(ns, n => n.y);
-    const rr = d3.max(ns, n => Math.hypot(n.x-cx, n.y-cy) + n.r) + 26;
-    haloG.append('circle').attr('class','halo').attr('cx',cx).attr('cy',cy).attr('r',rr).style('stroke', dcol(d));
-    haloG.append('text').attr('class','halo-l').attr('x',cx).attr('y',cy-rr-8).attr('text-anchor','middle').text(DOMAINS[d].label);
+    return {d, ns, cx, cy, r: (d3.max(ns, n => Math.hypot(n.x - cx, n.y - cy) + n.r * 1.2) || 0) + 30};
   });
-  const path = e => { const s = e.source, t = e.target, dx = t.x-s.x, dy = t.y-s.y, dr = Math.hypot(dx,dy)*1.6; return `M${s.x},${s.y}A${dr},${dr} 0 0,1 ${t.x},${t.y}`; };
-  const eg = g.append('g').selectAll('path').data(edges).join('path').attr('class', e => `edge e-${e.k}`).attr('d', path);
+  // Push area circles apart (AI stays in the middle), then move each area's tools with it
+  areas.forEach(a => { a.x = a.cx; a.y = a.cy; if (a.d === 'ia') { a.fx = a.cx; a.fy = a.cy; } });
+  const asim = d3.forceSimulation(areas)
+    .force('collide', d3.forceCollide(a => a.r + 34).strength(1).iterations(4))
+    .force('x', d3.forceX(a => a.cx).strength(.04)).force('y', d3.forceY(a => a.cy).strength(.04)).stop();
+  for (let i = 0; i < 300; i++) asim.tick();
+  areas.forEach(a => { const dx = a.x - a.cx, dy = a.y - a.cy; a.ns.forEach(n => { n.x += dx; n.y += dy; }); a.cx = a.x; a.cy = a.y; });
+  const areaOf = Object.fromEntries(areas.map(a => [a.d, a]));
+
+  // Aggregated links between areas
+  const tie = (a, b) => [a, b].sort().join('|');
+  const agg = new Map(), aiAgg = new Map();
+  allEdges.forEach(e => {
+    const da = e.source.dom, db = e.target.dom;
+    if (isAI(e)) {
+      if (!ui.showAI || db === 'ia') return;
+      const o = aiAgg.get(db) || {d: db, reach: new Set(), want: new Set()};
+      (e.k === 'ai-want' ? o.want : o.reach).add(e.b); aiAgg.set(db, o); return;
+    }
+    if (da === db) return;
+    if (e.k === 'potential' && !ui.showPotential) return;
+    const k = tie(da, db); const o = agg.get(k) || {a: k.split('|')[0], b: k.split('|')[1], active: 0, manual: 0, potential: 0};
+    o[e.k]++; agg.set(k, o);
+  });
+  const bandPath = (A, B, bend = .16) => {
+    const dx = B.cx - A.cx, dy = B.cy - A.cy, L = Math.hypot(dx, dy) || 1, ux = dx / L, uy = dy / L;
+    const sx = A.cx + ux * A.r, sy = A.cy + uy * A.r, tx = B.cx - ux * B.r, ty = B.cy - uy * B.r;
+    const mx = (sx + tx) / 2 - uy * L * bend, my = (sy + ty) / 2 + ux * L * bend;
+    return {d: `M${sx},${sy}Q${mx},${my} ${tx},${ty}`, mx: (sx + 2 * mx + tx) / 4, my: (sy + 2 * my + ty) / 4};
+  };
+
+  const svg = d3.select(cv).append('svg').attr('role','img').classed('all', ui.showAll)
+    .attr('aria-label', T(`Mapa com ${nodes.length} ferramentas em ${areas.length} áreas`, `Map with ${nodes.length} tools in ${areas.length} areas`));
+  const g = svg.append('g');
+  const areaG = g.append('g').selectAll('g').data(areas).join('g').attr('class','area');
+  areaG.append('circle').attr('cx', a => a.cx).attr('cy', a => a.cy).attr('r', a => a.r)
+    .style('fill', a => dcol(a.d)).style('stroke', a => dcol(a.d));
+
+  const aggG = g.append('g');
+  const bands = [...agg.values()].filter(o => areaOf[o.a] && areaOf[o.b]).map(o => ({...o, n: o.active + o.manual + (ui.showPotential ? o.potential : 0), p: bandPath(areaOf[o.a], areaOf[o.b])}))
+    .filter(o => o.n > 0);
+  aggG.selectAll('path.agg').data(bands).join('path').attr('class', o => 'agg' + (o.active === 0 && o.manual === 0 ? ' pot' : ''))
+    .attr('d', o => o.p.d).attr('stroke-width', o => 2 + Math.sqrt(o.n) * 2.6)
+    .append('title').text(o => `${DOMAINS[o.a].label} ⇄ ${DOMAINS[o.b].label}: ${o.n} ${T('conexões','connections')} (${o.active} ${T('ativas','active')}, ${o.manual} ${T('à mão','manual')}${ui.showPotential ? `, ${o.potential} ${T('possíveis','possible')}` : ''})`);
+  const aiBands = groupsBy.has('ia') ? [...aiAgg.values()].filter(o => areaOf[o.d]).map(o => ({...o, n: o.reach.size, w: o.want.size, p: bandPath(areaOf.ia, areaOf[o.d], -.2)})) : [];
+  aggG.selectAll('path.agg-ai').data(aiBands).join('path').attr('class', o => 'agg-ai' + (o.n ? '' : ' want'))
+    .attr('d', o => o.p.d).attr('stroke-width', o => 2 + Math.sqrt(o.n || o.w) * 2.4)
+    .append('title').text(o => `${T('IA alcança','AI reaches')} ${o.n} ${T('ferramenta(s) de','tool(s) in')} ${DOMAINS[o.d].label}${o.w ? ` · ${o.w} ${T('para conectar','to connect')}` : ''}`);
+  const counts = [...bands.map(o => ({x: o.p.mx, y: o.p.my, t: o.n, ai: false})), ...aiBands.filter(o => o.n).map(o => ({x: o.p.mx, y: o.p.my, t: o.n, ai: true}))];
+  const cG = aggG.selectAll('g.agg-n').data(counts).join('g').attr('class', c => 'agg-n' + (c.ai ? ' ai' : '')).attr('transform', c => `translate(${c.x},${c.y})`);
+  cG.append('circle').attr('r', 10);
+  cG.append('text').attr('text-anchor','middle').attr('dy','.35em').text(c => c.t);
+
+  // Individual edges: hidden until a tool is selected or "All connections" is on
+  const visibleInAll = e => (ui.showPotential || e.k !== 'potential') && (ui.showAI || !isAI(e));
+  const path = e => { const s = e.source, t = e.target, dx = t.x - s.x, dy = t.y - s.y, dr = Math.hypot(dx, dy) * 1.6; return `M${s.x},${s.y}A${dr},${dr} 0 0,1 ${t.x},${t.y}`; };
+  const eg = g.append('g').selectAll('path').data(allEdges).join('path')
+    .attr('class', e => `edge e-${e.k}` + (visibleInAll(e) ? ' inall' : '')).attr('d', path);
+
+  // Area labels (on top of links)
+  const lab = g.append('g').selectAll('g').data(areas).join('g').attr('class','area-l')
+    .attr('transform', a => `translate(${a.cx},${a.cy - a.r})`);
+  lab.append('text').attr('text-anchor','middle').attr('dy','-.6em').style('fill', a => dcol(a.d))
+    .text(a => `${DOMAINS[a.d].label.toUpperCase()} · ${a.ns.length}`);
+
   const ng = g.append('g').selectAll('g').data(nodes).join('g').attr('class','node').attr('transform', n => `translate(${n.x},${n.y})`)
     .attr('tabindex',0).attr('role','button').attr('aria-label', n => n.t.n);
   ng.append('rect').attr('class','sq').attr('x', n => -n.r).attr('y', n => -n.r).attr('width', n => n.r*2).attr('height', n => n.r*2)
     .style('fill', n => dcol(n.dom));
-  // outlines: AI hub (solid accent) and "want to switch" (dashed), both 4px away from the square
   ng.filter(n => n.hub).append('rect').attr('x', n => -n.r-4.5).attr('y', n => -n.r-4.5).attr('width', n => n.r*2+9).attr('height', n => n.r*2+9)
     .style('fill','none').style('stroke','var(--accent)').attr('stroke-width',1.5);
   ng.filter(n => n.swap).append('rect').attr('x', n => -n.r-4.5).attr('y', n => -n.r-4.5).attr('width', n => n.r*2+9).attr('height', n => n.r*2+9)
     .style('fill','none').style('stroke','var(--ink)').attr('stroke-width',1.2).attr('stroke-dasharray','3 3');
-  // centered category icon: a nested svg with a glyph-centered viewBox and a constant 1.75px stroke
   ng.append('svg').attr('x', n => -n.r*0.58).attr('y', n => -n.r*0.58).attr('width', n => n.r*1.16).attr('height', n => n.r*1.16)
     .attr('viewBox', n => iconVB(catKey(n.t))).attr('overflow','visible').attr('pointer-events','none')
     .attr('fill','none').attr('stroke','#fff').attr('stroke-width',1.75).attr('stroke-linecap','round').attr('stroke-linejoin','round')
     .html(n => catIcon(n.t)).selectAll('*').attr('vector-effect','non-scaling-stroke');
-  // MCP marker: a small dot just outside the top-right corner, on a background ring so it never merges with the square
   const mcp = ng.filter(n => n.t.m > 0).append('g').attr('transform', n => `translate(${n.r + 1},${-n.r - 1})`);
-  mcp.append('circle').attr('r', 5.5).style('fill','var(--surface-alt)');
+  mcp.append('circle').attr('r', 5.5).attr('class','mcp-bg');
   mcp.append('circle').attr('r', 3.5).style('fill', n => n.t.m === 2 ? 'var(--accent)' : 'var(--surface-alt)').style('stroke','var(--accent)').attr('stroke-width',1.5);
   ng.append('text').attr('class','nm').attr('text-anchor','middle').attr('y', n => n.r + 15).text(n => n.t.n);
 
@@ -956,8 +1030,10 @@ function drawGraph(M){
   svg.call(zoom);
   zoomFit = () => {
     const b = g.node().getBBox(), pad = 40, w = cv.clientWidth, h = cv.clientHeight;
-    const k = Math.min(1.6, Math.min((w - pad*2) / b.width, (h - pad*2 - 90) / b.height));
-    svg.transition().duration(reduce() ? 0 : 400).call(zoom.transform, d3.zoomIdentity.translate(w/2 - (b.x + b.width/2)*k, (h-90)/2 + 40 - (b.y + b.height/2)*k).scale(k));
+    const top = 56, bottom = w < 900 ? 16 : 130;
+    const k = Math.min(1.5, Math.min((w - pad * 2) / b.width, (h - top - bottom) / b.height));
+    svg.transition().duration(reduce() ? 0 : 400).call(zoom.transform,
+      d3.zoomIdentity.translate(w / 2 - (b.x + b.width / 2) * k, top + (h - top - bottom) / 2 - (b.y + b.height / 2) * k).scale(k));
   };
   document.getElementById('fit').onclick = zoomFit;
   svg.call(zoom.transform, d3.zoomIdentity.translate(W/2, H/2));
@@ -974,7 +1050,7 @@ function renderSide(M){
   const id = ui.selNode;
   if (!id || !tool(id)) {
     const top = M.ids.slice().sort((a,b) => neighbors(M,b).length - neighbors(M,a).length).slice(0,6);
-    side.innerHTML = `<div class="kv"><span class="label">${T('Como ler','How to read')}</span><p class="side-empty">${T('Cada quadrado é uma ferramenta, agrupada por área; o ícone mostra o tipo de ferramenta. O tamanho mostra a frequência de uso. A bolinha vermelhão indica suporte a MCP (cheia: oficial; vazia: só da comunidade). Nos assistentes e editores, MCP quer dizer que eles se conectam a outras ferramentas. Toque numa ferramenta para ver detalhes e conexões.','Each square is a tool, grouped by area; the icon shows the type of tool. Size shows how often you use it. The vermilion dot marks MCP support (filled: official; hollow: community only). For assistants and editors, MCP means they connect to other tools. Tap a tool to see details and connections.')}</p></div>
+    side.innerHTML = `<div class="kv"><span class="label">${T('Como ler','How to read')}</span><p class="side-empty">${T('Cada quadrado é uma ferramenta, e cada círculo colorido é uma área. As faixas entre áreas resumem as conexões: quanto mais grossa, mais ligações (o número mostra quantas). As faixas vermelhão mostram quantas ferramentas de cada área a sua IA alcança. Toque numa ferramenta para ver as conexões dela uma a uma, ou ligue "Todas as conexões".','Each square is a tool and each colored circle is an area. The bands between areas summarize connections: the thicker the band, the more links (the number says how many). Vermilion bands show how many tools in each area your AI reaches. Tap a tool to see its connections one by one, or turn on "All connections".')}</p></div>
       <div class="kv"><span class="label">${T('Mais conectadas','Most connected')}</span><div class="clist">${top.map(t => `<button data-n="${t}">${tileHTML(tool(t))}${esc(tool(t).n)}<span class="kind">${neighbors(M,t).length} ${T('conexões','connections')}</span></button>`).join('')}</div></div>`;
   } else {
     const t = tool(id), d = S.det[id] || {}, nb = neighbors(M, id);
