@@ -173,9 +173,10 @@ main{flex:1;width:100%}
 .stat b{display:block;font-family:var(--font-display);font-size:34px;line-height:1.1;font-weight:700;font-variant-numeric:tabular-nums}
 .stat b small{font-size:18px;font-weight:400;color:var(--ink-muted)}
 @media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(odd){padding-left:0;border-left:0}.stat{border-bottom:1px solid var(--hairline)}.stat:nth-child(even){padding-left:14px;border-left:1px solid var(--hairline)}}
-.tabs{display:flex;gap:0;border-bottom:1px solid var(--hairline);margin-top:24px;overflow-x:auto}
-.tab{background:none;border:0;padding:12px 16px;cursor:pointer;font-weight:500;color:var(--ink-muted);border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap}
-.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--face-left)}
+.tabs{display:flex;gap:0;border-bottom:1px solid var(--hairline);margin-top:24px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{background:none;border:0;padding:12px 16px;cursor:pointer;font-weight:500;color:var(--ink-muted);box-shadow:inset 0 -2px 0 transparent;white-space:nowrap}
+.tab[aria-selected="true"]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--face-left)}
 .map-body{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:0;border:1px solid var(--hairline);border-top:0;min-height:560px}
 .map-body.full{grid-template-columns:1fr}
 .canvas{position:relative;background:var(--surface-alt);min-height:640px;flex:1;overflow:hidden}
@@ -326,7 +327,12 @@ const ICONS = {
   game:'<path d="M6 8h12a4 4 0 0 1 4 4v2a3 3 0 0 1-5.3 1.9L15 14H9l-1.7 1.9A3 3 0 0 1 2 14v-2a4 4 0 0 1 4-4z M7 10v4M5 12h4M16 11h.01M18 13h.01"/>',
   ia:'<path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2z"/>'
 };
-const svgIcon = k => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">${ICONS[k]}</svg>`;
+// Glyphs are not all centered in their 24x24 box. ICON_VB holds a 24x24 viewBox
+// centered on each glyph's real bounding box, measured once in the browser.
+const ICON_VB = {};
+const iconVB = key => ICON_VB[key] || '0 0 24 24';
+const ICON_ATTRS = 'fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"';
+const svgIcon = k => `<svg viewBox="${iconVB('d:' + k)}" stroke="currentColor" ${ICON_ATTRS}>${ICONS[k]}</svg>`;
 const DOMAINS = {
   ia:loc({label:'IA e automação',en:{label:'AI and automation'}}), gestao:loc({label:'Gestão e colaboração',en:{label:'Management and collaboration'}}),
   produto:loc({label:'Produto e dados',en:{label:'Product and data'}}), design:loc({label:'Design',en:{label:'Design'}}),
@@ -484,8 +490,24 @@ function mono(n){
   if (caps && caps.length >= 2) return caps.slice(0,2).join('');
   return (n[0]||'?').toUpperCase() + (n[1]||'');
 }
+const catKey = t => CAT_ICONS[t.s[0]] ? t.s[0] : 'd:' + domOf(t);
 const catIcon = t => CAT_ICONS[t.s[0]] || ICONS[domOf(t)];
-const tileHTML = (t, cls='') => `<span class="tile ${cls}" style="background:${dcol(domOf(t))}" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="square">${catIcon(t)}</svg></span>`;
+function measureIcons(){
+  const ns = 'http://www.w3.org/2000/svg';
+  const box = document.createElementNS(ns, 'svg');
+  box.setAttribute('width', '24'); box.setAttribute('height', '24');
+  box.style.cssText = 'position:absolute;left:-9999px;top:0;visibility:hidden';
+  document.body.appendChild(box);
+  const all = Object.assign({}, CAT_ICONS, Object.fromEntries(Object.entries(ICONS).map(([k, v]) => ['d:' + k, v])));
+  for (const [k, v] of Object.entries(all)) {
+    const g = document.createElementNS(ns, 'g'); g.innerHTML = v; box.appendChild(g);
+    try { const b = g.getBBox(); const cx = b.x + b.width / 2, cy = b.y + b.height / 2;
+      ICON_VB[k] = `${(cx - 12).toFixed(2)} ${(cy - 12).toFixed(2)} 24 24`; } catch (e) {}
+    g.remove();
+  }
+  box.remove();
+}
+const tileHTML = (t, cls='') => `<span class="tile ${cls}" style="background:${dcol(domOf(t))}" aria-hidden="true"><svg viewBox="${iconVB(catKey(t))}" stroke="#fff" ${ICON_ATTRS}>${catIcon(t)}</svg></span>`;
 const CLIENT_SUBS = ['assistentes','ia-codigo','agentes-orquestracao','automacao','ide'];
 const isClient = t => !t.custom && t.s.some(s => CLIENT_SUBS.includes(s)) && t.s.every(s => CLIENT_SUBS.includes(s) || s === 'terminal' || s === 'low-code');
 const mcpBadge = t => isClient(t) ? (t.m ? `<span class="badge mcp2">${T('Cliente MCP','MCP client')}</span>` : '') : t.m === 2 ? `<span class="badge mcp2">${T('MCP oficial','Official MCP')}</span>` : t.m === 1 ? `<span class="badge mcp1">${T('MCP comunidade','Community MCP')}</span>` : '';
@@ -901,14 +923,20 @@ function drawGraph(M){
     .attr('tabindex',0).attr('role','button').attr('aria-label', n => n.t.n);
   ng.append('rect').attr('class','sq').attr('x', n => -n.r).attr('y', n => -n.r).attr('width', n => n.r*2).attr('height', n => n.r*2)
     .style('fill', n => dcol(n.dom));
-  ng.filter(n => n.hub).append('rect').attr('x', n => -n.r-5).attr('y', n => -n.r-5).attr('width', n => n.r*2+10).attr('height', n => n.r*2+10)
-    .style('fill','none').style('stroke','var(--accent)').attr('stroke-width',2);
-  ng.filter(n => n.swap).append('rect').attr('x', n => -n.r-4).attr('y', n => -n.r-4).attr('width', n => n.r*2+8).attr('height', n => n.r*2+8)
-    .style('fill','none').style('stroke','var(--ink)').attr('stroke-dasharray','3 3');
-  ng.filter(n => n.t.m > 0).append('circle').attr('cx', n => n.r).attr('cy', n => -n.r).attr('r',4.5)
-    .style('fill', n => n.t.m === 2 ? 'var(--accent)' : 'var(--surface)').style('stroke','var(--accent)').attr('stroke-width',1.5);
-  ng.append('g').attr('transform', n => { const k = n.r*1.1/24; return `translate(${-12*k},${-12*k}) scale(${k})`; })
-    .attr('fill','none').attr('stroke','#fff').attr('stroke-width',1.9).attr('stroke-linecap','square').attr('pointer-events','none').html(n => catIcon(n.t));
+  // outlines: AI hub (solid accent) and "want to switch" (dashed), both 4px away from the square
+  ng.filter(n => n.hub).append('rect').attr('x', n => -n.r-4.5).attr('y', n => -n.r-4.5).attr('width', n => n.r*2+9).attr('height', n => n.r*2+9)
+    .style('fill','none').style('stroke','var(--accent)').attr('stroke-width',1.5);
+  ng.filter(n => n.swap).append('rect').attr('x', n => -n.r-4.5).attr('y', n => -n.r-4.5).attr('width', n => n.r*2+9).attr('height', n => n.r*2+9)
+    .style('fill','none').style('stroke','var(--ink)').attr('stroke-width',1.2).attr('stroke-dasharray','3 3');
+  // centered category icon: a nested svg with a glyph-centered viewBox and a constant 1.75px stroke
+  ng.append('svg').attr('x', n => -n.r*0.58).attr('y', n => -n.r*0.58).attr('width', n => n.r*1.16).attr('height', n => n.r*1.16)
+    .attr('viewBox', n => iconVB(catKey(n.t))).attr('overflow','visible').attr('pointer-events','none')
+    .attr('fill','none').attr('stroke','#fff').attr('stroke-width',1.75).attr('stroke-linecap','round').attr('stroke-linejoin','round')
+    .html(n => catIcon(n.t)).selectAll('*').attr('vector-effect','non-scaling-stroke');
+  // MCP marker: a small dot just outside the top-right corner, on a background ring so it never merges with the square
+  const mcp = ng.filter(n => n.t.m > 0).append('g').attr('transform', n => `translate(${n.r + 1},${-n.r - 1})`);
+  mcp.append('circle').attr('r', 5.5).style('fill','var(--surface-alt)');
+  mcp.append('circle').attr('r', 3.5).style('fill', n => n.t.m === 2 ? 'var(--accent)' : 'var(--surface-alt)').style('stroke','var(--accent)').attr('stroke-width',1.5);
   ng.append('text').attr('class','nm').attr('text-anchor','middle').attr('y', n => n.r + 15).text(n => n.t.n);
 
   const select = id => { ui.selNode = ui.selNode === id ? null : id; highlight(); renderSide(M); };
@@ -1121,6 +1149,7 @@ document.getElementById('brand').onclick = () => go('intro');
 let rz; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (S.step === 'map' && S.view === 'eco') renderMap(); }, 250); });
 if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', () => {});
 applyLang();
+measureIcons();
 render();
 </script>
 </body>
