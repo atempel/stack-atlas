@@ -5,6 +5,7 @@ All notable changes to Stack Atlas. Dates are in YYYY-MM-DD.
 ## Unreleased
 
 ### Added
+- Link to the source code on GitHub in the header, on the start screen and under the map.
 - Content area (content design, UX writing, content ops) with a new role and four categories: UX writing and microcopy, writing and editing, localization and translation, CMS and content ops. 32 new tools plus 6 existing tools cross-listed (`data/sources/cross-listings.json`).
 - Repository checks (`scripts/check.py`) and a GitHub Actions workflow that runs them on every push and pull request.
 - Issue templates (tool suggestion, MCP correction, bug report), pull request template, code of conduct and security policy.
