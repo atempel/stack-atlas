@@ -71,7 +71,9 @@ p{margin:0}
 .repo:hover{border-color:var(--ink-muted)}
 .repo svg{width:16px;height:16px;flex:none}
 .repo-short{display:none}
-@media (max-width:520px){#repoText{display:none}.repo-short{display:inline}.repo{padding:4px 8px}}
+button.repo{background:none;cursor:pointer}
+.maps-short{display:none}
+@media (max-width:520px){#repoText,#mapsText{display:none}.repo-short,.maps-short{display:inline}.repo{padding:4px 8px}.top-in{gap:8px;padding:10px 12px}.brand-name{display:none}.top-step{display:none}}
 .lang{display:flex;gap:6px;flex:none}
 .lang button{width:32px;height:22px;padding:0;border:1px solid var(--hairline);border-radius:var(--r);background:none;cursor:pointer;opacity:.55;line-height:0;overflow:hidden}
 .lang button:hover{opacity:.85}
@@ -326,6 +328,27 @@ th{font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;
 td .tname{display:flex;align-items:center;gap:8px;font-weight:500}
 td .tile{width:24px;height:24px;font-size:10px}
 
+/* library */
+.lib-bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.lib-bar .input{flex:1;min-width:180px}
+.lib-bar select.input{flex:none;width:auto;min-width:0}
+@media (max-width:520px){.lib-bar #libQ{flex:1 1 100%}.lib-bar select.input{flex:1 1 100%}}
+.lib-msg{min-height:20px}
+.lib-msg.err{border-left:3px solid var(--accent);padding-left:10px;color:var(--ink)}
+.lib-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:12px}
+.mcard{border:1px solid var(--hairline);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:10px;background:var(--surface);min-width:0}
+.mcard.active{border-color:var(--face-left);box-shadow:inset 3px 0 0 var(--face-left)}
+.mcard h3{font-size:22px;line-height:1.25;overflow-wrap:anywhere}
+.mcard-h{display:flex;gap:8px;align-items:flex-start;justify-content:space-between}
+.mnote{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink-muted);font-size:14px;min-height:22px}
+.mroles{font-size:13px;line-height:1.4;color:var(--ink-muted)}
+.mstat{font-size:14px;font-variant-numeric:tabular-nums}
+.strip{display:flex;gap:4px;min-height:12px;flex-wrap:wrap}
+.strip i{display:block;width:12px;height:12px}
+.mact{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:4px}
+.mcard .field{gap:4px}
+.mcard .field label{font-size:13px}
+
 /* dialog + toast */
 .scrim{position:fixed;inset:0;background:rgba(11,7,16,.55);z-index:50;display:grid;place-items:center;padding:16px}
 .dialog{background:var(--surface);border:1px solid var(--hairline);max-width:420px;width:100%;padding:24px;display:flex;flex-direction:column;gap:16px}
@@ -350,6 +373,7 @@ td .tile{width:24px;height:24px;font-size:10px}
         <span class="brand-name" id="brandName"></span>
       </button>
       <div class="top-step"><span class="label" id="stepLabel"></span></div>
+      <button type="button" class="repo" id="mapsLink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13"/><path d="M16 8V3H3v13h5"/></svg><span id="mapsText">My maps</span><span class="maps-short" id="mapsShort" aria-hidden="true">Maps</span></button>
       <a class="repo" id="repoLink" href="__REPO_URL__" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg><span id="repoText">GitHub</span><span class="repo-short" aria-hidden="true">GitHub</span></a>
       <div class="lang" role="group" id="lang" aria-label="Language">
         <button type="button" id="langEn" aria-label="English" aria-pressed="false" title="English"><svg viewBox="0 0 32 22" aria-hidden="true" preserveAspectRatio="none"><rect width="32" height="22" fill="#fff"/><g fill="#B22234"><rect y="0" width="32" height="3.14"/><rect y="6.29" width="32" height="3.14"/><rect y="12.57" width="32" height="3.14"/><rect y="18.86" width="32" height="3.14"/></g><rect width="14" height="12.57" fill="#3C3B6E"/><g fill="#fff"><circle cx="3" cy="2.8" r=".9"/><circle cx="7" cy="2.8" r=".9"/><circle cx="11" cy="2.8" r=".9"/><circle cx="5" cy="6.3" r=".9"/><circle cx="9" cy="6.3" r=".9"/><circle cx="3" cy="9.8" r=".9"/><circle cx="7" cy="9.8" r=".9"/><circle cx="11" cy="9.8" r=".9"/></g></svg></button>
@@ -538,29 +562,117 @@ const CAT_ICONS = {
 const HUB_SUBS = ['assistentes','ia-codigo','agentes-orquestracao','automacao'];
 
 /* ---------- state ---------- */
-const KEY = 'stack-atlas:v1';
+const KEY = 'stack-atlas:v1';           // legacy single-map key, migrated into the library
 const OLD_KEY = 'wi-mapa-ferramentas-v1';
+const LIB_KEY = 'stack-atlas:maps:v1';  // library of maps: { v, active, maps:{ id:{ id, name, note, createdAt, updatedAt, state } } }
 const blank = () => ({step:'intro', name:'', ctx:'', roles:[], sel:{}, custom:{}, det:{}, links:{}, extraPairs:[], hubs:null, ai:{}, view:'eco'});
-let S = blank();
-try { const raw = localStorage.getItem(KEY) || localStorage.getItem(OLD_KEY); if (raw) S = Object.assign(blank(), JSON.parse(raw)); } catch(e) {}
-const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); localStorage.removeItem(OLD_KEY); } catch(e) {} };
-// saved-data migration: context becomes an id and uses become indexes (language-independent)
 const CTX_OLD = {'Empresa':'company','Consultoria / agência':'agency','Freelance':'freelance','Projetos pessoais':'personal','Estudo':'study'};
-(function migrate(){
-  S.view = ({cycle:'flow', ins:'diag'})[S.view] || S.view;
-  if (!['eco','areas','ai','flow','diag','list'].includes(S.view)) S.view = 'eco';
-  if (typeof S.ctx !== 'string') S.ctx = '';
-  if (CTX_OLD[S.ctx]) S.ctx = CTX_OLD[S.ctx];
-  else if (!Object.values(CTX_OLD).includes(S.ctx)) S.ctx = '';
-  Object.keys(S.det || {}).forEach(id => {
-    const d = S.det[id]; if (!d || !Array.isArray(d.u)) return;
+const isObj = x => !!x && typeof x === 'object' && !Array.isArray(x);
+const isDate = x => typeof x === 'string' && !isNaN(Date.parse(x));
+const strArr = x => Array.isArray(x) ? x.filter(v => typeof v === 'string') : [];
+// Turns any saved or imported object into a safe state: only known keys, right types, old formats migrated.
+function normalizeState(raw){
+  const o = blank(); if (!isObj(raw)) return o;
+  const has = k => Object.prototype.hasOwnProperty.call(raw, k);
+  Object.keys(o).concat(['demo','last']).forEach(k => { if (has(k)) o[k] = raw[k]; });
+  if (typeof o.step !== 'string') o.step = 'intro';
+  o.name = typeof o.name === 'string' ? o.name.slice(0, 60) : '';
+  if (typeof o.ctx !== 'string') o.ctx = '';
+  if (CTX_OLD[o.ctx]) o.ctx = CTX_OLD[o.ctx];
+  else if (!Object.values(CTX_OLD).includes(o.ctx)) o.ctx = '';
+  o.roles = strArr(o.roles).filter((r, i, a) => ROLES.some(x => x.id === r) && a.indexOf(r) === i);
+  ['sel','links','ai','det'].forEach(k => { if (!isObj(o[k])) o[k] = {}; });
+  const cu = {};
+  if (isObj(o.custom)) Object.keys(o.custom).forEach(id => { const t = o.custom[id];
+    if (!isObj(t) || typeof t.n !== 'string' || !t.n) return;
+    const s = strArr(t.s).filter(x => SUBS[x]); if (!s.length) return;
+    cu[id] = {id, n:t.n.slice(0, 40), s, d:'', st:[], u:[], m:0, ai:0, i:[], p:0, custom:1}; });
+  o.custom = cu;
+  o.extraPairs = strArr(o.extraPairs);
+  o.hubs = Array.isArray(o.hubs) ? strArr(o.hubs) : null;
+  if (typeof o.view !== 'string') o.view = 'eco';
+  o.view = ({cycle:'flow', ins:'diag'})[o.view] || o.view;
+  if (!['eco','areas','ai','flow','diag','list'].includes(o.view)) o.view = 'eco';
+  if (typeof o.last !== 'string') delete o.last;
+  Object.keys(o.det).forEach(id => {
+    const d = o.det[id]; if (!isObj(d)) { delete o.det[id]; return; }
+    d.f = typeof d.f === 'string' ? d.f : ''; d.feel = typeof d.feel === 'string' ? d.feel : '';
+    d.st = strArr(d.st);
     const base = (BY_ID[id] && BY_ID[id].u) || [];
     const out = [];
-    d.u.forEach(x => { const i = typeof x === 'number' ? x : base.indexOf(x); if (Number.isInteger(i) && i >= 0 && i < base.length && !out.includes(i)) out.push(i); });
+    (Array.isArray(d.u) ? d.u : []).forEach(x => { const i = typeof x === 'number' ? x : base.indexOf(x); if (Number.isInteger(i) && i >= 0 && i < base.length && !out.includes(i)) out.push(i); });
     d.u = out;
   });
+  return o;
+}
+const nowIso = () => new Date().toISOString();
+const newId = () => {
+  let id = '';
+  try { const a = new Uint8Array(6); crypto.getRandomValues(a); id = Array.from(a, b => b.toString(36).padStart(2, '0')).join('').slice(0, 10); } catch(e) {}
+  return id || Math.random().toString(36).slice(2, 12).padEnd(8, '0');
+};
+const freshId = () => { let id; do { id = newId(); } while (LIB.maps[id]); return id; };
+let LIB = {v:1, active:'', maps:{}};
+let storeOK = true;
+function readLib(){
+  try {
+    const raw = localStorage.getItem(LIB_KEY); if (!raw) return null;
+    const p = JSON.parse(raw);
+    if (!isObj(p) || p.v !== 1 || !isObj(p.maps)) return null;
+    const lib = {v:1, active:'', maps:{}};
+    Object.keys(p.maps).forEach(id => { const r = p.maps[id];
+      if (!/^[a-z0-9]{4,16}$/.test(id) || !isObj(r)) return;
+      const st = normalizeState(r.state);
+      lib.maps[id] = {id, name:typeof r.name === 'string' ? r.name.slice(0, 60) : '', note:typeof r.note === 'string' ? r.note.slice(0, 120) : '',
+        createdAt:isDate(r.createdAt) ? r.createdAt : nowIso(), updatedAt:isDate(r.updatedAt) ? r.updatedAt : nowIso(), state:st}; });
+    const ids = Object.keys(lib.maps);
+    lib.active = lib.maps[p.active] ? p.active : (ids.sort((a, b) => lib.maps[b].updatedAt.localeCompare(lib.maps[a].updatedAt))[0] || '');
+    return lib;
+  } catch(e) { return null; }
+}
+function persistLib(){
+  try { localStorage.setItem(LIB_KEY, JSON.stringify(LIB)); storeOK = true; return true; }
+  catch(e) { storeOK = false; return false; }
+}
+const defName = first => first ? T('Meu primeiro mapa','My first map') : T('Novo mapa','New map');
+const mapCount = () => Object.keys(LIB.maps).length;
+const mapName = r => r.name || T('Mapa sem nome','Untitled map');
+function uniqueName(base){
+  const taken = new Set(Object.values(LIB.maps).map(r => r.name));
+  if (!taken.has(base)) return base;
+  let n = 2; while (taken.has(`${base} (${n})`)) n++;
+  return `${base} (${n})`;
+}
+function createMap(st, name, note, dates){
+  const id = freshId(), now = nowIso();
+  st.name = name;
+  LIB.maps[id] = {id, name, note:note || '', createdAt:(dates && dates.createdAt) || now, updatedAt:(dates && dates.updatedAt) || now, state:st};
+  return LIB.maps[id];
+}
+let S = blank();
+(function init(){
+  const lib = readLib();
+  if (lib) { LIB = lib; if (LIB.maps[LIB.active]) S = LIB.maps[LIB.active].state; return; }
+  // migration: the single map of older versions becomes the first map of the library
+  let legacy = null;
+  try { const raw = localStorage.getItem(KEY) || localStorage.getItem(OLD_KEY); if (raw) legacy = JSON.parse(raw); } catch(e) {}
+  if (isObj(legacy)) {
+    S = normalizeState(legacy);
+    const rec = createMap(S, S.name || defName(true), '');
+    LIB.active = rec.id;
+    if (persistLib()) { try { localStorage.removeItem(KEY); localStorage.removeItem(OLD_KEY); } catch(e) {} }
+  }
 })();
-const ui = {q:'', onlyMcp:false, selNode:null, showAll:false, showPotential:false, showAI:false};
+const save = () => {
+  let rec = LIB.maps[LIB.active];
+  if (!rec) {
+    if (!S.roles.length && !Object.keys(S.sel).length && !S.name && !S.demo) return;
+    rec = createMap(S, S.name || defName(!mapCount()), ''); LIB.active = rec.id; S.name = rec.name;
+  }
+  rec.state = S; rec.name = S.name; rec.updatedAt = nowIso();
+  persistLib();
+};
+const ui = {q:'', onlyMcp:false, selNode:null, showAll:false, showPotential:false, showAI:false, lib:false, libQ:'', libSort:'edited', editId:null, libMsg:'', libErr:false};
 
 const tool = id => BY_ID[id] || S.custom[id];
 const domOf = t => SUBS[t.s[0]] ? SUBS[t.s[0]].d : 'dev';
@@ -616,7 +728,7 @@ function steps(){
   out.push({k:'map'});
   return out;
 }
-function go(k){ S.step = k; if (k !== 'intro' && k !== 'map') S.last = k; ui.q=''; ui.onlyMcp=false; save(); render(); window.scrollTo({top:0}); }
+function go(k){ ui.lib = false; ui.editId = null; S.step = k; if (k !== 'intro' && k !== 'map') S.last = k; ui.q=''; ui.onlyMcp=false; save(); render(); window.scrollTo({top:0}); }
 function move(dir){
   const st = steps(); let i = st.findIndex(x => x.k === S.step); if (i < 0) i = 0;
   const n = st[Math.max(0, Math.min(st.length-1, i+dir))]; go(n.k);
@@ -625,6 +737,7 @@ function move(dir){
 /* ---------- render ---------- */
 const $main = document.getElementById('main');
 function render(){
+  if (ui.lib) { renderLibrary(); return; }
   const st = steps();
   let i = st.findIndex(x => x.k === S.step);
   if (i < 0) { S.step = 'intro'; i = 0; }
@@ -657,6 +770,7 @@ function render(){
 function renderIntro(){
   const n = CATALOG.length, m = CATALOG.filter(t => t.m > 0).length;
   const has = selected().length > 0;
+  const rec = LIB.maps[LIB.active], many = mapCount() > 0;
   $main.innerHTML = `<div class="wrap" style="padding-bottom:48px"><div class="intro">
     <div class="stack">
       <span class="label">${T('Questionário guiado · 8 a 15 minutos','Guided questionnaire · 8 to 15 minutes')}</span>
@@ -668,16 +782,18 @@ function renderIntro(){
         <div><b>${m}</b><span class="caption">${T('com suporte a MCP','with MCP support')}</span></div>
       </div>
       <div class="row">
-        <button class="btn btn-primary" id="start">${has ? T('Continuar de onde parei','Pick up where I left off') : T('Começar','Start')}</button>
-        ${has ? `<button class="btn" id="toMap">${T('Ver meu mapa','See my map')}</button>` : `<button class="btn" id="demo">${T('Ver um mapa de exemplo','See an example map')}</button>`}
+        <button class="btn btn-primary" id="start" style="max-width:100%">${many && rec ? `<span style="overflow:hidden;text-overflow:ellipsis">${T('Continuar','Continue')} “${esc(mapName(rec))}”</span>` : has ? T('Continuar de onde parei','Pick up where I left off') : T('Começar','Start')}</button>
+        ${has ? `<button class="btn" id="toMap">${T('Ver meu mapa','See my map')}</button>` : many ? '' : `<button class="btn" id="demo">${T('Ver um mapa de exemplo','See an example map')}</button>`}
+        ${many ? `<button class="btn" id="toLib">${T('Meus mapas','My maps')}</button>` : ''}
       </div>
       <p class="caption">${T('Projeto open source, licença MIT:','Open source, MIT license:')} <a href="__REPO_URL__" target="_blank" rel="noopener">${T('veja o código e contribua no GitHub','see the code and contribute on GitHub')}</a>.</p>
-      <p class="caption">${T('As respostas ficam só neste navegador.','Answers stay in this browser only.')} <a href="__REPO_URL__/blob/main/${T('PRIVACY.pt-BR.md','PRIVACY.md')}" target="_blank" rel="noopener">${T('Como funciona a privacidade','How privacy works')}</a>. ${T('Status de MCP pesquisado em novembro e conferido em dezembro de 2026; confira antes de decidir integrações.','MCP status researched in November and checked in December 2026; verify before deciding on integrations.')}</p>
+      <p class="caption">${T('Os mapas ficam só neste navegador.','Maps stay in this browser only.')} <a href="__REPO_URL__/blob/main/${T('PRIVACY.pt-BR.md','PRIVACY.md')}" target="_blank" rel="noopener">${T('Como funciona a privacidade','How privacy works')}</a>. ${T('Status de MCP pesquisado em novembro e conferido em dezembro de 2026; confira antes de decidir integrações.','MCP status researched in November and checked in December 2026; verify before deciding on integrations.')}</p>
     </div>
     <div class="intro-art" aria-hidden="true">${introArt()}</div>
   </div></div>`;
-  document.getElementById('start').onclick = () => go(has && S.last ? S.last : 'perfil');
+  document.getElementById('start').onclick = () => { if (!many) startNewMap(); else go(has && S.last ? S.last : 'perfil'); };
   const d = document.getElementById('demo'); if (d) d.onclick = loadDemo;
+  const tl = document.getElementById('toLib'); if (tl) tl.onclick = showLibrary;
   const tm = document.getElementById('toMap'); if (tm) tm.onclick = () => go('map');
 }
 function introArt(){
@@ -915,10 +1031,11 @@ function renderMap(){
     <div class="map-head">
       <div class="stack" style="gap:8px"><span class="label">${S.roles.map(r => ROLES.find(x => x.id===r).l).join(' · ')}${S.ctx ? ' · ' + esc(ctxLabel(S.ctx)) : ''}</span><h1 style="font-size:clamp(32px,5vw,48px)">${title}</h1></div>
       <div class="row">
+        <button class="btn btn-sm" id="switchMap">${T('Trocar de mapa','Switch map')}</button>
         <button class="btn btn-sm" id="edit">${T('Editar respostas','Edit answers')}</button>
         <button class="btn btn-sm" id="copyMd">${T('Copiar resumo','Copy summary')}</button>
         <button class="btn btn-sm" id="copyJson">${T('Copiar dados (JSON)','Copy data (JSON)')}</button>
-        <button class="btn btn-sm btn-ghost" id="reset">${T('Recomeçar','Start over')}</button>
+        <button class="btn btn-sm btn-ghost" id="reset">${T('Limpar este mapa','Clear this map')}</button>
       </div>
     </div>
     <div class="stats">
@@ -939,6 +1056,7 @@ function renderMap(){
   document.getElementById('copyMd').onclick = () => copy(summaryMd(M), T('Resumo copiado','Summary copied'));
   document.getElementById('copyJson').onclick = () => copy(JSON.stringify(exportJson(M), null, 2), T('Dados copiados','Data copied'));
   document.getElementById('reset').onclick = confirmReset;
+  document.getElementById('switchMap').onclick = showLibrary;
   drawView(M);
 }
 function drawView(M){
@@ -1347,6 +1465,9 @@ function neighbors(M, id){
 function renderSide(M){
   const side = document.getElementById('side'); if (!side) return;
   const id = ui.selNode;
+  // On phones the panel sits below the map: bring it into view when a new tool is selected.
+  if (id && window.innerWidth < 900 && ui.sideFor !== id) { ui.sideFor = id; requestAnimationFrame(() => side.scrollIntoView({behavior: reduce() ? 'auto' : 'smooth', block: 'start'})); }
+  if (!id) ui.sideFor = null;
   if (!id || !tool(id)) {
     const top = M.ids.slice().sort((a,b) => neighbors(M,b).length - neighbors(M,a).length).slice(0,6);
     side.innerHTML = `<div class="kv"><span class="label">${T('Como ler','How to read')}</span><p class="side-empty">${(HELP[S.view] || HELP.eco)()}</p></div>
@@ -1457,20 +1578,32 @@ async function copy(text, msg){
   }
 }
 function toast(m){ const t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role','status'); t.textContent = m; document.body.appendChild(t); setTimeout(() => t.remove(), 2200); }
+function dialog({title, body, yes, onYes, focusYes}){
+  const prev = document.activeElement;
+  const sc = document.createElement('div'); sc.className = 'scrim';
+  sc.innerHTML = `<div class="dialog" role="dialog" aria-modal="true" aria-labelledby="dt"><h3 id="dt">${esc(title)}</h3><p class="muted" style="font-size:15px">${esc(body)}</p>
+    <div class="row" style="justify-content:flex-end"><button class="btn" id="no">${T('Cancelar','Cancel')}</button><button class="btn btn-primary" id="yes">${esc(yes)}</button></div></div>`;
+  document.body.appendChild(sc);
+  const close = () => { sc.remove(); document.removeEventListener('keydown', onKey, true); if (prev && prev.isConnected) prev.focus(); };
+  const onKey = e => { if (e.key === 'Escape') { e.stopPropagation(); close(); } };
+  document.addEventListener('keydown', onKey, true);
+  sc.addEventListener('click', e => { if (e.target === sc) close(); });
+  sc.querySelector('#no').onclick = close;
+  sc.querySelector('#yes').onclick = () => { sc.remove(); document.removeEventListener('keydown', onKey, true); onYes(); };
+  sc.querySelector(focusYes ? '#yes' : '#no').focus();
+}
 function confirmReset(){
-  const s = document.createElement('div'); s.className = 'scrim';
-  s.innerHTML = `<div class="dialog" role="dialog" aria-modal="true" aria-labelledby="dt"><h3 id="dt">${T('Apagar todas as respostas?','Erase all answers?')}</h3><p class="muted" style="font-size:15px">${T('O mapa e as respostas salvas neste navegador serão apagados. Copie o resumo antes se quiser guardar.','The map and the answers saved in this browser will be erased. Copy the summary first if you want to keep it.')}</p>
-    <div class="row" style="justify-content:flex-end"><button class="btn" id="no">${T('Cancelar','Cancel')}</button><button class="btn btn-primary" id="yes">${T('Apagar e recomeçar','Erase and start over')}</button></div></div>`;
-  document.body.appendChild(s);
-  s.querySelector('#no').onclick = () => s.remove();
-  s.querySelector('#yes').onclick = () => { s.remove(); S = blank(); save(); render(); };
-  s.querySelector('#yes').focus();
+  dialog({title:T('Limpar este mapa?','Clear this map?'),
+    body:T('As respostas deste mapa serão apagadas. O mapa, o nome e os outros mapas continuam. Para remover o mapa inteiro, use Meus mapas.','The answers in this map will be erased. The map, its name and your other maps stay. To remove the whole map, use My maps.'),
+    yes:T('Limpar mapa','Clear map'), focusYes:true,
+    onYes:() => { const nm = S.name; S = blank(); S.name = nm; save(); render(); }});
 }
 
 /* ---------- demo ---------- */
-function loadDemo(){
+function buildDemo(){
+  const keep = S;
   S = blank();
-  Object.assign(S, {demo:true, ctx:'company', roles:['design','designops','dev','ia'], view:'eco'});
+  Object.assign(S, {demo:true, name:T('Exemplo: designer que programa','Example: designer who codes'), ctx:'company', roles:['design','designops','dev','ia'], view:'eco'});
   const pick = {
     'figma':['d',[0,1],'love'], 'figjam':['w',[],'ok'], 'notion':['d',[],'love'], 'slack':['d',[],'ok'],
     'google-meet':['d',[],'ok'], 'jira':['d',[],'swap'], 'claude':['d',[],'love'], 'chatgpt':['w',[],'ok'], 'claude-code':['d',[],'love'],
@@ -1481,7 +1614,190 @@ function loadDemo(){
   candidatePairs().forEach(([k], i) => S.links[k] = ['auto','auto','manual','auto','none'][i % 5]);
   S.hubs = ['claude','claude-code'].filter(id => S.sel[id]);
   ['figma','notion','github','supabase','vercel','jira','slack'].forEach((id,i) => { if (S.sel[id]) S.ai[id] = BY_ID[id].m ? (i % 3 === 2 ? 'want' : 'mcp') : 'native'; });
-  save(); go('map');
+  const d = S; S = keep; return d;
+}
+function loadDemo(){ const st = buildDemo(); const rec = createMap(st, uniqueName(st.name), ''); LIB.active = rec.id; S = st; st.step = 'map'; save(); go('map'); }
+
+/* ---------- library ---------- */
+const MAX_IMPORT = 2 * 1024 * 1024;
+function startNewMap(){
+  const st = blank(), rec = createMap(st, uniqueName(defName(!mapCount())), '');
+  LIB.active = rec.id; S = st; save(); go('perfil');
+}
+function showLibrary(){ ui.lib = true; ui.editId = null; render(); window.scrollTo({top:0}); }
+function openMap(id){
+  const rec = LIB.maps[id]; if (!rec) return;
+  LIB.active = id; S = rec.state; ui.lib = false; ui.editId = null;
+  S.step = selected().length ? 'map' : (S.last || 'perfil');
+  persistLib(); render(); window.scrollTo({top:0});
+}
+function setLibMsg(msg, err){
+  ui.libMsg = msg; ui.libErr = !!err;
+  const el = document.getElementById('libStatus'); if (!el) return;
+  el.textContent = msg; el.classList.toggle('err', !!err);
+}
+function statsOf(st){
+  const keep = S; S = st;
+  try {
+    const M = model(), doms = [];
+    M.ids.forEach(id => { const d = domOf(tool(id)); if (!doms.includes(d)) doms.push(d); });
+    return {tools:M.ids.length, areas:Object.keys(DOMAINS).filter(d => doms.includes(d)),
+      conns:M.edges.filter(e => e.k === 'active' || e.k === 'ai' || e.k === 'ai-native').length};
+  } catch(e) { return {tools:0, areas:[], conns:0}; }
+  finally { S = keep; }
+}
+function whenText(iso){
+  const d = new Date(iso); if (isNaN(d)) return '';
+  const diff = (Date.now() - d.getTime()) / 1000, lc = LANG === 'en' ? 'en' : 'pt-BR';
+  try {
+    const rtf = new Intl.RelativeTimeFormat(lc, {numeric:'auto'});
+    if (diff < 60) return T('Editado agora há pouco','Edited just now');
+    if (diff < 3600) return T('Editado ','Edited ') + rtf.format(-Math.floor(diff / 60), 'minute');
+    if (diff < 86400) return T('Editado ','Edited ') + rtf.format(-Math.floor(diff / 3600), 'hour');
+    if (diff < 7 * 86400) return T('Editado ','Edited ') + rtf.format(-Math.floor(diff / 86400), 'day');
+    return T('Editado em ','Edited on ') + d.toLocaleDateString(lc, {day:'numeric', month:'short', year:'numeric'});
+  } catch(e) { return T('Editado em ','Edited on ') + d.toISOString().slice(0, 10); }
+}
+function rolesText(st){ return st.roles.map(r => ROLES.find(x => x.id === r).l).join(' · '); }
+function renderLibrary(){
+  document.getElementById('bar').style.width = '0';
+  document.getElementById('nav').hidden = true;
+  document.getElementById('stepLabel').textContent = '';
+  $main.innerHTML = `<div class="wide stack" style="padding-bottom:64px">
+    <div class="q-head"><span class="label">${T('Biblioteca','Library')}</span><h2 id="libTitle" tabindex="-1">${T('Meus mapas','My maps')}</h2>
+      <p class="muted">${T('Os mapas ficam salvos só neste navegador. Exporte um arquivo para fazer backup ou levar para outro lugar.','Maps are saved only in this browser. Export a file to back up or move them.')}</p></div>
+    <div class="lib-bar">
+      <button class="btn btn-primary" id="libNew">${T('Novo mapa','New map')}</button>
+      <button class="btn" id="libDemo">${T('Começar pelo exemplo','Start from the example')}</button>
+      <button class="btn" id="libImport">${T('Importar arquivo','Import file')}</button>
+      <input type="file" id="libFile" accept="application/json,.json" hidden aria-label="${T('Arquivo de mapa (JSON)','Map file (JSON)')}">
+    </div>
+    <div class="lib-bar">
+      <input class="input" id="libQ" type="search" placeholder="${T('Buscar por nome, nota ou papel','Search by name, note or role')}" aria-label="${T('Buscar mapas','Search maps')}" value="${esc(ui.libQ)}">
+      <label class="sr" for="libSort">${T('Ordenar','Sort')}</label>
+      <select class="input" id="libSort"><option value="edited" ${ui.libSort === 'edited' ? 'selected' : ''}>${T('Última edição','Last edited')}</option><option value="name" ${ui.libSort === 'name' ? 'selected' : ''}>${T('Nome','Name')}</option></select>
+    </div>
+    <p class="caption lib-msg ${ui.libErr ? 'err' : ''}" id="libStatus" role="status" aria-live="polite">${esc(ui.libMsg)}</p>
+    ${storeOK ? '' : `<p class="empty-note" role="alert">${T('Este navegador não deixou salvar os mapas. Eles ficam só nesta aba até você fechá-la. Exporte um arquivo para não perder.','This browser did not allow saving maps. They stay in this tab only until you close it. Export a file so you do not lose them.')}</p>`}
+    <div class="lib-grid" id="libGrid"></div>
+  </div>`;
+  document.getElementById('libNew').onclick = startNewMap;
+  document.getElementById('libDemo').onclick = loadDemo;
+  const file = document.getElementById('libFile');
+  document.getElementById('libImport').onclick = () => file.click();
+  file.onchange = () => { const f = file.files && file.files[0]; if (f) importFile(f); file.value = ''; };
+  document.getElementById('libQ').oninput = e => { ui.libQ = e.target.value; renderGrid(); };
+  document.getElementById('libSort').onchange = e => { ui.libSort = e.target.value; renderGrid(); };
+  const g = document.getElementById('libGrid');
+  g.onclick = e => { const b = e.target.closest('button[data-act]'); if (b) libAction(b.dataset.act, b.dataset.id); };
+  g.onsubmit = e => { e.preventDefault(); saveRename(e.target.dataset.id); };
+  g.onkeydown = e => { if (e.key === 'Escape' && ui.editId) { const id = ui.editId; ui.editId = null; renderGrid(); focusAct('rename', id); } };
+  renderGrid();
+}
+function focusAct(act, id){ const b = document.querySelector(`button[data-act="${act}"][data-id="${id}"]`); if (b) b.focus(); }
+function renderGrid(){
+  const g = document.getElementById('libGrid'); if (!g) return;
+  const q = ui.libQ.trim().toLowerCase();
+  let list = Object.values(LIB.maps);
+  if (q) list = list.filter(r => (mapName(r) + ' ' + r.note + ' ' + rolesText(r.state)).toLowerCase().includes(q));
+  const lc = LANG === 'en' ? 'en' : 'pt';
+  list.sort(ui.libSort === 'name' ? (a, b) => mapName(a).localeCompare(mapName(b), lc) : (a, b) => b.updatedAt.localeCompare(a.updatedAt));
+  if (!list.length) {
+    g.innerHTML = `<p class="empty-note" style="grid-column:1/-1">${mapCount() ? T('Nenhum mapa com essa busca.','No maps match this search.') : T('Você ainda não tem mapas. Crie um novo, comece pelo exemplo ou importe um arquivo.','You have no maps yet. Create a new one, start from the example or import a file.')}</p>`;
+    return;
+  }
+  g.innerHTML = list.map(cardHTML).join('');
+  if (ui.editId) { const n = document.getElementById('rn'); if (n) { n.focus(); n.select(); } }
+}
+function cardHTML(r){
+  const act = r.id === LIB.active, nm = esc(mapName(r));
+  if (ui.editId === r.id) return `<form class="mcard ${act ? 'active' : ''}" data-id="${r.id}">
+    <div class="field"><label for="rn">${T('Nome','Name')}</label><input class="input" id="rn" maxlength="60" value="${esc(r.name)}"></div>
+    <div class="field"><label for="rnote">${T('Nota (opcional)','Note (optional)')}</label><input class="input" id="rnote" maxlength="120" value="${esc(r.note)}" placeholder="${T('Ex.: ferramentas do projeto X','E.g. tools for project X')}"></div>
+    <div class="mact"><button type="submit" class="btn btn-primary btn-sm">${T('Salvar','Save')}</button><button type="button" class="btn btn-sm" data-act="cancel" data-id="${r.id}">${T('Cancelar','Cancel')}</button></div>
+  </form>`;
+  const st = statsOf(r.state), roles = rolesText(r.state);
+  const b = (a, label, aria, cls = '') => `<button type="button" class="btn btn-sm ${cls}" data-act="${a}" data-id="${r.id}" aria-label="${esc(aria)} “${esc(mapName(r))}”">${label}</button>`;
+  return `<article class="mcard ${act ? 'active' : ''}" aria-label="${nm}">
+    <div class="mcard-h"><h3>${nm}</h3>${act ? `<span class="badge">${T('Ativo','Active')}</span>` : ''}</div>
+    <div class="mnote" title="${esc(r.note)}">${esc(r.note)}</div>
+    <div class="mroles">${roles ? esc(roles) : T('Sem papéis escolhidos ainda','No roles chosen yet')}</div>
+    <div class="mstat">${T(`${st.tools} ferramentas · ${st.areas.length} áreas · ${st.conns} conexões`, `${st.tools} tools · ${st.areas.length} areas · ${st.conns} connections`)}</div>
+    <div class="strip" aria-hidden="true">${st.areas.map(d => `<i style="background:${dcol(d)}"></i>`).join('')}</div>
+    <div class="caption">${esc(whenText(r.updatedAt))}</div>
+    <div class="mact">${b('open', T('Abrir','Open'), T('Abrir','Open'), 'btn-primary')}${b('rename', T('Renomear','Rename'), T('Renomear','Rename'))}${b('dup', T('Duplicar','Duplicate'), T('Duplicar','Duplicate'))}${b('export', T('Exportar','Export'), T('Exportar','Export'))}${b('del', T('Excluir','Delete'), T('Excluir','Delete'))}</div>
+  </article>`;
+}
+function libAction(a, id){
+  const r = LIB.maps[id]; if (!r) return;
+  if (a === 'open') openMap(id);
+  else if (a === 'rename') { ui.editId = id; renderGrid(); }
+  else if (a === 'cancel') { ui.editId = null; renderGrid(); focusAct('rename', id); }
+  else if (a === 'dup') duplicateMap(id);
+  else if (a === 'export') exportMap(id);
+  else if (a === 'del') confirmDelete(id);
+}
+function saveRename(id){
+  const r = LIB.maps[id]; if (!r) return;
+  const name = document.getElementById('rn').value.trim().slice(0, 60), note = document.getElementById('rnote').value.trim().slice(0, 120);
+  if (!name) { setLibMsg(T('Dê um nome ao mapa.','Give the map a name.'), true); document.getElementById('rn').focus(); return; }
+  r.name = name; r.note = note; r.state.name = name; r.updatedAt = nowIso();
+  persistLib(); ui.editId = null; renderGrid(); focusAct('rename', id);
+  setLibMsg(T(`Mapa renomeado para “${name}”.`, `Map renamed to “${name}”.`), false);
+}
+function duplicateMap(id){
+  const r = LIB.maps[id]; if (!r) return;
+  const st = normalizeState(JSON.parse(JSON.stringify(r.state)));
+  const c = createMap(st, uniqueName(r.name || defName(false)), r.note);
+  persistLib(); renderGrid();
+  setLibMsg(T(`Duplicado como “${c.name}”.`, `Duplicated as “${c.name}”.`), false);
+}
+function confirmDelete(id){
+  const r = LIB.maps[id]; if (!r) return;
+  dialog({title:T(`Excluir “${mapName(r)}”?`, `Delete “${mapName(r)}”?`),
+    body:T('O mapa será removido deste navegador. Exporte um arquivo antes se quiser guardar uma cópia.','This map will be removed from this browser. Export a file first if you want to keep a copy.'),
+    yes:T('Excluir mapa','Delete map'),
+    onYes:() => {
+      const nm = mapName(r); delete LIB.maps[id];
+      if (LIB.active === id) {
+        const next = Object.values(LIB.maps).sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))[0];
+        LIB.active = next ? next.id : ''; S = next ? next.state : blank();
+      }
+      persistLib(); renderGrid(); setLibMsg(T(`Mapa “${nm}” excluído.`, `Map “${nm}” deleted.`), false);
+      const t = document.getElementById('libTitle'); if (t) t.focus();
+    }});
+}
+function slug(s){
+  const x = String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 40).replace(/-+$/, '');
+  return x || 'map';
+}
+function exportMap(id){
+  const r = LIB.maps[id]; if (!r) return;
+  const data = {app:'stack-atlas', format:1, exportedAt:nowIso(), map:{name:r.name, note:r.note, createdAt:r.createdAt, updatedAt:r.updatedAt, state:r.state}};
+  try {
+    const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], {type:'application/json'}));
+    const a = document.createElement('a'); a.href = url; a.download = `stack-atlas-${slug(r.name)}.json`; a.hidden = true;
+    document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+    setLibMsg(T(`Arquivo de “${mapName(r)}” baixado.`, `File for “${mapName(r)}” downloaded.`), false);
+  } catch(e) { setLibMsg(T('Não consegui gerar o arquivo neste navegador.','Could not create the file in this browser.'), true); }
+}
+function importFile(f){
+  const fail = (pt, en) => setLibMsg(T(pt, en), true);
+  if (f.size > MAX_IMPORT) return fail('Arquivo grande demais. O limite é 2 MB.', 'File too large. The limit is 2 MB.');
+  const rd = new FileReader();
+  rd.onerror = () => fail('Não consegui ler o arquivo.', 'Could not read the file.');
+  rd.onload = () => {
+    let d;
+    try { d = JSON.parse(String(rd.result)); } catch(e) { return fail('Este arquivo não é um JSON válido.', 'This file is not valid JSON.'); }
+    if (!isObj(d) || d.app !== 'stack-atlas' || !isObj(d.map) || !isObj(d.map.state)) return fail('Este arquivo não é uma exportação de mapa do Stack Atlas.', 'This file is not a Stack Atlas map export.');
+    if (d.format !== 1) return fail('Este arquivo vem de uma versão mais nova ou desconhecida do Stack Atlas.', 'This file comes from a newer or unknown version of Stack Atlas.');
+    const m = d.map, st = normalizeState(m.state);
+    const base = (typeof m.name === 'string' && m.name.trim() ? m.name.trim() : T('Mapa importado','Imported map')).slice(0, 60);
+    const rec = createMap(st, uniqueName(base), typeof m.note === 'string' ? m.note.slice(0, 120) : '', {createdAt:isDate(m.createdAt) ? m.createdAt : null});
+    persistLib(); renderGrid();
+    setLibMsg(T(`Mapa “${rec.name}” importado como um novo mapa.`, `Map “${rec.name}” imported as a new map.`), false);
+  };
+  rd.readAsText(f);
 }
 
 /* ---------- global events ---------- */
@@ -1493,6 +1809,9 @@ function applyLang(){
   document.getElementById('brand').setAttribute('aria-label', T('Voltar ao início','Back to start'));
   document.getElementById('back').textContent = T('Voltar','Back');
   document.getElementById('lang').setAttribute('aria-label', T('Idioma','Language'));
+  document.getElementById('mapsText').textContent = T('Meus mapas','My maps');
+  document.getElementById('mapsShort').textContent = T('Mapas','Maps');
+  document.getElementById('mapsLink').setAttribute('aria-label', T('Meus mapas','My maps'));
   document.getElementById('repoText').textContent = T('Código no GitHub','Code on GitHub');
   document.getElementById('repoLink').setAttribute('aria-label', T('Código-fonte no GitHub (abre em nova aba)','Source code on GitHub (opens in a new tab)'));
   document.getElementById('langEn').setAttribute('aria-pressed', LANG === 'en');
@@ -1508,7 +1827,8 @@ document.getElementById('langPt').onclick = () => setLang('pt');
 document.getElementById('back').onclick = () => move(-1);
 document.getElementById('next').onclick = () => move(1);
 document.getElementById('brand').onclick = () => go('intro');
-let rz, rzW = window.innerWidth; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (window.innerWidth === rzW) return; rzW = window.innerWidth; if (S.step === 'map' && ['eco','ai','areas','flow'].includes(S.view) && VIEW.M) drawView(model()); }, 250); });
+document.getElementById('mapsLink').onclick = showLibrary;
+let rz, rzW = window.innerWidth; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (window.innerWidth === rzW) return; rzW = window.innerWidth; if (!ui.lib && S.step === 'map' && ['eco','ai','areas','flow'].includes(S.view) && VIEW.M) drawView(model()); }, 250); });
 if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', () => {});
 applyLang();
 measureIcons();

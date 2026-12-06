@@ -17,6 +17,7 @@ Available in English and Brazilian Portuguese (switch with the flags at the top)
 3. **Details.** For each tool: how often you use it, what for, which workflow stages it covers, and whether it's essential or something you want to replace.
 4. **Connections.** The questionnaire lists pairs of your tools that have a known integration and asks whether you use it, move things by hand, or keep them apart.
 5. **AI layer.** Pick which AI tools are at the center of your work and say which tools they can reach (through MCP, through an integration, or "I want to connect").
+6. **Multiple maps.** Keep a map per situation (a job, a side project, a client, a team) in **My maps**: create, rename, duplicate, switch and delete them, and export or import a map as a local file to back it up or move it.
 
 | Questionnaire | Diagnosis |
 | --- | --- |
@@ -40,7 +41,7 @@ At the end, the map has four views:
 ## Privacy
 
 - No account, no server, no cookies, no analytics.
-- Answers are stored only in your browser's `localStorage`. The **Start over** button deletes them.
+- Maps are stored only in your browser's `localStorage`. **Delete** in My maps removes a map; export a file to back one up.
 - The page declares `connect-src 'none'`, so the browser blocks any attempt to send data.
 - Fonts and libraries are served by the site itself; no third-party requests.
 - No integration with any tool in the catalog.
