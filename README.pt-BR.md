@@ -17,6 +17,7 @@ Disponível em português e inglês (troque pelas bandeiras no topo). Tudo roda 
 3. **Detalhes.** Para cada ferramenta marcada: frequência, para que você usa, em que etapas do ciclo e se ela é essencial ou se você quer trocar.
 4. **Conexões.** O questionário mostra as duplas que têm integração conhecida e pergunta se você usa essa ligação, passa as coisas à mão ou se elas não conversam.
 5. **Camada de IA.** Você escolhe quais IAs são o centro do seu trabalho e diz quais ferramentas elas acessam (por MCP, por integração, ou se você quer conectar).
+6. **Vários mapas.** Guarde um mapa por situação (um emprego, um projeto pessoal, um cliente, um time) em **Meus mapas**: crie, renomeie, duplique, troque e exclua, e exporte ou importe um mapa como arquivo local para fazer backup ou levar para outro lugar.
 
 | Questionário | Diagnóstico |
 | --- | --- |
@@ -40,7 +41,7 @@ No fim, o mapa tem quatro visões:
 ## Privacidade
 
 - Sem conta, sem servidor, sem cookies, sem analytics.
-- Respostas salvas só no `localStorage` do seu navegador. O botão **Recomeçar** apaga tudo.
+- Mapas salvos só no `localStorage` do seu navegador. **Excluir** em Meus mapas remove um mapa; exporte um arquivo para fazer backup.
 - A página declara `connect-src 'none'`: o navegador bloqueia qualquer envio de dados.
 - Fontes e bibliotecas servidas pelo próprio site, sem requisições a terceiros.
 - Nenhuma integração com as ferramentas do catálogo.
