@@ -6,6 +6,7 @@ All notable changes to Stack Atlas. Dates are in YYYY-MM-DD.
 
 ### Added
 - Multiple maps: a "My maps" library to create, rename, duplicate, switch and delete maps, with local JSON export and import. Maps are stored under `stack-atlas:maps:v1`; the single map of older versions is migrated automatically. "Start over" is now "Clear this map".
+- Export a map as Markdown (readable summary) or JSON (importable, now with a `readable` field), export all maps as a single `.zip` (built in the browser, no dependencies), and import `.zip` files as well as `.json`. Imports never overwrite existing maps; zip imports have size, entry-count and path safety limits.
 - Link to the source code on GitHub in the header, on the start screen and under the map.
 - Content area (content design, UX writing, content ops) with a new role and four categories: UX writing and microcopy, writing and editing, localization and translation, CMS and content ops. 32 new tools plus 6 existing tools cross-listed (`data/sources/cross-listings.json`).
 - Repository checks (`scripts/check.py`) and a GitHub Actions workflow that runs them on every push and pull request.
