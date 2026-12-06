@@ -727,7 +727,7 @@ function steps(){
   out.push({k:'map'});
   return out;
 }
-function go(k){ ui.lib = false; ui.editId = null; S.step = k; if (k !== 'intro' && k !== 'map') S.last = k; ui.q=''; ui.onlyMcp=false; save(); render(); window.scrollTo({top:0}); }
+function go(k){ ui.lib = false; rememberLib(false); ui.editId = null; S.step = k; if (k !== 'intro' && k !== 'map') S.last = k; ui.q=''; ui.onlyMcp=false; save(); render(); window.scrollTo({top:0}); }
 function move(dir){
   const st = steps(); let i = st.findIndex(x => x.k === S.step); if (i < 0) i = 0;
   const n = st[Math.max(0, Math.min(st.length-1, i+dir))]; go(n.k);
@@ -1623,10 +1623,13 @@ function startNewMap(){
   const st = blank(), rec = createMap(st, uniqueName(defName(!mapCount())), '');
   LIB.active = rec.id; S = st; save(); go('perfil');
 }
-function showLibrary(){ ui.lib = true; ui.editId = null; render(); window.scrollTo({top:0}); }
+// Remembers whether the library screen was open, so a reload returns to it.
+const SCREEN_KEY = 'stack-atlas:screen';
+function rememberLib(on){ try { on ? localStorage.setItem(SCREEN_KEY, 'library') : localStorage.removeItem(SCREEN_KEY); } catch(e) {} }
+function showLibrary(){ ui.lib = true; rememberLib(true); ui.editId = null; render(); window.scrollTo({top:0}); }
 function openMap(id){
   const rec = LIB.maps[id]; if (!rec) return;
-  LIB.active = id; S = rec.state; ui.lib = false; ui.editId = null;
+  LIB.active = id; S = rec.state; ui.lib = false; rememberLib(false); ui.editId = null;
   S.step = selected().length ? 'map' : (S.last || 'perfil');
   persistLib(); render(); window.scrollTo({top:0});
 }
@@ -1829,6 +1832,7 @@ document.getElementById('brand').onclick = () => go('intro');
 document.getElementById('mapsLink').onclick = showLibrary;
 let rz, rzW = window.innerWidth; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (window.innerWidth === rzW) return; rzW = window.innerWidth; if (!ui.lib && S.step === 'map' && ['eco','ai','areas','flow'].includes(S.view) && VIEW.M) drawView(model()); }, 250); });
 if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', () => {});
+try { if (localStorage.getItem(SCREEN_KEY) === 'library') ui.lib = true; } catch(e) {}
 applyLang();
 measureIcons();
 render();
