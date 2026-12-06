@@ -19,16 +19,24 @@ Available in English and Brazilian Portuguese (switch with the flags at the top)
 5. **AI layer.** Pick which AI tools are at the center of your work and say which tools they can reach (through MCP, through an integration, or "I want to connect").
 6. **Multiple maps.** Keep a map per situation (a job, a side project, a client, a team) in **My maps**: create, rename, duplicate, switch and delete them, and export a map as Markdown (a readable summary to paste into an AI chat) or JSON, export all maps as one `.zip`, and import a `.json` or `.zip` back to restore or move them.
 
-| Questionnaire | Diagnosis |
+| Questionnaire | My maps |
 | --- | --- |
-| ![Picking tools in a category](docs/images/questionnaire.png) | ![Diagnosis view](docs/images/diagnosis.png) |
+| ![Picking tools in a category](docs/images/questionnaire.png) | ![The My maps library](docs/images/library.png) |
 
-At the end, the map has four views:
+At the end, the map has six tabs:
 
-- **Ecosystem:** your tools grouped by area and linked by connection type.
+- **Ecosystem:** your AI tools in the center, each area as a block of tools, with bundled links between areas and detail when you select a tool.
+- **Areas:** each area as an island with its tools, the AI layer on top, and the AI's reach drawn over them.
+- **AI reach:** an orbit around your AI. The inner ring holds what it already reaches, the next one tools with MCP that are not connected yet, the outer one the rest.
 - **Workflow:** areas by stage (discovery, planning, design, build, testing, release, operations, analysis, collaboration), highlighting stages with no tool.
 - **Diagnosis:** overlaps, manual work that could be an integration, tools ready to connect to your AI, alternatives for tools you want to replace, and isolated tools.
 - **List:** a table of everything, plus buttons to copy a Markdown summary or the raw data as JSON.
+
+| Areas | AI reach |
+| --- | --- |
+| ![Areas view](docs/images/areas.png) | ![AI reach view](docs/images/ai-reach.png) |
+| **Workflow** | **Diagnosis** |
+| ![Workflow view](docs/images/workflow.png) | ![Diagnosis view](docs/images/diagnosis.png) |
 
 ## The catalog
 

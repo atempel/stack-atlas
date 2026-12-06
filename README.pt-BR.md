@@ -19,16 +19,24 @@ Disponível em português e inglês (troque pelas bandeiras no topo). Tudo roda 
 5. **Camada de IA.** Você escolhe quais IAs são o centro do seu trabalho e diz quais ferramentas elas acessam (por MCP, por integração, ou se você quer conectar).
 6. **Vários mapas.** Guarde um mapa por situação (um emprego, um projeto pessoal, um cliente, um time) em **Meus mapas**: crie, renomeie, duplique, troque e exclua, e exporte um mapa em Markdown (resumo legível para colar em um chat de IA) ou JSON, exporte todos os mapas em um `.zip` e importe um `.json` ou `.zip` para restaurar ou levar para outro lugar.
 
-| Questionário | Diagnóstico |
+| Questionário | Meus mapas |
 | --- | --- |
-| ![Escolhendo ferramentas numa categoria](docs/images/questionnaire.png) | ![Visão de diagnóstico](docs/images/diagnosis.png) |
+| ![Escolhendo ferramentas numa categoria](docs/images/questionnaire.png) | ![A biblioteca Meus mapas](docs/images/library.png) |
 
-No fim, o mapa tem quatro visões:
+No fim, o mapa tem seis abas:
 
-- **Ecossistema:** as ferramentas agrupadas por área, ligadas pelo tipo de conexão.
-- **Ciclo de trabalho:** áreas por etapa (descoberta, planejamento, design, construção, testes, entrega, operação, análise, colaboração), mostrando etapas sem ferramenta.
+- **Ecossistema:** as suas IAs no centro, cada área como um bloco de ferramentas, com as ligações entre áreas agrupadas e o detalhe quando você seleciona uma ferramenta.
+- **Áreas:** cada área como uma ilha com as suas ferramentas, a camada de IA no topo e o alcance da IA desenhado por cima.
+- **Alcance da IA:** uma órbita em volta da sua IA. O anel de dentro tem o que ela já alcança, o seguinte as ferramentas com MCP ainda não conectadas, o de fora o resto.
+- **Fluxo:** áreas por etapa (descoberta, planejamento, design, construção, testes, entrega, operação, análise, colaboração), mostrando etapas sem ferramenta.
 - **Diagnóstico:** sobreposições, trabalho manual que poderia ser integração, ferramentas prontas para conectar à IA, alternativas para as que você quer trocar e ferramentas sem nenhuma conexão.
 - **Lista:** tabela com tudo, mais botões para copiar o resumo em Markdown ou os dados em JSON.
+
+| Áreas | Alcance da IA |
+| --- | --- |
+| ![Visão de áreas](docs/images/areas.png) | ![Visão de alcance da IA](docs/images/ai-reach.png) |
+| **Fluxo** | **Diagnóstico** |
+| ![Visão de fluxo](docs/images/workflow.png) | ![Visão de diagnóstico](docs/images/diagnosis.png) |
 
 ## O catálogo
 

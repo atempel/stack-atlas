@@ -11,7 +11,8 @@ This file applies to any AI coding agent working in this repository (Claude Code
 ## Privacy is a hard requirement
 - No network requests from the page: no analytics, no CDNs, no external fonts, no APIs. Dependencies live in `vendor/`.
 - Keep the Content Security Policy that `scripts/build_page.py` injects (`connect-src 'none'`).
-- User data lives only in `localStorage` (`stack-atlas:v1`, `stack-atlas:lang`). Changes to stored state must migrate old saved data.
+- User data lives only in `localStorage`: `stack-atlas:maps:v1` (the map library), `stack-atlas:lang` and `stack-atlas:screen`. The legacy single-map key `stack-atlas:v1` is migrated into the library on load. Changes to stored state must go through `normalizeState()` and migrate old saved data.
+- Exports and imports are files made and read in the browser (Markdown, JSON, and a dependency-free `.zip`). Keep the import limits and path checks in place.
 
 ## Build
 - Edit `src/template.html` and `data/sources/*.json`, never the generated `index.html` or `data/catalog.json` by hand.
