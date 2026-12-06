@@ -350,6 +350,17 @@ td .tile{width:24px;height:24px;font-size:10px}
 
 /* dialog + toast */
 .scrim{position:fixed;inset:0;background:rgba(11,7,16,.55);z-index:50;display:grid;place-items:center;padding:16px}
+.opt-list{display:flex;flex-direction:column;gap:10px}
+.opt{display:grid;grid-template-columns:44px 1fr auto;gap:14px;align-items:center;text-align:left;width:100%;padding:14px;border:1px solid var(--hairline);background:var(--surface);color:var(--ink);cursor:pointer;font:inherit;transition:border-color .15s,background .15s}
+.opt:hover,.opt:focus-visible{border-color:var(--link);background:var(--tint)}
+.opt:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.opt-ic{width:44px;height:44px;display:grid;place-items:center;color:#fff}
+.opt-ic svg{width:24px;height:24px}
+.opt-t{display:block;font-weight:600;font-size:15px;line-height:1.3}
+.opt-d{display:block;color:var(--ink-muted);font-size:13.5px;line-height:1.4;margin-top:2px}
+.opt-x{font-size:12px;font-weight:600;letter-spacing:.02em;padding:3px 7px;border:1px solid var(--hairline);color:var(--ink-muted);white-space:nowrap}
+.opt:hover .opt-x,.opt:focus-visible .opt-x{border-color:var(--link);color:var(--link)}
+@media (max-width:420px){.opt{grid-template-columns:40px 1fr;gap:12px}.opt-ic{width:40px;height:40px}.opt-x{display:none}}
 .dialog{background:var(--surface);border:1px solid var(--hairline);max-width:420px;width:100%;padding:24px;display:flex;flex-direction:column;gap:16px}
 .toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:var(--surface);padding:10px 16px;font-size:14px;z-index:60;border-radius:var(--r)}
 .foot{padding:24px 16px 32px;text-align:center}
@@ -1596,7 +1607,7 @@ function choiceDialog({title, body, choices}){
   const prev = document.activeElement;
   const sc = document.createElement('div'); sc.className = 'scrim';
   sc.innerHTML = `<div class="dialog" role="dialog" aria-modal="true" aria-labelledby="dt"><h3 id="dt">${esc(title)}</h3><p class="muted" style="font-size:15px">${esc(body)}</p>
-    <div class="stack" style="gap:8px">${choices.map((c, i) => `<button class="btn" data-i="${i}" style="text-align:left;justify-content:flex-start;height:auto;white-space:normal;padding:10px 14px">${esc(c.label)}</button>`).join('')}</div>
+    <div class="opt-list">${choices.map((c, i) => `<button class="opt" data-i="${i}"><span class="opt-ic" style="background:${c.color}" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">${c.icon}</svg></span><span><span class="opt-t">${esc(c.title)}</span><span class="opt-d">${esc(c.desc)}</span></span><span class="opt-x" aria-hidden="true">${esc(c.ext)}</span></button>`).join('')}</div>
     <div class="row" style="justify-content:flex-end"><button class="btn" id="no">${T('Cancelar','Cancel')}</button></div></div>`;
   document.body.appendChild(sc);
   const close = () => { sc.remove(); document.removeEventListener('keydown', onKey, true); if (prev && prev.isConnected) prev.focus(); };
@@ -1795,10 +1806,14 @@ function slug(s){
 function exportMap(id){
   const r = LIB.maps[id]; if (!r) return;
   choiceDialog({title:T(`Exportar “${mapName(r)}”`, `Export “${mapName(r)}”`),
-    body:T('Escolha o formato do arquivo. O arquivo é criado no seu navegador e salvo no seu dispositivo.','Choose the file format. The file is created in your browser and saved to your device.'),
+    body:T('Escolha o formato. O arquivo é criado no seu navegador e salvo no seu dispositivo.','Choose a format. The file is created in your browser and saved to your device.'),
     choices:[
-      {label:T('Markdown (.md): resumo legível, bom para colar em um chat de IA','Markdown (.md): readable summary, good for pasting into an AI chat'), run:() => saveExport(r, 'md')},
-      {label:T('JSON (.json): arquivo para importar de volta no Stack Atlas','JSON (.json): file to import back into Stack Atlas'), run:() => saveExport(r, 'json')}]});
+      {title:T('Resumo em Markdown','Markdown summary'), ext:'.md', color:'var(--face-left)',
+       desc:T('Texto legível para ler, compartilhar ou colar em um chat de IA como contexto.','Readable text to read, share or paste into an AI chat as context.'),
+       icon:'<path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 15.5h6M9 19h3.5"/>', run:() => saveExport(r, 'md')},
+      {title:T('Dados em JSON','JSON data'), ext:'.json', color:'var(--d-ia)',
+       desc:T('Arquivo completo para backup ou para importar de volta no Stack Atlas.','Complete file for backup or to import back into Stack Atlas.'),
+       icon:'<path d="M9 4H8a2 2 0 0 0-2 2v3.5a2 2 0 0 1-2 2.5 2 2 0 0 1 2 2.5V18a2 2 0 0 0 2 2h1"/><path d="M15 4h1a2 2 0 0 1 2 2v3.5a2 2 0 0 0 2 2.5 2 2 0 0 0-2 2.5V18a2 2 0 0 1-2 2h-1"/>', run:() => saveExport(r, 'json')}]});
 }
 function saveExport(r, kind){
   try {
