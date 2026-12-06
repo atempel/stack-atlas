@@ -6,14 +6,15 @@
 
 ## What happens to your answers
 
-- **They stay in your browser.** Answers are saved in your browser's `localStorage`, under the key `stack-atlas:v1`, so you can close the page and continue later. Your language choice is saved under `stack-atlas:lang`. This storage lives on your device, and only this page, in this browser, can read it.
+- **They stay in your browser.** Your maps are saved in your browser's `localStorage` as a library, under the key `stack-atlas:maps:v1`, so you can close the page and continue later. (Older versions used `stack-atlas:v1`; that map is moved into the library and the old key is removed.) Your language choice is saved under `stack-atlas:lang`, and whether the "My maps" screen was open under `stack-atlas:screen`. This storage lives on your device, and only this page, in this browser, can read it.
+- **Export and import are local.** **Export** creates a JSON file on your device, and **Import** reads a file you choose, also on your device. Nothing is uploaded; moving a map to another browser or computer is up to you.
 - **They are not sent anywhere.** The project has no backend, database or API. There is no code that sends data out.
 - **The page itself blocks sending.** `index.html` declares a Content Security Policy with `connect-src 'none'` and `form-action 'none'`. In practice, the browser blocks any attempt by the page to send data over the network, even if someone changes the code by mistake.
 - **Nothing from third parties.** The fonts (Playfair Display and Rubik) and the visualization library (d3) are served by the site itself, from the `vendor/` folder. Opening the page makes no requests to Google Fonts, CDNs or any other service.
 
 ## Deleting your data
 
-- On the final map, use **Start over**. It deletes all saved answers.
+- In **My maps**, use **Delete** on a map to remove it from the browser. On a map, **Clear this map** erases its answers.
 - Or clear the site's data in your browser settings. A private window also works: everything is gone when you close it.
 
 ## Copying the summary and data
