@@ -17,7 +17,7 @@ Disponível em português e inglês (troque pelas bandeiras no topo). Tudo roda 
 3. **Detalhes.** Para cada ferramenta marcada: frequência, para que você usa, em que etapas do ciclo e se ela é essencial ou se você quer trocar.
 4. **Conexões.** O questionário mostra as duplas que têm integração conhecida e pergunta se você usa essa ligação, passa as coisas à mão ou se elas não conversam.
 5. **Camada de IA.** Você escolhe quais IAs são o centro do seu trabalho e diz quais ferramentas elas acessam (por MCP, por integração, ou se você quer conectar).
-6. **Vários mapas.** Guarde um mapa por situação (um emprego, um projeto pessoal, um cliente, um time) em **Meus mapas**: crie, renomeie, duplique, troque e exclua, e exporte ou importe um mapa como arquivo local para fazer backup ou levar para outro lugar.
+6. **Vários mapas.** Guarde um mapa por situação (um emprego, um projeto pessoal, um cliente, um time) em **Meus mapas**: crie, renomeie, duplique, troque e exclua, e exporte um mapa em Markdown (resumo legível para colar em um chat de IA) ou JSON, exporte todos os mapas em um `.zip` e importe um `.json` ou `.zip` para restaurar ou levar para outro lugar.
 
 | Questionário | Diagnóstico |
 | --- | --- |

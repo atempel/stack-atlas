@@ -1591,6 +1591,22 @@ function dialog({title, body, yes, onYes, focusYes}){
   sc.querySelector('#yes').onclick = () => { sc.remove(); document.removeEventListener('keydown', onKey, true); onYes(); };
   sc.querySelector(focusYes ? '#yes' : '#no').focus();
 }
+// Like dialog(), but with several choices instead of a single confirm button.
+function choiceDialog({title, body, choices}){
+  const prev = document.activeElement;
+  const sc = document.createElement('div'); sc.className = 'scrim';
+  sc.innerHTML = `<div class="dialog" role="dialog" aria-modal="true" aria-labelledby="dt"><h3 id="dt">${esc(title)}</h3><p class="muted" style="font-size:15px">${esc(body)}</p>
+    <div class="stack" style="gap:8px">${choices.map((c, i) => `<button class="btn" data-i="${i}" style="text-align:left;justify-content:flex-start;height:auto;white-space:normal;padding:10px 14px">${esc(c.label)}</button>`).join('')}</div>
+    <div class="row" style="justify-content:flex-end"><button class="btn" id="no">${T('Cancelar','Cancel')}</button></div></div>`;
+  document.body.appendChild(sc);
+  const close = () => { sc.remove(); document.removeEventListener('keydown', onKey, true); if (prev && prev.isConnected) prev.focus(); };
+  const onKey = e => { if (e.key === 'Escape') { e.stopPropagation(); close(); } };
+  document.addEventListener('keydown', onKey, true);
+  sc.addEventListener('click', e => { if (e.target === sc) close(); });
+  sc.querySelector('#no').onclick = close;
+  sc.querySelectorAll('button[data-i]').forEach(b => b.onclick = () => { const c = choices[+b.dataset.i]; close(); c.run(); });
+  sc.querySelector('button[data-i]').focus();
+}
 function confirmReset(){
   dialog({title:T('Limpar este mapa?','Clear this map?'),
     body:T('As respostas deste mapa serão apagadas. O mapa, o nome e os outros mapas continuam. Para remover o mapa inteiro, use Meus mapas.','The answers in this map will be erased. The map, its name and your other maps stay. To remove the whole map, use My maps.'),
@@ -1672,7 +1688,8 @@ function renderLibrary(){
       <button class="btn btn-primary" id="libNew">${T('Novo mapa','New map')}</button>
       <button class="btn" id="libDemo">${T('Começar pelo exemplo','Start from the example')}</button>
       <button class="btn" id="libImport">${T('Importar arquivo','Import file')}</button>
-      <input type="file" id="libFile" accept="application/json,.json" hidden aria-label="${T('Arquivo de mapa (JSON)','Map file (JSON)')}">
+      <button class="btn" id="libExportAll">${T('Exportar todos','Export all')}</button>
+      <input type="file" id="libFile" accept="application/json,.json,application/zip,.zip" hidden aria-label="${T('Arquivo de mapa (JSON ou ZIP)','Map file (JSON or ZIP)')}">
     </div>
     <div class="lib-bar">
       <input class="input" id="libQ" type="search" placeholder="${T('Buscar por nome, nota ou papel','Search by name, note or role')}" aria-label="${T('Buscar mapas','Search maps')}" value="${esc(ui.libQ)}">
@@ -1687,6 +1704,7 @@ function renderLibrary(){
   document.getElementById('libDemo').onclick = loadDemo;
   const file = document.getElementById('libFile');
   document.getElementById('libImport').onclick = () => file.click();
+  document.getElementById('libExportAll').onclick = exportAll;
   file.onchange = () => { const f = file.files && file.files[0]; if (f) importFile(f); file.value = ''; };
   document.getElementById('libQ').oninput = e => { ui.libQ = e.target.value; renderGrid(); };
   document.getElementById('libSort').onchange = e => { ui.libSort = e.target.value; renderGrid(); };
@@ -1699,6 +1717,7 @@ function renderLibrary(){
 function focusAct(act, id){ const b = document.querySelector(`button[data-act="${act}"][data-id="${id}"]`); if (b) b.focus(); }
 function renderGrid(){
   const g = document.getElementById('libGrid'); if (!g) return;
+  const ea = document.getElementById('libExportAll'); if (ea) ea.disabled = !mapCount();
   const q = ui.libQ.trim().toLowerCase();
   let list = Object.values(LIB.maps);
   if (q) list = list.filter(r => (mapName(r) + ' ' + r.note + ' ' + rolesText(r.state)).toLowerCase().includes(q));
@@ -1775,31 +1794,193 @@ function slug(s){
 }
 function exportMap(id){
   const r = LIB.maps[id]; if (!r) return;
-  const data = {app:'stack-atlas', format:1, exportedAt:nowIso(), map:{name:r.name, note:r.note, createdAt:r.createdAt, updatedAt:r.updatedAt, state:r.state}};
+  choiceDialog({title:T(`Exportar “${mapName(r)}”`, `Export “${mapName(r)}”`),
+    body:T('Escolha o formato do arquivo. O arquivo é criado no seu navegador e salvo no seu dispositivo.','Choose the file format. The file is created in your browser and saved to your device.'),
+    choices:[
+      {label:T('Markdown (.md): resumo legível, bom para colar em um chat de IA','Markdown (.md): readable summary, good for pasting into an AI chat'), run:() => saveExport(r, 'md')},
+      {label:T('JSON (.json): arquivo para importar de volta no Stack Atlas','JSON (.json): file to import back into Stack Atlas'), run:() => saveExport(r, 'json')}]});
+}
+function saveExport(r, kind){
   try {
-    const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], {type:'application/json'}));
-    const a = document.createElement('a'); a.href = url; a.download = `stack-atlas-${slug(r.name)}.json`; a.hidden = true;
-    document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+    const md = kind === 'md';
+    downloadBlob(new Blob([md ? recMd(r) : recJson(r)], {type:md ? 'text/markdown;charset=utf-8' : 'application/json'}), `stack-atlas-${slug(r.name)}.${kind}`);
     setLibMsg(T(`Arquivo de “${mapName(r)}” baixado.`, `File for “${mapName(r)}” downloaded.`), false);
   } catch(e) { setLibMsg(T('Não consegui gerar o arquivo neste navegador.','Could not create the file in this browser.'), true); }
 }
-function importFile(f){
+function exportAll(){
+  const recs = Object.values(LIB.maps); if (!recs.length) return;
+  try {
+    const files = [], used = new Set();
+    recs.slice().sort((a, b) => a.createdAt.localeCompare(b.createdAt)).forEach(r => {
+      let s = slug(r.name), n = 2; const base = s;
+      while (used.has(s)) s = `${base}-${n++}`;
+      used.add(s);
+      files.push({name:`maps/${s}.md`, data:recMd(r)}, {name:`maps/${s}.json`, data:recJson(r)});
+    });
+    files.push({name:'README.txt', data:[
+      'Stack Atlas: exported maps',
+      'maps/<name>.md is a readable summary of each map. Paste it into an AI chat or read it as is.',
+      'maps/<name>.json is the importable file (it also has a "readable" field with names and connections).',
+      'To restore: open Stack Atlas, go to My maps, choose Import file and pick this .zip (or any single .json).',
+      'Imported maps are always added as new maps. Nothing is overwritten and nothing is uploaded.',
+      '',
+      'Stack Atlas: mapas exportados',
+      'maps/<nome>.md é um resumo legível de cada mapa. Cole em um chat de IA ou leia direto.',
+      'maps/<nome>.json é o arquivo importável (tem também um campo "readable" com nomes e conexões).',
+      'Para restaurar: abra o Stack Atlas, vá em Meus mapas, escolha Importar arquivo e selecione este .zip (ou um .json avulso).',
+      'Os mapas importados entram sempre como novos mapas. Nada é sobrescrito e nada é enviado.', ''].join('\n')});
+    const d = new Date(), p = x => String(x).padStart(2, '0');
+    downloadBlob(makeZip(files, d), `stack-atlas-maps-${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}.zip`);
+    setLibMsg(T(`${recs.length} ${recs.length === 1 ? 'mapa exportado' : 'mapas exportados'} em um .zip.`, `${recs.length} ${recs.length === 1 ? 'map' : 'maps'} exported in one .zip.`), false);
+  } catch(e) { setLibMsg(T('Não consegui gerar o arquivo neste navegador.','Could not create the file in this browser.'), true); }
+}
+// Runs fn with st as the current map state, then restores the global S.
+function withState(st, fn){
+  const keep = S; S = st;
+  try { return fn(); } finally { S = keep; }
+}
+// Readable Markdown and JSON for any saved map record, in the current UI language.
+function recMd(r){
+  return withState(r.state, () => `> ${T('Exportado do Stack Atlas em','Exported from Stack Atlas on')} ${nowIso().slice(0, 10)}\n\n` + summaryMd(model()) + '\n');
+}
+function recReadable(r){ return withState(r.state, () => exportJson(model())); }
+function recJson(r){
+  return JSON.stringify({app:'stack-atlas', format:1, exportedAt:nowIso(), map:{name:r.name, note:r.note, createdAt:r.createdAt, updatedAt:r.updatedAt, state:r.state}, readable:recReadable(r)}, null, 2);
+}
+function downloadBlob(blob, filename){
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a'); a.href = url; a.download = filename; a.hidden = true;
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+/* ---------- minimal ZIP writer (STORE only) and reader ---------- */
+const CRC_T = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+function crc32(u8){ let c = 0xFFFFFFFF; for (let i = 0; i < u8.length; i++) c = CRC_T[(c ^ u8[i]) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; }
+// files: [{name, data: string | Uint8Array}] -> Blob of a .zip with no compression and UTF-8 names.
+function makeZip(files, when){
+  const enc = new TextEncoder(), d = when || new Date();
+  const dosTime = (d.getHours() << 11) | (d.getMinutes() << 5) | (d.getSeconds() >> 1);
+  const dosDate = ((Math.max(d.getFullYear(), 1980) - 1980) << 9) | ((d.getMonth() + 1) << 5) | d.getDate();
+  const parts = [], central = []; let off = 0;
+  files.forEach(f => {
+    const name = enc.encode(f.name), data = typeof f.data === 'string' ? enc.encode(f.data) : f.data, crc = crc32(data);
+    const lh = new DataView(new ArrayBuffer(30));
+    lh.setUint32(0, 0x04034b50, true); lh.setUint16(4, 20, true); lh.setUint16(6, 0x0800, true); lh.setUint16(8, 0, true);
+    lh.setUint16(10, dosTime, true); lh.setUint16(12, dosDate, true); lh.setUint32(14, crc, true);
+    lh.setUint32(18, data.length, true); lh.setUint32(22, data.length, true); lh.setUint16(26, name.length, true); lh.setUint16(28, 0, true);
+    const ch = new DataView(new ArrayBuffer(46));
+    ch.setUint32(0, 0x02014b50, true); ch.setUint16(4, 20, true); ch.setUint16(6, 20, true); ch.setUint16(8, 0x0800, true); ch.setUint16(10, 0, true);
+    ch.setUint16(12, dosTime, true); ch.setUint16(14, dosDate, true); ch.setUint32(16, crc, true);
+    ch.setUint32(20, data.length, true); ch.setUint32(24, data.length, true); ch.setUint16(28, name.length, true);
+    ch.setUint32(42, off, true); // extra, comment, disk, attributes stay 0
+    parts.push(new Uint8Array(lh.buffer), name, data); central.push(new Uint8Array(ch.buffer), name);
+    off += 30 + name.length + data.length;
+  });
+  const cdSize = central.reduce((n, p) => n + p.length, 0);
+  const end = new DataView(new ArrayBuffer(22));
+  end.setUint32(0, 0x06054b50, true); end.setUint16(8, files.length, true); end.setUint16(10, files.length, true);
+  end.setUint32(12, cdSize, true); end.setUint32(16, off, true);
+  return new Blob([...parts, ...central, new Uint8Array(end.buffer)], {type:'application/zip'});
+}
+const ZIP_MAX = 20 * 1024 * 1024, ZIP_ENTRIES = 200, ZIP_TOTAL = 40 * 1024 * 1024;
+class ZipError extends Error {}
+// Lists entries from the central directory. Throws ZipError on a broken or oversized archive.
+function readZipDir(buf){
+  const dv = new DataView(buf), n = buf.byteLength;
+  let e = -1;
+  for (let i = n - 22; i >= Math.max(0, n - 22 - 65535); i--) if (dv.getUint32(i, true) === 0x06054b50) { e = i; break; }
+  if (e < 0) throw new ZipError('bad');
+  const count = dv.getUint16(e + 10, true); let p = dv.getUint32(e + 16, true);
+  if (count > ZIP_ENTRIES) throw new ZipError('entries');
+  const out = []; let total = 0; const dec = new TextDecoder('utf-8');
+  for (let i = 0; i < count; i++) {
+    if (p + 46 > n || dv.getUint32(p, true) !== 0x02014b50) throw new ZipError('bad');
+    const flags = dv.getUint16(p + 8, true), method = dv.getUint16(p + 10, true), csize = dv.getUint32(p + 20, true), usize = dv.getUint32(p + 24, true);
+    const nl = dv.getUint16(p + 28, true), xl = dv.getUint16(p + 30, true), cl = dv.getUint16(p + 32, true), lo = dv.getUint32(p + 42, true);
+    if (p + 46 + nl > n) throw new ZipError('bad');
+    out.push({name:dec.decode(new Uint8Array(buf, p + 46, nl)), flags, method, csize, usize, lo});
+    total += usize; p += 46 + nl + xl + cl;
+  }
+  if (total > ZIP_TOTAL) throw new ZipError('total');
+  return out;
+}
+// A .json entry is safe to read only with a relative path, no "..", no __MACOSX and no dotfiles.
+function safeJsonName(name){
+  const s = name.replace(/\\/g, '/');
+  if (!/\.json$/i.test(s) || s.startsWith('/') || /^[a-z]:/i.test(s)) return false;
+  return s.split('/').every(seg => seg !== '..' && seg !== '__MACOSX' && !seg.startsWith('.'));
+}
+// Returns {text, size}, or null when it is unusable. Never reads more than `limit` bytes.
+async function readZipEntry(buf, en, limit){
+  const dv = new DataView(buf);
+  if ((en.flags & 1) || en.csize === 0xFFFFFFFF || en.usize === 0xFFFFFFFF || en.usize > limit) return null;
+  if (en.lo + 30 > buf.byteLength || dv.getUint32(en.lo, true) !== 0x04034b50) return null;
+  const start = en.lo + 30 + dv.getUint16(en.lo + 26, true) + dv.getUint16(en.lo + 28, true);
+  if (start + en.csize > buf.byteLength) return null;
+  const raw = new Uint8Array(buf, start, en.csize);
+  let bytes;
+  if (en.method === 0) { if (raw.length > limit) return null; bytes = raw; }
+  else if (en.method === 8) {
+    if (typeof DecompressionStream !== 'function') throw new ZipError('deflate');
+    const rd = new Blob([raw]).stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader(), chunks = []; let len = 0;
+    try {
+      for (;;) { const r = await rd.read(); if (r.done) break; len += r.value.length; if (len > limit) { rd.cancel().catch(() => {}); return null; } chunks.push(r.value); }
+    } catch(err) { return null; }
+    bytes = new Uint8Array(len); let o = 0; chunks.forEach(c => { bytes.set(c, o); o += c.length; });
+  } else return null;
+  return {text:new TextDecoder('utf-8').decode(bytes), size:bytes.length};
+}
+
+function readBuf(blob){
+  return new Promise((res, rej) => { const rd = new FileReader(); rd.onload = () => res(rd.result); rd.onerror = () => rej(rd.error); rd.readAsArrayBuffer(blob); });
+}
+// Validates one parsed export and adds it to the library as a NEW map. Returns {rec} or {err:[pt, en]}.
+function importRecord(d){
+  if (!isObj(d) || d.app !== 'stack-atlas' || !isObj(d.map) || !isObj(d.map.state)) return {err:['Este arquivo não é uma exportação de mapa do Stack Atlas.', 'This file is not a Stack Atlas map export.']};
+  if (d.format !== 1) return {err:['Este arquivo vem de uma versão mais nova ou desconhecida do Stack Atlas.', 'This file comes from a newer or unknown version of Stack Atlas.']};
+  const m = d.map, st = normalizeState(m.state); // the top-level "readable" field is ignored on purpose
+  const base = (typeof m.name === 'string' && m.name.trim() ? m.name.trim() : T('Mapa importado','Imported map')).slice(0, 60);
+  return {rec:createMap(st, uniqueName(base), typeof m.note === 'string' ? m.note.slice(0, 120) : '', {createdAt:isDate(m.createdAt) ? m.createdAt : null})};
+}
+async function importFile(f){
   const fail = (pt, en) => setLibMsg(T(pt, en), true);
-  if (f.size > MAX_IMPORT) return fail('Arquivo grande demais. O limite é 2 MB.', 'File too large. The limit is 2 MB.');
-  const rd = new FileReader();
-  rd.onerror = () => fail('Não consegui ler o arquivo.', 'Could not read the file.');
-  rd.onload = () => {
+  try {
+    if (f.size > ZIP_MAX) return fail('Arquivo grande demais. O limite é 20 MB para .zip e 2 MB para .json.', 'File too large. The limit is 20 MB for .zip and 2 MB for .json.');
+    const head = new Uint8Array(await readBuf(f.slice(0, 4)));
+    if (head[0] === 0x50 && head[1] === 0x4B && head[2] === 3 && head[3] === 4) return await importZip(f);
+    if (f.size > MAX_IMPORT) return fail('Arquivo grande demais. O limite é 2 MB.', 'File too large. The limit is 2 MB.');
     let d;
-    try { d = JSON.parse(String(rd.result)); } catch(e) { return fail('Este arquivo não é um JSON válido.', 'This file is not valid JSON.'); }
-    if (!isObj(d) || d.app !== 'stack-atlas' || !isObj(d.map) || !isObj(d.map.state)) return fail('Este arquivo não é uma exportação de mapa do Stack Atlas.', 'This file is not a Stack Atlas map export.');
-    if (d.format !== 1) return fail('Este arquivo vem de uma versão mais nova ou desconhecida do Stack Atlas.', 'This file comes from a newer or unknown version of Stack Atlas.');
-    const m = d.map, st = normalizeState(m.state);
-    const base = (typeof m.name === 'string' && m.name.trim() ? m.name.trim() : T('Mapa importado','Imported map')).slice(0, 60);
-    const rec = createMap(st, uniqueName(base), typeof m.note === 'string' ? m.note.slice(0, 120) : '', {createdAt:isDate(m.createdAt) ? m.createdAt : null});
+    try { d = JSON.parse(new TextDecoder('utf-8').decode(await readBuf(f))); } catch(e) { return fail('Este arquivo não é um JSON válido.', 'This file is not valid JSON.'); }
+    const r = importRecord(d);
+    if (r.err) return fail(r.err[0], r.err[1]);
     persistLib(); renderGrid();
-    setLibMsg(T(`Mapa “${rec.name}” importado como um novo mapa.`, `Map “${rec.name}” imported as a new map.`), false);
-  };
-  rd.readAsText(f);
+    setLibMsg(T(`Mapa “${r.rec.name}” importado como um novo mapa.`, `Map “${r.rec.name}” imported as a new map.`), false);
+  } catch(e) { fail('Não consegui ler o arquivo.', 'Could not read the file.'); }
+}
+async function importZip(f){
+  const fail = (pt, en) => setLibMsg(T(pt, en), true);
+  let buf, dir;
+  try { buf = await readBuf(f); dir = readZipDir(buf); }
+  catch(e) {
+    if (e instanceof ZipError && e.message === 'entries') return fail(`O .zip tem arquivos demais. O limite é ${ZIP_ENTRIES}.`, `This .zip has too many files. The limit is ${ZIP_ENTRIES}.`);
+    if (e instanceof ZipError && e.message === 'total') return fail('O conteúdo do .zip é grande demais. O limite é 40 MB.', 'The .zip contents are too large. The limit is 40 MB.');
+    return fail('Este arquivo não é um .zip válido.', 'This file is not a valid .zip.');
+  }
+  let ok = 0, skipped = 0, used = 0;
+  for (const en of dir) {
+    if (!/\.json$/i.test(en.name)) continue; // anything that is not JSON (folders, README, ...) is ignored
+    if (!safeJsonName(en.name) || used > ZIP_TOTAL) { skipped++; continue; }
+    let got;
+    try { got = await readZipEntry(buf, en, MAX_IMPORT); }
+    catch(e) { return fail('Este .zip usa compressão que este navegador não consegue abrir. Extraia o arquivo e importe os .json, ou crie o .zip sem compressão.', 'This .zip uses compression this browser cannot open. Extract it and import the .json files, or create the .zip without compression.'); }
+    if (!got) { skipped++; continue; }
+    used += got.size;
+    let d; try { d = JSON.parse(got.text); } catch(e) { skipped++; continue; }
+    const r = importRecord(d);
+    if (r.rec) ok++; else skipped++;
+  }
+  if (ok) { persistLib(); renderGrid(); }
+  setLibMsg(T(`${ok} ${ok === 1 ? 'mapa importado' : 'mapas importados'}, ${skipped} ${skipped === 1 ? 'ignorado' : 'ignorados'}`, `${ok} ${ok === 1 ? 'map' : 'maps'} imported, ${skipped} skipped`), !ok);
 }
 
 /* ---------- global events ---------- */

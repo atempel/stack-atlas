@@ -7,7 +7,7 @@
 ## O que acontece com as suas respostas
 
 - **Ficam no seu navegador.** Seus mapas são salvos no `localStorage` do navegador, como uma biblioteca, na chave `stack-atlas:maps:v1`, para você poder fechar a página e continuar depois. (Versões antigas usavam `stack-atlas:v1`; esse mapa passa para a biblioteca e a chave antiga é removida.) A escolha de idioma fica na chave `stack-atlas:lang`, e se a tela "Meus mapas" estava aberta, na chave `stack-atlas:screen`. Esse armazenamento fica no seu dispositivo e só esta página, neste navegador, consegue ler.
-- **Exportar e importar são locais.** **Exportar** cria um arquivo JSON no seu dispositivo e **Importar** lê um arquivo que você escolhe, também no seu dispositivo. Nada é enviado; levar um mapa para outro navegador ou computador fica por sua conta.
+- **Exportar e importar são locais.** **Exportar** cria um arquivo Markdown, JSON ou `.zip` no seu navegador e o salva no seu dispositivo, e **Importar** lê um arquivo que você escolhe, também no seu dispositivo. Nada é enviado; levar um mapa para outro navegador ou computador fica por sua conta.
 - **Não são enviadas para lugar nenhum.** O projeto não tem backend, banco de dados nem API. Não existe código que envie dados para fora.
 - **A própria página impede envios.** O `index.html` declara uma Content Security Policy com `connect-src 'none'` e `form-action 'none'`. Na prática, o navegador bloqueia qualquer tentativa da página de mandar dados pela rede, mesmo que alguém altere o código por engano.
 - **Nada de terceiros.** As fontes (Playfair Display e Rubik) e a biblioteca de visualização (d3) são servidas pelo próprio site, a partir da pasta `vendor/`. Abrir a página não gera requisições para Google Fonts, CDNs ou qualquer outro serviço.

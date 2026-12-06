@@ -17,7 +17,7 @@ Available in English and Brazilian Portuguese (switch with the flags at the top)
 3. **Details.** For each tool: how often you use it, what for, which workflow stages it covers, and whether it's essential or something you want to replace.
 4. **Connections.** The questionnaire lists pairs of your tools that have a known integration and asks whether you use it, move things by hand, or keep them apart.
 5. **AI layer.** Pick which AI tools are at the center of your work and say which tools they can reach (through MCP, through an integration, or "I want to connect").
-6. **Multiple maps.** Keep a map per situation (a job, a side project, a client, a team) in **My maps**: create, rename, duplicate, switch and delete them, and export or import a map as a local file to back it up or move it.
+6. **Multiple maps.** Keep a map per situation (a job, a side project, a client, a team) in **My maps**: create, rename, duplicate, switch and delete them, and export a map as Markdown (a readable summary to paste into an AI chat) or JSON, export all maps as one `.zip`, and import a `.json` or `.zip` back to restore or move them.
 
 | Questionnaire | Diagnosis |
 | --- | --- |
